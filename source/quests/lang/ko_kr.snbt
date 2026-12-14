@@ -1,0 +1,2244 @@
+{
+	chapter.008CC261F35A7805.title: "6세대"
+	chapter.01FCBE5AFE720F5B.title: "갤럭시단!"
+	chapter.066158EB9A2DAF26.title: "5세대"
+	chapter.0BF415E12AA9ABE0.title: "포켓몬 낚싯대를 사용하세요!"
+	chapter.0D0B0716EC45C880.title: "챔피언!"
+	chapter.1020220ECBA88704.title: "사천왕!"
+	chapter.1472E6AC3EE66D62.title: "다이맥스 와 거다이맥스!"
+	chapter.1839394B9F452169.title: "8세대"
+	chapter.18B1DEB31A23C049.title: "포켓볼!"
+	chapter.1B0E5D0CED5C600C.title: "위치!"
+	chapter.1D8CB429DA2243D2.title: "진화 아이템!"
+	chapter.211FCB576565CD4B.title: "시작!"
+	chapter.2623C5AC186BB224.title: "9세대"
+	chapter.29B5FF4288515F44.title: "Z-기술!"
+	chapter.2F5466DB63F8D674.title: "챔피언!"
+	chapter.30C2B0346B02F577.title: "7세대"
+	chapter.362FC2E7698D11DD.title: "챔피언!"
+	chapter.39839EF1B134613B.title: "배지!"
+	chapter.3B8391675D6DC885.title: "미식가!"
+	chapter.3BEABD607533CFCF.title: "배지!"
+	chapter.3D61312671719F0E.title: "챔피언!"
+	chapter.3FAAF64134E794CB.title: "1세대"
+	chapter.3FCFFB7956A3D182.title: "화석!"
+	chapter.41AFF2DA138387A8.title: "모두링!"
+	chapter.430284DBA72F6FCD.title: "소지 아이템"
+	chapter.43ABEC1E8C7AB131.title: "2세대"
+	chapter.456A7B79EC4BE573.title: "의약품 및 파워업!"
+	chapter.45A5E7C50E557319.title: "메가 진화!"
+	chapter.486AB1E2FCF6AF59.title: "이브이 진화!"
+	chapter.545C06ECACEEAC49.title: "사천왕!"
+	chapter.58ECBF286AB860B8.title: "사천왕!"
+	chapter.59517BC7C17AD9CD.title: "식물들!"
+	chapter.5A9E6A212D1026BB.title: "패러독스"
+	chapter.5BC3200F9B07DFB0.title: "기타 고유 형식!"
+	chapter.5E24587AC936477D.title: "사천왕!"
+	chapter.5EBA1DE7FEE41287.title: "열매!"
+	chapter.6187957A8895DBF9.title: "4세대"
+	chapter.633DF32822519C20.title: "배지!"
+	chapter.634EE64E777B6BE0.title: "3세대"
+	chapter.68FC3BCD45EACCD0.title: "배지!"
+	chapter.7CFF3563420B8C92.title: "테라스탈화!"
+	chapter.7D81F917A36C958B.title: "합성!"
+	chapter_group.0D71855D01B1484A.title: "&#568553메가 쇼다운&r!"
+	chapter_group.11BEA68691B3DB4C.title: "2장: &#0736FF성도&r"
+	chapter_group.272513F47AC86E00.title: "3장: &2호연&r"
+	chapter_group.4827DCA20016B109.title: "&#B95FFF전설&r, &#FFBF74환상&r, &#8F2536패러독스&r!"
+	chapter_group.5A414AC1BCA19975.title: "&#FFF974수집가&r!"
+	chapter_group.5D79B3BD438A8363.title: "4장: &#FF5DA7신오&r"
+	chapter_group.7A3B25ABFD04C294.title: "1장: &4관동&r"
+	quest.005F4760EFCB952E.quest_subtitle: "초희귀 스폰: 초원, 숲, 눈 덮인 사면, 들쭉날쭉한 봉우리, 얼어붙은 봉우리, 돌봉우리 생물군계!"
+	quest.005F4760EFCB952E.title: "볼케니온"
+	quest.009D6B0704C825EE.quest_desc: [""]
+	quest.009D6B0704C825EE.quest_subtitle: "봉우리, 온대 또는 하늘 생물군계에서 바코 열매를 찾아보세요!"
+	quest.00D105BB8339C3B9.quest_subtitle: "전설의 레쿠쟈를 소환하고 잡으세요!"
+	quest.00D105BB8339C3B9.title: "레쿠쟈"
+	quest.0112832716E8727F.quest_desc: [
+		"전투에서 은송을 물리치고 &#69AFFF페더&r 배지를 획득하세요!"
+		""
+		"은송의 &#9AB6FF비행형&r 포켓몬이 자부심을 품고 하늘을 날아오릅니다. 기민한 전략으로 그녀의 계획을 저지하고 새로운 높이에 도달하세요!"
+	]
+	quest.0112832716E8727F.quest_subtitle: "전투에서 은송을 물리치세요!"
+	quest.0112832716E8727F.title: "&#69AFFF페더&r 배지 (은송)"
+	quest.018BAE680C8ED46B.quest_subtitle: "왜곡 지도 제작대를 제작하세요!"
+	quest.01B0251080F4C765.quest_desc: [""]
+	quest.01B0251080F4C765.quest_subtitle: "악 타입 포켓몬을 쓰러뜨려 악 테라 조각을 획득하세요!"
+	quest.01B459E62D92659D.quest_subtitle: "밤에 어두운 숲 생물군계에서 초희귀하게 생성됩니다!"
+	quest.01B459E62D92659D.title: "이벨타르"
+	quest.01B9BD934F0FD87C.quest_desc: [""]
+	quest.01B9BD934F0FD87C.quest_subtitle: "테라스탈 오브를 제작한 후, 마우스 오른쪽 버튼을 클릭하여 장착하세요!"
+	quest.01B9BD934F0FD87C.title: "테라스탈 오브"
+	quest.01EAC47694E9247A.quest_subtitle: "전설의 디아루가를 소환하고 잡으세요!"
+	quest.01EAC47694E9247A.title: "디아루가"
+	quest.023BA60FD6212391.quest_subtitle: "전설의 앰라이트를 소환하고 잡으세요!"
+	quest.023BA60FD6212391.title: "앰라이트"
+	quest.02A428333C13CCEB.quest_subtitle: "페어리 타입 기술을 알고 있는 이브이와 친밀도를 높여 진화시키세요!"
+	quest.02A428333C13CCEB.title: "님피아"
+	quest.02FD55D3061FB0DE.quest_desc: [
+		"&#3588FF코블버스&r에 오신 것을 환영합니다. 모험을 시작하고 마음껏 즐겨보세요!"
+		""
+		"&#A8FF65&l참고: 각 둥근 사각형은 퀘스트 라인의 시작을 의미합니다!&r&r"
+		""
+		"&#3588FF1인 검수라서 중간중간 한글판이 아닌 용어가 혼용되었을수도 있으니 양해부탁드립니다. DM이나 댓글로 남겨주시면 다음 버전에 반영될 수 있습니다."
+		""
+		"이 번역본은 유튜버 겜타님들을 위해 만들어졌으며, 개인적인 플레이를 위해 복사해감은 상관없으나 무단으로 유튜브나 카페 등 온라인에 게재하는 행동은 자제해주시기 바랍니다"
+		""
+		"&l&4번역:_StrawberrySushi&r&r"
+	]
+	quest.02FD55D3061FB0DE.quest_subtitle: "이 퀘스트를 완료하려면 체크 표시를 클릭하세요!"
+	quest.02FD55D3061FB0DE.title: "코블버스에 오신 것을 환영합니다!"
+	quest.034CF2F3A7BD2E38.quest_desc: ["고스트 펜던트를 제작한 후, &#8B4C33오버월드&r의 지도 제작대에서 빈 지도와 합치면 패니의 체육관 위치 지도를 얻을 수 있습니다!"]
+	quest.034CF2F3A7BD2E38.quest_subtitle: "고스트 펜던트!"
+	quest.037F17A48E12CDF1.title: "엔더의 눈을 12개 구입하세요!"
+	quest.0398DE49A8C41B14.quest_subtitle: "호연의 깊은 따뜻한 바다 생물군계에서 화산을 찾으세요!"
+	quest.0398DE49A8C41B14.title: "화산"
+	quest.03C9EB5A54EFE4B8.quest_desc: ["천둥번개가 칠 때 3배의 확률로 등장합니다!"]
+	quest.03C9EB5A54EFE4B8.quest_subtitle: "불탄 탑 근처에서 라이코를 잡으세요!"
+	quest.03C9EB5A54EFE4B8.title: "라이코"
+	quest.03FF0E36D82B9ED1.quest_subtitle: "재조립 장치를 제작하세요!"
+	quest.040853A6CB2BB70A.quest_desc: [
+		"실버디의 소지품 슬롯에 넣으면 타입이 &#83BFFF비행&r 타입으로 변경됩니다."
+		""
+		"제거하면 다시 기본 타입으로 돌아갑니다."
+	]
+	quest.040853A6CB2BB70A.quest_subtitle: "불길한 시련의 금고에서 무작위로 드롭되며, 로켓단 타워 보스를 처치하여 불길한 시련의 열쇠를 획득하세요!"
+	quest.0412555EDD02C321.quest_desc: [""]
+	quest.0412555EDD02C321.quest_subtitle: "소원의 별 수정석을 부수어 소원의 별을 획득하세요!"
+	quest.0412555EDD02C321.title: "소원의 별"
+	quest.042C93A9650C2F9A.quest_desc: [""]
+	quest.042C93A9650C2F9A.quest_subtitle: "회복 기계에 &#FF8F6B갑옷 화석&r을 사용하여 방패톱스을 되살리세요!"
+	quest.042C93A9650C2F9A.title: "방패톱스 복원"
+	quest.044CEBE36ABD4C6E.quest_subtitle: "엔드에서 초희귀 몬스터가 등장합니다!"
+	quest.044CEBE36ABD4C6E.title: "코스모움"
+	quest.04835FCA0F96EFAF.quest_subtitle: "전설의 가이오가를 소환하고 잡으세요!"
+	quest.04835FCA0F96EFAF.title: "가이오가"
+	quest.04979E3541CCF29F.quest_subtitle: "열매 변이를 통해 애슈 열매를 얻으세요!"
+	quest.04C9B4F6BEA35C70.quest_subtitle: "신오의 따뜻한 바다에서 꽃의 낙원을 찾아라!"
+	quest.04C9B4F6BEA35C70.title: "꽃의 낙원"
+	quest.04ED3B92B305C3D2.quest_desc: [""]
+	quest.04ED3B92B305C3D2.quest_subtitle: "다이수프를 준비해서 우라오스에게 주세요!"
+	quest.04ED3B92B305C3D2.title: "다이수프"
+	quest.0548F85BD3E8AAB1.quest_desc: [""]
+	quest.0548F85BD3E8AAB1.quest_subtitle: "페어리 타입 포켓몬을 쓰러뜨려 페어리 테라 조각을 획득하세요!"
+	quest.056CCE8AEC55AA7D.quest_desc: ["홍련 안경을 제작한 후, &l&#952430네더&r&r 지도 제작대에서 빈 지도와 합쳐서 홍련 체육관 위치 지도를 얻으세요!"]
+	quest.056CCE8AEC55AA7D.quest_subtitle: "홍련 안경을 만들어 보세요!"
+	quest.056CEC5FDCB3921D.quest_desc: ["돋보기를 제작한 후, &#8B4C33오버월드&r의 지도 제작대에서 빈 지도와 결합하면 도라지 체육관 위치 지도를 얻을 수 있습니다!"]
+	quest.056CEC5FDCB3921D.quest_subtitle: "돋보기를 제작하세요!"
+	quest.05CD90796AD241A0.quest_subtitle: "색이 다른 전설의 레지아이스를 소환하고 잡으세요!"
+	quest.05CD90796AD241A0.title: "&z색이 다른&r 레지아이스"
+	quest.05DD48CCC386EC3F.quest_subtitle: "더 엔드에서 초희귀 몬스터가 등장합니다!"
+	quest.05DD48CCC386EC3F.title: "네크로즈마"
+	quest.05E58B21B7AB848C.quest_subtitle: "큐레무의 두 가지 융합 형태를 모두 획득하세요!"
+	quest.05E58B21B7AB848C.title: "흑백"
+	quest.060A335AB9769087.quest_subtitle: "체육관, 리그, 전설의 포켓몬 시설을 찾아보세요!"
+	quest.06225330AE907264.quest_desc: ["낚시할 때 어떤 생물을 잡을 수 있는지 확인하는 데 사용됩니다!"]
+	quest.06225330AE907264.quest_subtitle: "낚시 내비게이션을 제작하세요!"
+	quest.06225330AE907264.title: "피싱 내비"
+	quest.06A54B8A3EEF0632.quest_subtitle: "모든 숲 생물군계에서 초희귀하게 생성됩니다!"
+	quest.06A54B8A3EEF0632.title: "레지에레키"
+	quest.06A91D098D66DF74.quest_desc: [
+		"전투에서 전진를 쓰러뜨리고 &#FFC776비컨&r 배지를 획득하세요!"
+		""
+		"전진의 &#FFD861전기타입&r 포켓몬이 에너지로 반짝입니다. 경계를 늦추지 말고 어떤 전류도 당신의 힘을 막을 수 없음을 증명하세요!"
+	]
+	quest.06A91D098D66DF74.quest_subtitle: "전투에서 전진을 쓰러뜨리세요!"
+	quest.06A91D098D66DF74.title: "&#FFC776비컨&r 배지 (전진)"
+	quest.0728A7D663A17F6F.quest_subtitle: "전투에서 그를 쓰러뜨리거나 그의 방에서 수집하여 지우의 모자를 획득하세요!"
+	quest.0728A7D663A17F6F.title: "지우의 모자"
+	quest.074628B32F22A35F.quest_desc: ["'악의 족자'를 들고 치고마를 우클릭하세요."]
+	quest.074628B32F22A35F.quest_subtitle: "의심스러운 모래나 자갈에 빗자루를 사용하여 사막 피라미드에서 악의 족자를 찾아보세요!"
+	quest.078AD18833E69135.quest_subtitle: "라디오 타워 안에 숨겨진 오염된 파편 8개를 찾아라!"
+	quest.079C0EAB9972CC43.quest_subtitle: "하늘 기둥에 숨겨진 에메랄드 문장을 찾아라!"
+	quest.085C0A07D4764981.quest_desc: ["연분홍꿀을 들고 춤추새를 우클릭하면 훌라훌라 스타일로 형태가 바뀝니다."]
+	quest.085C0A07D4764981.quest_subtitle: "연분홍꿀을 만들어 보세요!"
+	quest.087B7D2C2FCCD5B4.quest_desc: [
+		"전투에서 불카노를 쓰러뜨리고 신오 지방의 사천왕을 통과하세요!"
+		""
+		"불카노의 &#FF7749불&r 포켓몬은 강렬함과 위력을 뿜어냅니다. 두려움 없이 그 열기를 마주하고, 그의 타오르는 힘을 뚫고 나아가세요!"
+	]
+	quest.087B7D2C2FCCD5B4.quest_subtitle: "전투에서 불카노를 쓰러뜨리세요!"
+	quest.087B7D2C2FCCD5B4.title: "신오 지역 제3번째 사천왕"
+	quest.08AD363504827E24.quest_subtitle: "버드렉스 동상에 왕관을 얹어 소환하세요!"
+	quest.08AD363504827E24.title: "버드렉스"
+	quest.093699C4947C82D2.quest_subtitle: "어두운 숲, 딥 다크 생물군계에서 드물게 등장합니다!"
+	quest.093699C4947C82D2.title: "날개치는머리"
+	quest.099C322568AFB6F9.quest_desc: ["기력의 봉오리"]
+	quest.099C322568AFB6F9.quest_subtitle: "방랑 상인, 마을 집, 그리고 특정 구조물의 상자에서 기력의 봉오리 씨앗을 찾아보세요!"
+	quest.09A3D8BF648FD961.quest_subtitle: "다이 수프를 준비해서 포켓몬에게 주세요!"
+	quest.09A3D8BF648FD961.title: "다이 수프"
+	quest.0A0EB70368A61DCC.quest_desc: [""]
+	quest.0A0EB70368A61DCC.quest_subtitle: "평원(초희귀)에서 발견되거나, 복원 기계에서 화석화된 헬멧(로켓단 타워의 과학자가 드롭)을 사용하여 부활시킬 수 있습니다!"
+	quest.0A0EB70368A61DCC.title: "타입: 널"
+	quest.0A22300BEB394EFA.quest_subtitle: "딥 다크에서 초희귀 몬스터가 등장합니다!"
+	quest.0A22300BEB394EFA.title: "마샤도"
+	quest.0A329D59B3F9700E.quest_subtitle: "사령관 마스를 쓰러뜨려 진리호수 증명서를 획득하세요!"
+	quest.0A479909202B2559.quest_subtitle: "전설의 유크시를 소환하고 잡으세요!"
+	quest.0A479909202B2559.title: "유크시"
+	quest.0A89AC156A3989E7.quest_subtitle: "색이 다른 전설의 칠색조를 소환하고 잡으세요!"
+	quest.0A89AC156A3989E7.title: "&z색이 다른&r 칠색조"
+	quest.0AFB7782EE044EAD.quest_desc: ["전기 퓨즈를 제작한 후, &#8B4C33오버월드&r의 지도 제작대에서 빈 지도와 결합하면 물가 체육관 위치 지도를 얻을 수 있습니다!"]
+	quest.0AFB7782EE044EAD.quest_subtitle: "전기 퓨즈를 제작하세요!"
+	quest.0B1DBB5AB3845AB2.quest_desc: [""]
+	quest.0B1DBB5AB3845AB2.quest_subtitle: "어떤 생물군계에서든 오랭 열매를 찾아보세요!"
+	quest.0B22EECE3C094194.quest_subtitle: "열매 변이를 통해 토망 열매를 얻으세요!"
+	quest.0B502AB5A7358516.quest_subtitle: "종유석 동굴에서 초희귀 몬스터가 등장합니다!"
+	quest.0B502AB5A7358516.title: "게노세크트"
+	quest.0B595C77E6EA2E84.quest_subtitle: "왕관 첨탑에 심어진 얼음뿌리 당근을 수확하세요!"
+	quest.0B91219C515B33FC.quest_desc: [
+		"1. 오른손에 다이맥스 밴드를 들고 우클릭하여 장착하세요."
+		""
+		"2. 포켓몬에게 다이 수프(우라오스라면 맥스 스위트 수프)를 먹이세요."
+		""
+		"3. 파워 스팟에서 20블록 이내여야 합니다."
+		""
+		"4. 전투 중 기가막스 상태로 전환: 다이나맥스 버튼을 클릭한 후, 아무 기술이나 선택하세요."
+	]
+	quest.0B91219C515B33FC.quest_subtitle: "거대진화 포켓몬!"
+	quest.0B91219C515B33FC.title: "기가맥스"
+	quest.0BADB2706119833A.quest_subtitle: "이 열매 중 아무 개나 찾아서 열매 변이 실험에 사용해 보세요!"
+	quest.0BADB2706119833A.title: "루미 열매 부모"
+	quest.0BCD6868379707C9.quest_subtitle: "전설의 다크라이를 소환하고 잡으세요!"
+	quest.0BCD6868379707C9.title: "다크라이"
+	quest.0BD1133509008A8D.quest_subtitle: "'물의 족자'를 사용하여 치고마를 '연격의 태세 우라오스'로 진화시키세요!"
+	quest.0BD1133509008A8D.title: "연격의 태세 우라오스"
+	quest.0BDB242930CBC962.quest_subtitle: "거신 유물을 제작하여 레지기가스를 소환하세요!"
+	quest.0C0B95617B4A289A.quest_subtitle: "비가 올 때 역고드름 생물군계에 초희귀로 생성됩니다!"
+	quest.0C0B95617B4A289A.title: "큐레무"
+	quest.0C208229F620CD40.quest_desc: [
+		"실버디의 소지품 슬롯에 넣으면 타입이 &#FFB7E2페어리&r-타입으로 변경됩니다."
+		""
+		"제거하면 다시 기본 타입로 돌아갑니다."
+	]
+	quest.0C208229F620CD40.quest_subtitle: "불길한 시련의 금고에서 무작위로 드롭되며, 로켓단 타워 보스를 처치하여 불길한 시련의 열쇠를 획득하세요!"
+	quest.0C40FE0242F0A093.quest_subtitle: "밤에 초원, 숲, 눈 덮인 사면, 들쭉날쭉한 봉우리, 얼어붙은 봉우리, 바위 봉우리 생물군계에서 매우 드물게 생성됩니다!"
+	quest.0C40FE0242F0A093.title: "고동치는달"
+	quest.0CB63EDC973ECE86.quest_subtitle: "제단을 지키고 있는 히스이 장침바루를 쓰러뜨려 앰라이트의 깃털을 획득하세요!"
+	quest.0CC1FBC4C4D49392.quest_desc: [""]
+	quest.0CC1FBC4C4D49392.quest_subtitle: "마스터볼을 얻으려면 모든 &#020202포켓몬낚싯대&r를 제작하세요!"
+	quest.0CC1FBC4C4D49392.title: "모두 잡아야 해!"
+	quest.0D47E527E6F73D28.title: "신오 맵!"
+	quest.0D4F83C70CE87C29.quest_desc: [""]
+	quest.0D4F83C70CE87C29.quest_subtitle: "첫 테라스탈을 준비하세요!"
+	quest.0D4F83C70CE87C29.title: "정말 멋진 창작물이에요!"
+	quest.0D7F0660CBC00FFE.quest_subtitle: "열매 변이를 통해 미클 열매를 획득하세요!"
+	quest.0D97117805AD175E.quest_subtitle: "성도의 사바나 생물군계에서 로켓 라디오 타워를 찾으세요!"
+	quest.0D97117805AD175E.title: "로켓 라디오 타워"
+	quest.0D97C5344EE8CE8F.quest_subtitle: "전설의 총지엔을 잡으려면 수목의 사당을 열어라!"
+	quest.0D97C5344EE8CE8F.title: "총지엔"
+	quest.0DB909B0FD28B9A5.quest_desc: [
+		"1. DNA 스플라이서를 들고 제크로무를 우클릭하여 충전하세요."
+		""
+		"2. 충전된 스플라이서를 들고 큐렘을 우클릭하여 블랙 큐렘으로 변신시키세요."
+		""
+		"(DNA 스플라이서를 가진 블랙 큐렘을 마우스 오른쪽 버튼으로 클릭하면 &n융합을 취소&r할 수 있습니다)"
+	]
+	quest.0DB909B0FD28B9A5.quest_subtitle: "큐레무와 제크로무을 융합하면 블랙 큐레무을 얻을 수 있습니다!"
+	quest.0DB909B0FD28B9A5.title: "블랙 큐레무 융합"
+	quest.0DE4DBAB33452111.quest_subtitle: "색이 다른 전설의 가이오가를 소환하고 잡으세요!"
+	quest.0DE4DBAB33452111.title: "&z색이 다른&r 가이오가"
+	quest.0DFEEFAA88CEAB48.quest_desc: [""]
+	quest.0DFEEFAA88CEAB48.quest_subtitle: "황무지, 유령의 숲, 또는 타이가 생물군계에서 마코 열매를 찾아보세요!"
+	quest.0E06E3498F158291.quest_subtitle: "색이 다른 전설의 썬더를 소환하고 잡으세요!"
+	quest.0E06E3498F158291.title: "&z색이 다른&r 썬더"
+	quest.0E33E095CBC95FA7.quest_subtitle: "얼음의돌을 사용하여 이브이를 진화시키세요!"
+	quest.0E33E095CBC95FA7.title: "글레이시아"
+	quest.0E35F70DB36D4052.quest_desc: ["진노랑꿀을 들고 춤추새를 우클릭하면 파칙파칙 스타일로 형태가 바뀝니다."]
+	quest.0E35F70DB36D4052.quest_subtitle: "진노랑꿀을 만들어 보세요!"
+	quest.0E71F3652D4EA2F7.quest_desc: ["강철 모자를 제작한 후, 어떤 &#8B4C33오버월드&r 지도 제작대에서도 빈 지도와 결합하여 호연 리그 위치 지도를 획득하세요!"]
+	quest.0E71F3652D4EA2F7.quest_subtitle: "강철 모자를 제작하세요!"
+	quest.0E7510E524B2BDEC.quest_desc: ["달콤한 우유를 제작한 후, &#8B4C33오버월드&r의 지도 제작대에서 빈 지도와 합치면 꼭두의 체육관 위치 지도를 얻을 수 있습니다!"]
+	quest.0E7510E524B2BDEC.quest_subtitle: "달콤한 우유를 만들어 보세요!"
+	quest.0E787685D592AFFC.quest_desc: [
+		"8개의 &#FF0514관동&r 배지를 모두 모았습니다 — 이제 사천왕과 맞서 싸울 시간입니다!"
+		""
+		"도전을 시작하려면 &#772AB7엔드&r에 있는 사천왕 타워로 가세요. 4명의 멤버를 모두 쓰러뜨려 관동 챔피언과 맞설 자격을 얻으세요!"
+		""
+		"&#FF0514체육관 및 리그 맵&r :"
+		"[ { \"text\": \"이곳 클릭!\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"7C0DA6EC2DD8CD24\" } } ]"
+	]
+	quest.0E787685D592AFFC.quest_subtitle: "관동 포켓몬 리그를 찾아라!"
+	quest.0E787685D592AFFC.title: "관동 사천왕"
+	quest.0E88A7F1D07438BD.quest_subtitle: "열매 변이를 통해 메호키 열매를 얻으세요!"
+	quest.0EEAB8742DFC89A7.quest_subtitle: "호연의 깊은 미지근한 바다 생물군계에서 비밀의 정원을 찾아보세요!"
+	quest.0EEAB8742DFC89A7.title: "비밀의 정원"
+	quest.0EF2E98AE8867002.quest_desc: [
+		"성도 챔피언을 이겨내신 것을 축하합니다!"
+		""
+		"다음 도전 과제는 호연 지역 체육관입니다. 8명의 관장을 모두 물리치고 배지를 수집하세요."
+		""
+		"호연 지방을 시작하려면 목호를 물리친 후 월드를 다시 시작해 주세요."
+		"(죄송합니다만, 모드팩이 그렇게 작동합니다!) 이 배포판은 재시작할 필요 없습니다 -번역:딸기"
+		""
+		"&#82FF05체육관 및 리그 맵&r :"
+		"[ { \"text\": \"이곳 클릭!\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"0A8C3CC12E167F8B\" } } ]"
+	]
+	quest.0EF2E98AE8867002.quest_subtitle: "첫 번째 호연 체육관을 찾아 배지를 모으기 시작하세요!"
+	quest.0EF2E98AE8867002.title: "호연 체육관"
+	quest.0F7B4BA231DA2AC4.quest_desc: ["두 종류의 뿌리 중 하나를 부수면 항상 큰 뿌리 하나가 드롭됩니다."]
+	quest.0F7B4BA231DA2AC4.quest_subtitle: "심층암 층 위의 동굴 천장에 매달려 있는 것을 발견했습니다!"
+	quest.0FAF5C154E4CC224.quest_subtitle: "전설의 라티오스를 소환하고 잡으세요!"
+	quest.0FAF5C154E4CC224.title: "라티오스"
+	quest.0FF89F37E6141C8D.quest_subtitle: "두 가지 버드렉스 융합 형태를 모두 획득하세요!"
+	quest.0FF89F37E6141C8D.title: "얼음과 그림자"
+	quest.102FA36986394529.quest_desc: [""]
+	quest.102FA36986394529.quest_subtitle: "뮤를 소환하고 잡으세요!"
+	quest.102FA36986394529.title: "뮤"
+	quest.1073536FDB271B25.quest_desc: [""]
+	quest.1073536FDB271B25.quest_subtitle: "관동의 황무지 생물군계에서 로켓단 타워를 찾으세요!"
+	quest.1073536FDB271B25.title: "로켓단 타워"
+	quest.10E7617929623D39.quest_desc: [""]
+	quest.10E7617929623D39.quest_subtitle: "Z-기술를 사용하려면 Z-링을 제작하세요!"
+	quest.11615D7CD0C5EFE0.quest_desc: ["격투 장갑을 제작한 후, &#8B4C33오버월드&r의 지도 제작대에서 빈 지도와 결합하면 루디 체육관 위치 지도를 얻을 수 있습니다!"]
+	quest.11615D7CD0C5EFE0.quest_subtitle: "격투 장갑을 제작하세요!"
+	quest.121C07E7FE81E2E1.quest_subtitle: "성도의 타이가 생물군계에서 나무실 신전을 찾아라!"
+	quest.121C07E7FE81E2E1.title: "세레비"
+	quest.12AB23FC1D421382.quest_subtitle: "기라티나 레이더를 제작하세요!"
+	quest.12EA4F70C04D5CED.quest_subtitle: "낚시나 보물 상자에서 대장장이 형판을 찾아보세요!"
+	quest.1311FD98E021E9AF.quest_subtitle: "밤에 친밀도가 높은 이브이를 진화시키세요!"
+	quest.1311FD98E021E9AF.title: "블래키"
+	quest.13130CA03346A08F.quest_desc: [
+		"전투에서 비주기를 물리치고 &#05721B그&r&#AEFFB0린&r 배지를 획득하세요!"
+		""
+		"비주기는 힘과 지배력, 그리고 야망을 지녔습니다. 그의 &#7C371E땅 타입&r 부대를 물리치고 그린 배지를 획득하세요. 명예 없는 힘은 아무 의미도 없다는 것을 증명할 마지막 기회입니다!"
+	]
+	quest.13130CA03346A08F.quest_subtitle: "전투에서 비주기를 물리치세요!"
+	quest.13130CA03346A08F.title: "&#05721B그&r&#AEFFB0린&r 배지 (비주기)"
+	quest.133805E6A31D3E4D.quest_subtitle: "호연의 스몰 엔드 아일랜드 생물군계에서 테오키스 운석을 찾으세요!"
+	quest.133805E6A31D3E4D.title: "테오키스 운석"
+	quest.133B933693414CB0.quest_subtitle: "전설의 칠색조를 소환하고 잡으세요!"
+	quest.133B933693414CB0.title: "칠색조"
+	quest.136E581D1BB5FF4E.quest_desc: ["오닉스 돌을 제작한 후, &#8B4C33오버월드&r의 지도 제작대에서 빈 지도와 합치면 웅이 체육관 위치 지도를 얻을 수 있습니다!"]
+	quest.136E581D1BB5FF4E.quest_subtitle: "오닉스 돌을 제작하세요!"
+	quest.137867AE57F06215.quest_subtitle: "콩 씨앗을 심고 콩을 수확하세요!"
+	quest.13BBEADA7EED5527.quest_desc: [""]
+	quest.13BBEADA7EED5527.quest_subtitle: "독 타입 포켓몬을 쓰러뜨려 독 테라 조각을 획득하세요!"
+	quest.13CC7133283FD572.quest_desc: ["레지록 레이더를 제작한 후, &#8B4C33오버월드&r 내 지도 제작대에서 빈 지도와 합치면 레지록 사원 위치 지도를 얻을 수 있습니다!"]
+	quest.13CC7133283FD572.quest_subtitle: "레지록 레이더를 제작하세요!"
+	quest.13F27E26C674F4A5.quest_desc: [
+		"전투에서 맥실러를 물리치고 &#838383펜&r 배지를 획득하세요!"
+		""
+		"맥실러의 &#66A9FF물타입&r 포켓몬은 속도와 힘을 겸비해 유영합니다. 전투의 파도를 타고 당신의 실력을 보여주세요!"
+	]
+	quest.13F27E26C674F4A5.quest_subtitle: "전투에서 맥실러를 쓰러뜨리세요!"
+	quest.13F27E26C674F4A5.title: "&#838383펜&r 배지 (맥실러)"
+	quest.142E3870762DF970.quest_desc: ["불꽃 라이터를제작한 후, &#8B4C33오버월드&r의 지도 제작대에서 빈 지도와 합치면 민지의 체육관 위치 지도를 얻을 수 있습니다!"]
+	quest.142E3870762DF970.quest_subtitle: "불을 피우는 도구를 만드세요!"
+	quest.145986C6F62725EF.quest_subtitle: "색이 다른 테오키스를 소환하고 잡으세요!"
+	quest.145986C6F62725EF.title: "&z색이 다른&r 테오키스"
+	quest.145CF266951A966D.quest_subtitle: "열매 변이를 통해 자보 열매를 얻으세요!"
+	quest.14BAB68C888A9078.quest_subtitle: "야생에 있는 규토리 나무에서 규토리와 규토리 새싹을 수집하세요!"
+	quest.14D615E06A5D0E95.quest_desc: [""]
+	quest.14D615E06A5D0E95.quest_subtitle: "회복 기계에 &#FF904C두개의화석&r을 사용하여 두개도스를 되살리세요!"
+	quest.14D615E06A5D0E95.title: "두개도스 부활"
+	quest.14D70E7DD8855D2B.quest_subtitle: "열매 변이를 통해 노멜 열매를 획득하세요!"
+	quest.153B42AFEB5F9670.quest_desc: [
+		"호연의 사천왕을 통과하려면 전투에서 미혜를 쓰러뜨리세요!"
+		""
+		"미혜의 &b얼음&r 포켓몬은 차갑고 무자비합니다. 정신을 차리고 전략을 잘 세워 돌파하세요!"
+	]
+	quest.153B42AFEB5F9670.quest_subtitle: "전투에서 미혜를 쓰러뜨리세요!"
+	quest.153B42AFEB5F9670.title: "호연의 3번째 사천왕"
+	quest.1565E74BD3A3B19D.quest_subtitle: "야생에 있는 규토리 나무에서 규토리와 규토리 새싹을 수집하세요!"
+	quest.15668E539D9A6E2A.quest_desc: [""]
+	quest.15668E539D9A6E2A.quest_subtitle: "봄이의 팔찌를 제작하세요!"
+	quest.15668E539D9A6E2A.title: "봄이의 팔찌"
+	quest.15D6F07686F779D9.quest_desc: [
+		"전투에서 원규를 물리치고 &#FAFF81스&r&#663D20톤&r 배지를 획득하세요!"
+		""
+		"원규의 &#FFC8A9바위 타입&r 포켓몬은 산처럼 꿋꿋합니다. 전략을 세워 그녀의 방어를 뚫고 당신의 힘을 증명하세요!"
+	]
+	quest.15D6F07686F779D9.quest_subtitle: "전투에서 원규를 쓰러뜨리세요!"
+	quest.15D6F07686F779D9.title: "&#FAFF81스&r&#663D20톤&r 배지 (원규)"
+	quest.15E60D47860894E0.quest_subtitle: "현무암 삼각주 생물군계에서 초희귀하게 생성됩니다!"
+	quest.15E60D47860894E0.title: "꿰뚫는화염"
+	quest.1640BD2B59EAE35E.quest_subtitle: "위유이 레이더를 제작하세요!"
+	quest.1645AC6DD2C8973B.quest_desc: [""]
+	quest.1645AC6DD2C8973B.quest_subtitle: "모든 &#7C4B2A파워업&r, &#574DFF경험치 사탕&r, &#8FFFFF깃털&r, &#FF50B6회복 및 기능 도구&r, 그리고 &2민트&r를 모으세요!"
+	quest.1645AC6DD2C8973B.title: "모두를 정복해야 해!"
+	quest.1684675033C55992.quest_subtitle: "낮 시간 동안 모든 언덕 생물군계에서 드물게 생성됩니다!"
+	quest.1684675033C55992.title: "무쇠독나방"
+	quest.16A283F649D91A0B.quest_desc: [""]
+	quest.16A283F649D91A0B.quest_subtitle: "점적석, 산, 모래 또는 화산 생물군계에서 루미 열매를 찾아보세요!"
+	quest.16D73EF092FC97B7.quest_subtitle: "밤에 지하 정글 생물군계의 무성한 동굴에서 드물게 생성됩니다!"
+	quest.16D73EF092FC97B7.title: "무쇠감투"
+	quest.16E1B0F3ABE60992.quest_subtitle: "파워 스팟을 제작하여 배치하세요!"
+	quest.16E1B0F3ABE60992.title: "파워 스팟"
+	quest.16E9750BD81BD081.quest_desc: [""]
+	quest.16F3E452E7C64018.quest_subtitle: "전설의 크레세리아를 소환하고 잡으세요!"
+	quest.16F3E452E7C64018.title: "크레세리아"
+	quest.178FCF0F712E434B.quest_subtitle: "초원, 숲, 눈 덮인 사면, 뾰족한 봉우리, 얼어붙은 봉우리, 바위 봉우리 생물군계에서 드물게 생성됩니다!"
+	quest.178FCF0F712E434B.title: "무쇠가시"
+	quest.17AC515A82A97FCC.quest_subtitle: "너도밤나무숲 신전 근처에서 전설의 라이벌 레드를 물리쳐 GS 볼을 획득하고, 셀레비를 소환하세요!"
+	quest.17AC515A82A97FCC.title: "GS 볼"
+	quest.17D2EA4227096498.quest_desc: ["이 퀘스트를 해제하고 마스터볼을 얻으려면 모든 &#034DFFBerries&r를 모으세요!"]
+	quest.17D2EA4227096498.quest_subtitle: "모든 열매를 모으세요!"
+	quest.17D2EA4227096498.title: "모두 모아야 해!"
+	quest.17F91E3A39ED4ADD.quest_subtitle: "네더 황무지에서 화마의 사당을 찾아라!"
+	quest.17F91E3A39ED4ADD.title: "화마의 사당"
+	quest.18157C94D57A4E1A.quest_desc: ["청색 별을 제작한 후, &#8B4C33오버월드&r의 지도 제작대에서 빈 지도와 합치면 이슬의 체육관 위치 지도를 얻을 수 있습니다!"]
+	quest.18157C94D57A4E1A.quest_subtitle: "청색 별을 제작하세요!"
+	quest.183E9B3AA9615CF4.quest_desc: [
+		"자마젠타의 소지품 슬롯에 넣으면 자마젠타가 왕관 방패 형태로 변합니다."
+		""
+		"제거하면 원래대로 돌아갑니다."
+	]
+	quest.183E9B3AA9615CF4.quest_subtitle: "솔 헨지 유적지에서 의심스러운 모래나 자갈에 솔을 사용하여 녹슨 방패를 찾아보세요!"
+	quest.18510690A7718B13.quest_desc: ["다이나 나무 레이더를 제작한 후, &#8B4C33오버월드&r의 지도 제작대에서 빈 지도와 합치면 다이나 나무의 위치를 표시한 지도를 얻을 수 있습니다!"]
+	quest.18510690A7718B13.quest_subtitle: "다이나 나무 레이더를 제작하세요!"
+	quest.18B332460F9F7AE8.quest_desc: ["로켓 라디오 타워 위치 지도를 얻으려면, 로켓 라디오 카드를 제작한 후, 아무 &#8B4C33오버월드&r 지도 제작 테이블에서든 빈 지도와 결합하세요!"]
+	quest.18B332460F9F7AE8.quest_subtitle: "라디오 카드 제작!"
+	quest.1929FCB971C3B9CE.quest_desc: ["말뚝은 마우스 왼쪽 버튼으로 클릭하여 수집할 수 있습니다."]
+	quest.1929FCB971C3B9CE.quest_subtitle: "네더 전역에 흩어져 있는 말뚝을 각각 8개씩 모으세요!"
+	quest.1929FCB971C3B9CE.title: "말뚝 모으기"
+	quest.1940451320E830C2.quest_desc: [
+		"오거폰의 소지품 슬롯에 이 아이템을 넣으면 오거폰이 하트플레임 형태로 변합니다."
+		""
+		"제거하면 원래대로 돌아갑니다."
+	]
+	quest.1940451320E830C2.quest_subtitle: "사막의 기미 타워에서 의심스러운 모래나 자갈에 붓을 사용하여 화덕의 가면을 찾아보세요!"
+	quest.1946D7F2E54C7697.quest_desc: [""]
+	quest.1946D7F2E54C7697.quest_subtitle: "마적의 안경을 만들어 보세요!"
+	quest.1946D7F2E54C7697.title: "마적의 안경"
+	quest.19B1F4543974F94D.quest_subtitle: "색이 다른 전설의 레지스틸을 소환하고 잡으세요!"
+	quest.19B1F4543974F94D.title: "&z색이 다른&r 레지스틸"
+	quest.19EEA6C0A2E4B241.quest_subtitle: "전설의 아그놈을 소환하고 잡으세요!"
+	quest.19EEA6C0A2E4B241.title: "아그놈"
+	quest.1A22C0265F596665.quest_subtitle: "얼어붙은 봉우리, 뾰족한 봉우리, 눈 덮인 비탈 생물군계에서 초희귀하게 생성됩니다!"
+	quest.1A22C0265F596665.title: "기로치"
+	quest.1A37CB653D69484B.quest_subtitle: "포켓몬을 처음으로 타보세요!"
+	quest.1A37CB653D69484B.title: "첫 번째 탑승"
+	quest.1A3B86F549A2BE75.quest_subtitle: "모든 Z-크리스탈을 모으세요!"
+	quest.1A3B86F549A2BE75.title: "Z-컬렉터"
+	quest.1A45F2387B1EC657.quest_subtitle: "전자 광석에서 전기 유물을 채굴하세요!"
+	quest.1A47CBEE47FDB7F0.quest_desc: [""]
+	quest.1A47CBEE47FDB7F0.quest_subtitle: "메가 팔찌를 제작하세요!"
+	quest.1A47CBEE47FDB7F0.title: "메가 팔찌"
+	quest.1A904A8302DAC6E0.quest_desc: ["레지아이스 레이더를 제작한 후, &#8B4C33오버월드&r의 지도 제작대에서 빈 지도와 결합하면 레지아이스 사원 위치 지도를 얻을 수 있습니다!"]
+	quest.1A904A8302DAC6E0.quest_subtitle: "레지아이스 레이더 제작!"
+	quest.1AA585D72EF932DD.quest_subtitle: "모든 숲 생물군계에서 초희귀하게 생성됩니다!"
+	quest.1AA585D72EF932DD.title: "비리디온"
+	quest.1AC7BBDB6F3F7347.quest_subtitle: "뒤틀린 숲에서 수목의 사당을 찾아라!"
+	quest.1AC7BBDB6F3F7347.title: "수목의 사당"
+	quest.1AED63D262B3D056.quest_desc: ["얼음 광석은 높이 65~120 사이의 얼어붙은 봉우리, 얼어붙은 바다 또는 얼음 첨탑 생물군계에서 발견됩니다!"]
+	quest.1AED63D262B3D056.quest_subtitle: "얼음 광석에서 크라이오 유물을 채굴하세요!"
+	quest.1B1D1C845691BC1A.quest_subtitle: "낮 시간에 친밀도가 높은 이브이를 진화시켜 보세요!"
+	quest.1B1D1C845691BC1A.title: "에브이"
+	quest.1B8559281720C57E.quest_subtitle: "제단을 지키고 있는 히스이 조로아크를 쓰러뜨려 유크시 발톱을 획득하세요!"
+	quest.1BCC799EBCA45304.quest_desc: [
+		"아르세우스의 소지품 슬롯에 넣으면 타입이 &#6A3629땅&r-타입으로 변경됩니다."
+		""
+		"제거하면 다시 기본 타입로 돌아갑니다."
+	]
+	quest.1BCC799EBCA45304.quest_subtitle: "신오 지역 체육관에서 발견됩니다!"
+	quest.1BDC96685054FE77.quest_subtitle: "열매 변이를 통해 자뭉 열매를 얻으세요!"
+	quest.1BE056394BC0A556.quest_subtitle: "레쿠쟈를 소환하려면 하늘의 핵을 제작하세요!"
+	quest.1C14120A3C29F973.quest_desc: ["포켓내비는 현재 위치에서 어떤 포켓몬을 만날 수 있는지 알려줍니다!"]
+	quest.1C14120A3C29F973.quest_subtitle: "포켓내비를 제작하세요!"
+	quest.1C14120A3C29F973.title: "PokéNav"
+	quest.1C35FC8CD94EDB4C.quest_desc: [
+		"1. 통합의 고삐를 들고 블리자포스에게 우클릭하여 고삐에 힘을 불어넣으세요."
+		""
+		"2. 충전된 고삐를 들고 버드렉스를 우클릭하여 버드렉스-백마탄 모습으로 변신시키세요."
+		""
+		"(&n'통합의 고삐'를 장착한 상태에서 버드렉스-백마탄 모습을 우클릭하면 &r합병을 취소&n할 수 있습니다)"
+	]
+	quest.1C35FC8CD94EDB4C.quest_subtitle: "버드렉스와 블리자포스를 융합하여 버드렉스-백마탄 모습을 얻으세요!"
+	quest.1C35FC8CD94EDB4C.title: "버드렉스-백마탄 모습 퓨전"
+	quest.1C40D1BB8C3A8271.quest_subtitle: "야생에 있는 규토리 나무에서 규토리와 규토리 새싹을 수집하세요!"
+	quest.1C5FE0369441717E.quest_subtitle: "열매 변이를 통해 럼 열매를 획득하세요!"
+	quest.1C63B6BC11B4F97E.quest_desc: [
+		"실버디의 소지품 슬롯에 넣으면 타입이 &b얼음&r 타입으로 바뀝니다."
+		""
+		"제거하면 다시 기본 타입로 돌아갑니다."
+	]
+	quest.1C63B6BC11B4F97E.quest_subtitle: "불길한 시련의 금고에서 무작위로 드롭되며, 로켓단 타워 보스를 처치하여 불길한 시련의 열쇠를 획득하세요!"
+	quest.1C6A069FA07598E4.quest_subtitle: "모든 숲 생물군계에서 초희귀하게 생성됩니다!"
+	quest.1C6A069FA07598E4.title: "레지드래고"
+	quest.1C7BE17A2DAA5A24.title: "동전 1개를 포켓달러 10개와 교환하세요!"
+	quest.1CC53F5E30BC1AED.quest_subtitle: "로켓 갑옷을 사용하여 뮤츠를 갑옷을 입은 뮤츠로 변신시키세요!"
+	quest.1CC53F5E30BC1AED.title: "갑옷을 입은 뮤투"
+	quest.1CFDF9BD60692770.quest_desc: [""]
+	quest.1CFDF9BD60692770.quest_subtitle: "루티아의 메가 티아라를 제작하세요!"
+	quest.1CFDF9BD60692770.title: "루티아의 메가 티아라"
+	quest.1D1841D0B0670308.quest_subtitle: "사막 생물군계에서 고고학 유적지를 찾으세요!"
+	quest.1D1841D0B0670308.title: "고고학 유적지"
+	quest.1D62FB37D9900444.quest_desc: [
+		"전투에서 자두를 물리치고 &#FF7D69조약돌&r 배지를 획득하세요!"
+		""
+		"자두의 &#FF050A격투-타입&r 포켓몬은 정밀하고 강력한 공격을 퍼붓습니다. 회피하고, 반격하며, 당신의 실력이 누구에게도 뒤지지 않음을 증명하세요!"
+	]
+	quest.1D62FB37D9900444.quest_subtitle: "전투에서 자두를 물리치세요!"
+	quest.1D62FB37D9900444.title: "&#FF7D69조약돌&r 배지 (자두)"
+	quest.1DBA10FF3D34DA70.quest_desc: [""]
+	quest.1DBA10FF3D34DA70.quest_subtitle: "얼어붙은 생물군계나 타이가 생물군계에서 플카 열매를 찾아보세요!"
+	quest.1DD429BDDB99CF55.quest_subtitle: "열매 변이를 통해 스타 열매를 얻으세요!"
+	quest.1EC387AB9779CCC0.quest_subtitle: "전설의 레지기가스를 소환하고 잡으세요!"
+	quest.1EC387AB9779CCC0.title: "레지기가스"
+	quest.1EC66A1A525A2700.quest_subtitle: "무성한 동굴 생물군계에서 초희귀 몬스터가 등장합니다!"
+	quest.1EC66A1A525A2700.title: "오거폰"
+	quest.1ECF45F7C46D80EF.quest_subtitle: "태홍을 쓰러뜨려 붉은 사슬을 획득하세요!"
+	quest.1ECF45F7C46D80EF.title: "붉은 사슬 획득"
+	quest.1F02EBBF8516864B.quest_desc: [""]
+	quest.1F02EBBF8516864B.quest_subtitle: "플라드리의 반지를 제작하세요!"
+	quest.1F02EBBF8516864B.title: "플라드리의 반지"
+	quest.1F14066FF412651B.quest_desc: [
+		"전투에서 목호를 쓰러뜨리고 관동 챔피언에게 도전하세요!"
+		""
+		"전설의 날개가 하늘을 가르고 지나갑니다. 목호의 &#0337FF드래곤&r은 분노와 자유를 모두 상징합니다. 오직 진정한 챔피언만이 그들의 폭풍 위를 날아오를 수 있습니다!"
+	]
+	quest.1F14066FF412651B.quest_subtitle: "전투에서 목호를 쓰러뜨리세요!"
+	quest.1F14066FF412651B.title: "관동 4번째 사천왕"
+	quest.1F850DF8E2377EBB.quest_desc: [
+		"아르세우스의 소지품 슬롯에 넣으면 타입이 &#B25AFF독&r 타입으로 변경됩니다."
+		""
+		"제거하면 다시 일반 타입로 돌아갑니다."
+	]
+	quest.1F850DF8E2377EBB.quest_subtitle: "신오 지역 체육관에서 발견됩니다!"
+	quest.1F8E91037AFB1968.quest_desc: [
+		"실버디의 소지품 슬롯에 넣으면 타입이 &#FFC8A9바위&r 타입으로 변경됩니다."
+		""
+		"제거하면 다시 기본 타입로 돌아갑니다."
+	]
+	quest.1F8E91037AFB1968.quest_subtitle: "불길한 시련의 금고에서 무작위로 드롭되며, 로켓단 타워 보스를 처치하여 불길한 시련의 열쇠를 획득하세요!"
+	quest.1FAEC39AEBE3ED15.quest_desc: [""]
+	quest.1FAEC39AEBE3ED15.quest_subtitle: "풀 타입 포켓몬을 쓰러뜨려 풀 테라 조각을 획득하세요!"
+	quest.1FCB04828260D948.quest_desc: [
+		"1. N 솔라라이저를 들고 솔가레오를 우클릭하여 충전하세요."
+		""
+		"2. 충전된 N 솔라라이저로 네크로즈마를 우클릭하여 황혼의 갈기 네크로즈마로 변신시키세요."
+		""
+		"(N 솔라라이저를 장착한 상태에서 황혼의 갈기 네크로즈마를 우클릭하면 &n융합을&r 취소할 수 있습니다)"
+	]
+	quest.1FCB04828260D948.quest_subtitle: "네크로즈마와 솔가레오를 융합하여 황혼의 갈기 네크로즈마를 얻으세요!"
+	quest.1FCB04828260D948.title: "황혼 갈기 네크로즈마 융합"
+	quest.1FEFABC2F67C9F9B.quest_subtitle: "전설의 히드런을 소환하고 포획하세요!"
+	quest.1FEFABC2F67C9F9B.title: "히드런"
+	quest.1FFCF567DCBDBE58.quest_subtitle: "야생에서 발견되는 민트 식물에서 민트 잎을 수집하세요!"
+	quest.202F96DD38F1493B.quest_subtitle: "전설의 쉐이미를 소환하고 포획하세요!"
+	quest.202F96DD38F1493B.title: "쉐이미"
+	quest.204729931C21B30C.quest_subtitle: "엔드 지도 제작대를 제작하세요!"
+	quest.207DFCD298EAEA55.quest_subtitle: "신오 지방에서 영원 아지트를 찾아라!"
+	quest.207DFCD298EAEA55.title: "영원 아지트"
+	quest.20927CA7A8A07DB8.quest_subtitle: "먹이 장소를 찾은 다음, 그곳에 얼음뿌리 당근을 던져 블리자포스를 소환하세요!"
+	quest.20927CA7A8A07DB8.title: "블리자포스"
+	quest.20930D42AB0E8AC8.quest_subtitle: "네더 지도 제작대를 제작하세요!"
+	quest.20A447AA417BA690.quest_desc: [""]
+	quest.20A447AA417BA690.quest_subtitle: "포켓몬을 쓰러뜨리면 아주 낮은 확률로 스텔라 테라피스를 얻을 수 있습니다!"
+	quest.20FC08360393822F.quest_subtitle: "색이 다른 전설의 루기아를 소환하고 잡으세요!"
+	quest.20FC08360393822F.title: "&z색이 다른&r 루기아"
+	quest.214CB99D28FDD8E9.quest_subtitle: "엔드에서 초희귀 몬스터가 등장합니다!"
+	quest.214CB99D28FDD8E9.title: "후파"
+	quest.21C1045078017179.quest_desc: [""]
+	quest.21C1045078017179.quest_subtitle: "정글이나 늪 생물군계에서 복슝 열매를 찾아보세요!"
+	quest.21D1F9211EB00606.quest_desc: ["바위 투구를 제작한 후, &#8B4C33오버월드&r의 지도 제작대에서 빈 지도와 합치면 강석의 체육관 위치 지도를 얻을 수 있습니다!"]
+	quest.21D1F9211EB00606.quest_subtitle: "바위 투구를 제작하세요!"
+	quest.2224196CE7342C1C.quest_desc: [
+		"첫 번째 포켓몬을 선택하셨습니다 — 이제 여정이 시작됩니다!"
+		""
+		"이 지역을 탐험하고, 8명의 체육관 관장들과 모두 싸워 배지를 획득한 뒤, 관동 포켓몬 리그를 향해 나아가세요!"
+		""
+		"&#FF0514체육관 및 리그 맵&r :"
+		"[ { \"text\": \"이곳 클릭!\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"7C0DA6EC2DD8CD24\" } } ]"
+	]
+	quest.2224196CE7342C1C.quest_subtitle: "첫 번째 관동 체육관을 찾아 배지를 모으기 시작하세요!"
+	quest.2224196CE7342C1C.title: "관동 체육관"
+	quest.222994D96CE12AD6.quest_subtitle: "위의 모든 유닛을 사용하여 다양한 로토무 형태를 전환할 수 있는 로토무 카탈로그를 제작하세요!"
+	quest.222994D96CE12AD6.title: "로토무 카탈로그"
+	quest.223BC3A3F166D181.quest_subtitle: "네크로즈마의 두 가지 융합 형태를 모두 획득하세요!"
+	quest.223BC3A3F166D181.title: "태양과 달"
+	quest.226EB6102A8B1BEC.quest_subtitle: "전설의 썬더를 소환하고 잡으세요!"
+	quest.226EB6102A8B1BEC.title: "썬더"
+	quest.237F3FFDE1DC4BD3.quest_subtitle: "열매 변이를 통해 의문 열매를 얻으세요!"
+	quest.23903D381303B616.quest_subtitle: "특정 열매를 사용하고, 프렌드 볼로 잡은 뒤, 돌아다니며 개굴닌자의 친밀도를 최대로 올리세요!"
+	quest.23903D381303B616.title: "개굴닌자 친밀도 올리기"
+	quest.23C6FEC855031A99.quest_desc: [""]
+	quest.23C6FEC855031A99.quest_subtitle: "얼음 타입 포켓몬을 쓰러뜨려 얼음 테라피스를 획득하세요!"
+	quest.240D0D361DCFDC51.quest_desc: [
+		"8개의 &#FF2EAA신오&r 배지를 모두 모았습니다 — 이제 사천왕과 맞설 시간입니다!"
+		""
+		"신오 리그(사막 오아시스)로 가서 도전을 시작하세요. 4명의 멤버를 모두 쓰러뜨리면 신오의 챔피언과 대결할 자격을 얻게 됩니다!"
+		""
+		"&#FF2EAA체육관 및 리그 지도&r :"
+		"[ { \"text\": \"이곳 클릭!\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"0D47E527E6F73D28\" } } ]"
+	]
+	quest.240D0D361DCFDC51.quest_subtitle: "신오 포켓몬 리그를 찾아라!"
+	quest.240D0D361DCFDC51.title: "신오 사천왕"
+	quest.2424867704D491EC.quest_subtitle: "눈 덮인 타이가에서 왕관 첨탑을 찾아라!"
+	quest.2424867704D491EC.title: "왕관 첨탑"
+	quest.243BF5E241A0A0E9.quest_desc: ["썬더 레이더를 제작한 후, &#8B4C33오버월드&r의 지도 제작 테이블에서 빈 지도와 결합하면 썬더 타워 위치 지도를 얻을 수 있습니다!"]
+	quest.243BF5E241A0A0E9.quest_subtitle: "썬더 레이더를 제작하세요!"
+	quest.243BF5E241A0A0E9.title: "썬더 레이더"
+	quest.24608003F59BFAAD.quest_desc: ["불탄 탑 레이더를 제작한 후, &#8B4C33오버월드&r의 지도 제작대에서 빈 지도와 합치면 불탄 탑 지도를 얻을 수 있습니다!"]
+	quest.24608003F59BFAAD.quest_subtitle: "불탄 탑 레이더를 제작하세요!"
+	quest.247178E01879A603.quest_desc: [
+		"1. 테라 오브를 오른손에 든 상태에서 우클릭하여 장착하세요."
+		""
+		"2. 테라스탈화는 전투 중에만 가능합니다: 테라스탈화 버튼을 클릭한 후, 아무 기술이나 선택하세요!"
+	]
+	quest.247178E01879A603.quest_subtitle: "포켓몬을 테라스탈화하세요!"
+	quest.247178E01879A603.title: "테라스탈화"
+	quest.2499570694EF60AF.quest_subtitle: "이 열매 중 하나를 찾아 열매 변이 실험에 사용해 보세요!"
+	quest.2499570694EF60AF.title: "의문 열매 부모"
+	quest.24B57B2D00FAEBD0.quest_subtitle: "열매 변이를 통해 로매 열매를 획득하세요!"
+	quest.24D61C4B2EBF34C8.quest_subtitle: "기라티나를 소환하려면 백금옥을 제작하세요!"
+	quest.24D62E8C78821D15.quest_desc: [
+		"전투에서 동관을 쓰러뜨리고 &#85672A마인&r 배지를 획득하세요!"
+		""
+		"동관의 &#565D70강철타입&r 포켓몬은 금속처럼 단단합니다. 전략을 세워 공격하고 당신의 끈기를 보여주세요!"
+	]
+	quest.24D62E8C78821D15.quest_subtitle: "전투에서 동관을 쓰러뜨리세요!"
+	quest.24D62E8C78821D15.title: "&#85672A마인&r 배지 (동관)"
+	quest.24E79E3C7EBD1918.quest_subtitle: "무한다이노 레이더를 제작하세요!"
+	quest.24EC4F676DEC3112.quest_desc: ["'물의 족자'를 들고 치고마를 우클릭하세요!"]
+	quest.24EC4F676DEC3112.quest_subtitle: "의심스러운 모래나 자갈에 솔을 사용하여 바다 유적지 온실에서 '물의 족자'를 찾아보세요!"
+	quest.250F71452B2E90A1.quest_desc: ["맵 생성 시 배틀 탐지기를 추가하면 구조물 검색 범위를 확장할 수 있으며, 생성된 맵이 이전에 매핑된 적이 없는 구조물을 가리키게 될 것입니다."]
+	quest.250F71452B2E90A1.quest_subtitle: "배틀 탐지기를 제작하세요!"
+	quest.251BFE853F54C109.quest_subtitle: "사바나, 사바나 고원 생물군계에서 초희귀하게 생성됩니다!"
+	quest.251BFE853F54C109.title: "조타구"
+	quest.253CEEA6CD8AF135.quest_subtitle: "야생에서 발견되는 민트 식물에서 민트 잎을 수집하세요!"
+	quest.25A0273D06F317A4.quest_desc: [
+		"1. N 루나라이저를 들고 루나아라를 우클릭하여 충전하세요."
+		""
+		"2. 충전된 N 루나라이저로 네크로즈마를 우클릭하여 '새벽의 날개 네크로즈마'로 변신시키세요."
+		""
+		"(N 루나라이저를 장착한 상태에서 새벽의 날개 네크로즈마를 우클릭하면 &n합체를 &r취소&r할 수 있습니다)"
+	]
+	quest.25A0273D06F317A4.quest_subtitle: "네크로즈마와 루나아라를 융합하여 새벽의 날개 네크로즈마를 얻으세요!"
+	quest.25A0273D06F317A4.title: "새벽의 날개 네크로즈마 융합"
+	quest.25A3CC04D92FCDCF.quest_subtitle: "열매 변이를 통해 고스티 열매를 얻으세요!"
+	quest.2620FDF70D9DDDB1.quest_desc: [
+		"실버디의 소지품 슬롯에 넣으면 타입이 &9고스트&r 타입으로 바뀝니다."
+		""
+		"제거하면 다시 기본 타입로 돌아갑니다."
+	]
+	quest.2620FDF70D9DDDB1.quest_subtitle: "불길한 시련의 금고에서 무작위로 드롭되며, 로켓단 타워 보스를 처치하여 불길한 시련의 열쇠를 획득하세요!"
+	quest.262421074DA89C77.quest_subtitle: "비비초크 씨앗을 심고 비비초크를 수확하세요!"
+	quest.262F3A9A8683B373.quest_subtitle: "신오의 미지근한 바다에서 궁형의 섬을 찾아보세요!"
+	quest.262F3A9A8683B373.title: "궁형의 섬"
+	quest.263FA2DC0869870C.quest_desc: [""]
+	quest.263FA2DC0869870C.quest_subtitle: "'악의 족자'를 사용하여 치고마를 '일격의 태세 우라오스'로 진화시키세요!"
+	quest.263FA2DC0869870C.title: "일격의 태세 스타일 우라오스"
+	quest.264F1FEF03E9ACBC.quest_subtitle: "자수정 꽃봉오리 근처의 무성한 동굴 생물군계에서 초희귀 몬스터가 출현합니다!"
+	quest.264F1FEF03E9ACBC.title: "테라파고스"
+	quest.265BF838C3D8E351.quest_desc: [
+		"아르세우스의 소지품 슬롯에 넣으면 타입이 &b얼음&r 타입으로 바뀝니다."
+		""
+		"제거하면 다시 기본 타입로 돌아갑니다."
+	]
+	quest.265BF838C3D8E351.quest_subtitle: "신오 지역 체육관에서 발견됩니다!"
+	quest.2682C0514501D6F3.quest_subtitle: "로켓단 갑옷을 제작하세요!"
+	quest.2682C0514501D6F3.title: "로켓단 갑옷"
+	quest.268606FA070169BD.title: "개굴반장으로 진화하세요"
+	quest.26B69F36C306857A.quest_subtitle: "민트 식물을 채집하여 민트 씨앗을 모으세요!"
+	quest.271867977D0D18B1.quest_desc: [
+		"실버디의 소지품 슬롯에 넣으면 타입이 &0악&r 타입으로 변경됩니다."
+		""
+		"제거하면 다시 기본 타입로 돌아갑니다."
+	]
+	quest.271867977D0D18B1.quest_subtitle: "불길한 시련의 금고에서 무작위로 드롭되며, 로켓단 타워 보스를 처치하여 불길한 시련의 열쇠를 획득하세요!"
+	quest.272D2B73C664B23B.quest_subtitle: "신오의 깊고 차가운 바다에서 가라앉은 유적을 찾아라!"
+	quest.272D2B73C664B23B.title: "침몰한 유적"
+	quest.273FD269DFCF1BA2.quest_desc: [""]
+	quest.273FD269DFCF1BA2.quest_subtitle: "회복 기계에 &#93642D조개 화석&r을 사용하여 암나이트를 되살리세요!"
+	quest.273FD269DFCF1BA2.title: "암나이트 부활"
+	quest.277EA1CF5BC5C012.quest_subtitle: "하늘 기둥에서 피아나를 쓰러뜨려 에테르 보석을 획득하세요!"
+	quest.27872BA4AB3614A9.quest_subtitle: "모든 오버월드 생물군계 또는 철 블록 근처 해변에서 드물게 생성됩니다!"
+	quest.27872BA4AB3614A9.title: "멜탄"
+	quest.27901C6B55463F9F.quest_subtitle: "열매 변이를 통해 위키 열매를 획득하세요!"
+	quest.2791B6E3D2370A22.quest_desc: ["얼음 리본을 제작한 후, &#8B4C33오버월드&r의 지도 제작대에서 빈 지도와 합치면 무청 체육관 위치 지도를 얻을 수 있습니다!"]
+	quest.2791B6E3D2370A22.quest_subtitle: "얼음 리본을 만드세요!"
+	quest.27A08743FA9FC83C.quest_subtitle: "바람이 부는 숲 생물군계에서 등장합니다!"
+	quest.27A08743FA9FC83C.title: "코바르온"
+	quest.2816FB2751FADB21.quest_desc: [
+		"전투에서 유채를 쓰러뜨리고 &2포리스트&r 배지를 획득하세요!"
+		""
+		"유채의 &#386A48풀타입&r 포켓몬은 자연의 힘에 뿌리를 두고 있습니다. 그녀의 전술을 능가하고, 매 턴마다 더 강해지세요!"
+	]
+	quest.2816FB2751FADB21.quest_subtitle: "전투에서 유채를 쓰러뜨리세요!"
+	quest.2816FB2751FADB21.title: "&2포리스트&r 배지 (유채)"
+	quest.283B4243B6B3A6A6.quest_desc: ["프리져 레이더를 제작한 후, &#8B4C33오버월드&r의 지도 제작대에서 빈 지도와 합치면 프리져의 탑 위치 지도를 얻을 수 있습니다!"]
+	quest.283B4243B6B3A6A6.quest_subtitle: "프리져 레이더 제작!"
+	quest.285042710E3529BB.quest_subtitle: "데이터 모니터, 화석 분석기, 복원 탱크를 사용하여 복원 기계를 만들어 보세요!"
+	quest.285042710E3529BB.title: "복원 기계"
+	quest.2858A648FEA7EBCB.quest_subtitle: "악몽 직조기를 제작하여 다크라이를 소환하세요!"
+	quest.286112A95927CD9B.quest_desc: ["지우의 열쇠를 제작한 후, &#8B4C33오버월드&r의 지도 제작대에서 빈 지도와 결합하면 지우의 집 위치 지도를 얻을 수 있습니다!"]
+	quest.286112A95927CD9B.quest_subtitle: "지우의 열쇠를 제작하세요!"
+	quest.28AC8F93C0222129.quest_desc: ["가이오가 레이더를 제작한 후, &#8B4C33오버월드&r의 지도 제작대에서 빈 지도와 결합하면 바다의 사원 위치를 표시한 지도를 얻을 수 있습니다!"]
+	quest.28AC8F93C0222129.quest_subtitle: "가이오가 레이더를 제작하세요!"
+	quest.28C4C6BEB823747E.quest_desc: [
+		"전투에서 칸나를 물리치고 관동 사천왕을 통과하세요!"
+		""
+		"차분하고, 집중력이 뛰어나며, &b얼음&r 그 자체보다 더 차갑다. 칸나의 냉기는 당신의 힘뿐만 아니라 인내심까지 시험한다. 그녀의 얼어붙은 결의를 녹여내고, 따뜻한 마음만 있다면 어떤 서리도 깨뜨릴 수 있음을 보여줘라!"
+	]
+	quest.28C4C6BEB823747E.quest_subtitle: "전투에서 칸나를 쓰러뜨리세요!"
+	quest.28C4C6BEB823747E.title: "관동 첫번째 사천왕"
+	quest.28DB92A970FE1FAF.quest_desc: [
+		"토네로스, 볼트로스, 랜드로스를 마우스 오른쪽 버튼으로 클릭하면 화신폼과 영물폼을 전환할 수 있습니다."
+		""
+		"다시 마우스 오른쪽 버튼을 클릭하면 원래대로 돌아갑니다."
+	]
+	quest.28DB92A970FE1FAF.quest_subtitle: "의심스러운 모래나 자갈에 붓을 사용하여 사막 피라미드에서 비추는 거울을 찾아보세요!"
+	quest.2906F0F05F902938.quest_desc: ["다홍꿀을 들고 춤추새를 우클릭하면 이글이글 스타일로 형태가 바뀝니다."]
+	quest.2906F0F05F902938.quest_subtitle: "다홍꿀을 만들어 보세요!"
+	quest.2977241474116251.quest_desc: [
+		"전투에서 마티스를 쓰러뜨리고 &#FFC84E오렌지&r 배지를 획득하세요!"
+		""
+		"마티스는 &#FFD861번개&r를 무기처럼 다룹니다. 단단한 땅에 발을 디디고, 진정한 힘은 전압에서만 나오는 것이 아님을 보여주세요"
+	]
+	quest.2977241474116251.quest_subtitle: "전투에서 마티스를 쓰러뜨리세요!"
+	quest.2977241474116251.title: "&#FFC84E오렌지&r 배지 (마티스)"
+	quest.2A13BBA8B0CB64C7.quest_desc: [
+		"전투에서 시바를 물리치고 관동 사천왕을 통과하세요!"
+		""
+		"규율 없이는 힘은 무용지물이다. 시바의 &#FF050A격투&r의 힘은 대지를 뒤흔들지만, 심신에 균형을 갖춘 자만이 그의 위력을 견뎌낼 수 있다. 굳건히 버티고 — 정곡을 노려라!"
+	]
+	quest.2A13BBA8B0CB64C7.quest_subtitle: "전투에서 시바를 쓰러뜨리세요!"
+	quest.2A13BBA8B0CB64C7.title: "관동 두번째 사천왕"
+	quest.2A3C737A6FADD814.quest_desc: [
+		"전투에서 이향을 물리치고 &4라이징&r 배지를 획득하세요!"
+		""
+		"이향은 &#0337FF드래곤 종족&r을 타의 추종을 불허하는 자부심과 사나움으로 지휘합니다. 그녀의 고대의 힘에 정면으로 맞서 진정한 드래곤 마스터의 심장을 보여주세요!"
+	]
+	quest.2A3C737A6FADD814.quest_subtitle: "전투에서 이향을 물리치세요!"
+	quest.2A3C737A6FADD814.title: "&4라이징&r 배지 (이향)"
+	quest.2AB22FBCCBE616CF.quest_desc: [
+		"실버디의 소지품 슬롯에 넣으면 타입이 &4격투&r 타입으로 바뀝니다."
+		""
+		"제거하면 다시 기본 타입로 돌아갑니다."
+	]
+	quest.2AB22FBCCBE616CF.quest_subtitle: "불길한 시련의 금고에서 무작위로 드롭되며, 로켓단 타워 보스를 처치하여 불길한 시련의 열쇠를 획득하세요!"
+	quest.2ACF5CDFD9CBEFB9.quest_desc: [""]
+	quest.2ACF5CDFD9CBEFB9.quest_subtitle: "아강의 닻을 제작하세요!"
+	quest.2ACF5CDFD9CBEFB9.title: "아강의 닻"
+	quest.2AE6E5549700EC75.quest_subtitle: "날씨가 맑을 때 황무지 생물군계에서 초희귀하게 생성됩니다!"
+	quest.2AE6E5549700EC75.title: "랜드로스"
+	quest.2AF4D27B114E23C8.quest_desc: ["게노세크트의 소지품 슬롯에 넣으면 테크노 버스터가 &#4E9FFF물&r타입으로 변경됩니다."]
+	quest.2AF4D27B114E23C8.quest_subtitle: "카세트 제작!"
+	quest.2B5A28ED76680107.quest_subtitle: "야생에서 발견되는 민트 식물에서 민트 잎을 수집하세요!"
+	quest.2BE64797938C8D59.quest_subtitle: "모든 오버월드 생물군계에서 드물게 등장합니다!"
+	quest.2BE64797938C8D59.title: "춤추새를 잡으세요"
+	quest.2BF6DD924F845A8E.quest_desc: [
+		"전투에서 무청을 물리치고 &b글레이셔&r 배지를 획득하세요!"
+		""
+		"무청의 &b얼음 타입&r 포켓몬이 정교한 기술로 전장을 얼어붙게 만듭니다. 전략을 다듬어 서리를 뚫고 나가세요!"
+	]
+	quest.2BF6DD924F845A8E.quest_subtitle: "전투에서 무청을 쓰러뜨리세요!"
+	quest.2BF6DD924F845A8E.title: "&b글레이셔&r 배지 (흰색)"
+	quest.2C65BDD42AD0C2B6.quest_subtitle: "벚나무숲 생물군계에서 초희귀 몬스터가 등장합니다!"
+	quest.2C65BDD42AD0C2B6.title: "치고마"
+	quest.2CA4B6D2F3014C50.quest_desc: [""]
+	quest.2CA4B6D2F3014C50.quest_subtitle: "모든 코블몬 &#CAFF63식물&r을 모으세요!"
+	quest.2CA4B6D2F3014C50.title: "모두 심어야 해!"
+	quest.2CCCECBF03448AD1.quest_desc: ["무거운 아령을 제작한 후, &#8B4C33오버월드&r의 지도 제작대에서 빈 지도와 합치면 사도의 체육관 위치 지도를 얻을 수 있습니다!"]
+	quest.2CCCECBF03448AD1.quest_subtitle: "무거운 아령을 제작하세요!"
+	quest.2CD572C995D20DFC.quest_subtitle: "열매 변이를 통해 애터 열매를 얻으세요!"
+	quest.2D3BF583B8B93EDA.quest_subtitle: "관동의 네더 황무지 생물군계에서 파이어의 탑을 찾아라!"
+	quest.2D3BF583B8B93EDA.title: "파이어의 탑"
+	quest.2D52E8CCBB38730C.quest_subtitle: "지가르데 큐브를 제작하세요!"
+	quest.2D547F08DB303F02.quest_subtitle: "전설의 레지록을 소환하고 잡으세요!"
+	quest.2D547F08DB303F02.title: "레지록"
+	quest.2D5997E5AEE170C5.quest_subtitle: "Y 좌표 -5에서 -19 사이의 메가사이트를 찾으세요!"
+	quest.2D5997E5AEE170C5.title: "메가사이트"
+	quest.2D8B2A8806CCDB1F.quest_subtitle: "로토무의 카탈로그를 사용하여 원하는 형태로 변신시켜 보세요!"
+	quest.2D8B2A8806CCDB1F.title: "로토무 카탈로그 사용"
+	quest.2D8E89E7C2432F4D.quest_subtitle: "버섯 들판, 겨울 신기루 섬 생물군계에서 초희귀하게 생성됩니다!"
+	quest.2D8E89E7C2432F4D.title: "비크티니"
+	quest.2DAD8D2916082EB6.quest_desc: ["비가 올 때 3배의 확률로 생성됩니다!"]
+	quest.2DAD8D2916082EB6.quest_subtitle: "불탄 탑 근처에서 색이 다른 스이쿤을 잡으세요!"
+	quest.2DAD8D2916082EB6.title: "&z색이 다른&r 스이쿤"
+	quest.2DB5AD09C2F41A96.quest_desc: ["비가 올 때 3배의 확률로 생성됩니다!"]
+	quest.2DB5AD09C2F41A96.quest_subtitle: "불탄 탑 근처에서 스이쿤을 잡으세요!"
+	quest.2DB5AD09C2F41A96.title: "스이쿤"
+	quest.2DCB40C7A6DD0273.quest_subtitle: "황무지, 사막, 사바나, 초원, 숲, 눈 덮인 사면, 험준한 봉우리, 얼어붙은 봉우리, 바위 봉우리 생물군계에서 드물게 생성됩니다!"
+	quest.2DCB40C7A6DD0273.title: "무쇠바퀴"
+	quest.2DE259C0F3243EB7.quest_desc: [
+		"전투에서 풍 과 란을 물리치고 &#FF85F6마인드&r 배지를 획득하세요!"
+		""
+		"&#8F316B에스퍼&r 듀오의 능력은 정신력과 전략 모두를 시험합니다. 그들을 능가하여 당신의 정신력을 증명하세요!"
+	]
+	quest.2DE259C0F3243EB7.quest_subtitle: "전투에서 풍 과 란을 물리치세요!"
+	quest.2DE259C0F3243EB7.title: "&#FF85F6마인드&r 배지 (풍 란)"
+	quest.2E00F71F43D7D6B8.quest_subtitle: "열매 변이를 통해 캄라 열매를 얻으세요!"
+	quest.2ECD210FE1AE199A.quest_subtitle: "이 열매 중 아무 개나 찾아서 열매 변이 실험에 사용해 보세요!"
+	quest.2ECD210FE1AE199A.title: "과사 열매 부모"
+	quest.2ECDCAFC38B1B39D.quest_desc: [""]
+	quest.2ECDCAFC38B1B39D.quest_subtitle: "휘웅의 메가 팔찌를 제작하세요!"
+	quest.2ECDCAFC38B1B39D.title: "휘웅의 메가 팔찌"
+	quest.2ED47CB2DE44934C.quest_subtitle: "사바나, 사바나 고원, 정글 생물군계에서 초희귀하게 생성됩니다!"
+	quest.2ED47CB2DE44934C.title: "카푸꼬꼬꼭"
+	quest.2F20C7A51192EF19.quest_subtitle: "신오 지방의 벚나무 숲에서 진실 호수를 찾아보세요!"
+	quest.2F20C7A51192EF19.title: "진실 호수"
+	quest.2F2D46FF0813472E.quest_desc: [""]
+	quest.2F2D46FF0813472E.quest_subtitle: "다이맥스 밴드를 제작하고 우클릭하여 장착하세요!"
+	quest.2F2D46FF0813472E.title: "다이맥스 밴드"
+	quest.2F839A37AE569CB0.quest_subtitle: "전설의 파오젠을 잡으려면 동파의 사당을 열어라!"
+	quest.2F839A37AE569CB0.title: "파오젠"
+	quest.2FECCE4B4398F959.quest_desc: [""]
+	quest.2FECCE4B4398F959.quest_subtitle: "로켓단 타워 안에서 아테나를 쓰러뜨려 복제 촉매를 획득하세요!"
+	quest.2FECCE4B4398F959.title: "복제 촉매"
+	quest.302EE1407782DA2D.quest_subtitle: "비가 올 때 초원, 숲, 눈 덮인 사면, 들쭉날쭉한 봉우리, 얼어붙은 봉우리, 바위 봉우리 생물군계에서 매우 드물게 생성됩니다!"
+	quest.302EE1407782DA2D.title: "굽이치는물결"
+	quest.303B99B8CF539610.quest_subtitle: "이 열매 중 아무 개나 찾아서 열매 변이 실험에 사용해 보세요!"
+	quest.303B99B8CF539610.title: "자뭉 열매 부모"
+	quest.30701FA179E7A9B8.quest_subtitle: "황무지, 사막, 사바나 생물군계에서 드물게 등장합니다!"
+	quest.30701FA179E7A9B8.title: "모래털가죽"
+	quest.30968294F1D8DC44.quest_desc: [""]
+	quest.30968294F1D8DC44.quest_subtitle: "황금 포케내비를 제작하세요!"
+	quest.30968294F1D8DC44.title: "골든 포케내비"
+	quest.30A8BC03A77783FB.quest_subtitle: "열매 변이를 통해 키 열매를 획득하세요!"
+	quest.30C47CEC596E11F7.quest_subtitle: "야생에서 발견되는 민트 식물에서 민트 잎을 수집하세요!"
+	quest.30EC943C398AD3D4.quest_subtitle: "이 아이템들을 모아 포케내비를 제작하세요!"
+	quest.30EC943C398AD3D4.title: "포케내비 제작 아이템"
+	quest.30F6A0BB697E49FD.quest_desc: [
+		"&#66994B1.&r 필요한 수의 지가르데 세포와 코어를 지가르데 큐브에 넣으세요."
+		""
+		"&#66994B2.&r 지가르데 큐브를 들고 있는 상태에서 재조립 장치를 마우스 오른쪽 버튼으로 클릭하세요."
+		""
+		"&#66994B3.&r 조립 시간:"
+		""
+		"   - 10% 체력: 2분."
+		""
+		"   - 50% 체력: 5분."
+		""
+		"   - 완료 시간: 10분."
+		""
+		"&#66994B4.&r 화면이 초록색으로 변하면, 포켓볼을 들고 재조립 장치에 우클릭하여 지가르드를 획득하세요."
+		""
+		"&#66994B5.&r '퍼펙트 폼'은 지가르데의 HP가 50% 이하로 떨어졌을 때 전투 중에만 발동합니다."
+	]
+	quest.30F6A0BB697E49FD.title: "지가르데"
+	quest.30F9E05BD7CB7F1B.quest_desc: [
+		"전투에서 멜리사를 물리치고 &#B57FFF레릭&r 배지를 획득하세요!"
+		""
+		"멜리사의 &9유령형&r 포켓몬이 교활하게 전장을 배회하고 있습니다. 그림자와 맞서 당신의 용기를 증명하세요!"
+	]
+	quest.30F9E05BD7CB7F1B.quest_subtitle: "전투에서 멜리사를 쓰러뜨리세요!"
+	quest.30F9E05BD7CB7F1B.title: "&#B57FFF레릭&r 배지 (멜리사)"
+	quest.3137EBD2241E3768.quest_subtitle: "루기아를 그림자 형태로 바꾸려면 그림자 영혼의 돌을 제작하세요!"
+	quest.3197E3F5B0859FA6.quest_subtitle: "사령관 주피터를 처치하여 예리함의 증명을 획득하세요!"
+	quest.319866CDE3C64773.quest_desc: [""]
+	quest.319866CDE3C64773.quest_subtitle: "화석 기계에서 고대 DNA와 복제 촉매를 사용하여 뮤츠를 되살리세요!"
+	quest.319866CDE3C64773.title: "뮤츠"
+	quest.31ACB00AA6935B90.quest_subtitle: "전설의 그란돈을 소환하고 잡으세요!"
+	quest.31ACB00AA6935B90.title: "그란돈"
+	quest.31FDA9EA436CB998.quest_subtitle: "전설의 아르세우스를 소환하고 포획하세요!"
+	quest.31FDA9EA436CB998.title: "아르세우스"
+	quest.32EB64ED2BE6760A.quest_desc: [""]
+	quest.32EB64ED2BE6760A.quest_subtitle: "에스퍼 타입 포켓몬을 쓰러뜨려 에스퍼 테라 조각을 획득하세요!"
+	quest.32FB5CC9A6106BF0.quest_subtitle: "호연의 꽃피는 고원 생물군계에서 소원의 동굴을 찾아보세요!"
+	quest.32FB5CC9A6106BF0.title: "소원의 동굴"
+	quest.333F585F874B36D2.quest_desc: [""]
+	quest.333F585F874B36D2.quest_subtitle: "대나무, 산, 타이가 생물군계에서 바비리 열매를 찾아보세요!"
+	quest.33414DA21AA2E0C6.quest_subtitle: "전설의 딩루를 잡으려면 진토의 사당을 열어라!"
+	quest.33414DA21AA2E0C6.title: "딩루"
+	quest.3342C958DD79F9DC.quest_subtitle: "열매 변이를 통해 규살 열매를 얻으세요!"
+	quest.334459244F006053.quest_desc: ["천둥번개가 칠 때 3배의 확률로 생성됩니다!"]
+	quest.334459244F006053.quest_subtitle: "불탄 탑 근처에서 색이 다른 라이코를 잡으세요!"
+	quest.334459244F006053.title: "&z색이 다른&r 라이코"
+	quest.335402653A555691.quest_desc: [
+		"1. 유전자쐐기를 들고 레시라무를 우클릭하여 충전하세요."
+		""
+		"2. 충전된 유전자쐐기를 들고 큐레무를 우클릭하여 화이트 큐레무로 변신시키세요."
+		""
+		"(유전자쐐기를 가진 화이트 큐레무을 마우스 오른쪽 버튼으로 클릭하면 &n융합을 취소&r할 수 있습니다)"
+	]
+	quest.335402653A555691.quest_subtitle: "큐레무과 레시라무를 융합하면 화이트 큐레무를 얻을 수 있습니다!"
+	quest.335402653A555691.title: "화이트 큐레무 융합"
+	quest.338CAF0A4F898F95.quest_subtitle: "달콤한 맥스 수프를 만들려면 다이꿀을 만들어 주세요!"
+	quest.338CAF0A4F898F95.title: "다이꿀"
+	quest.3393A14A85A1E4A0.quest_subtitle: "악지 및 모든 숲 생물군계에서 초희귀하게 생성됩니다!"
+	quest.3393A14A85A1E4A0.title: "제라오라"
+	quest.339A8CC6D311E474.quest_subtitle: "얼어붙은 봉우리, 역고드름, 눈 덮인 평원, 프로즌 리버, 재그드 피크, 스노우 비치, 스노우 플레인, 스노우 슬로프 생물군계에서 드물게 생성됩니다!"
+	quest.339A8CC6D311E474.title: "무쇠보따리"
+	quest.33EDF5C423E850DA.quest_subtitle: "밤에 어두운숲과 엔드 생물군계에서 초희귀하게 생성됩니다!"
+	quest.33EDF5C423E850DA.title: "루나아라"
+	quest.33EEC20142FBF5E8.quest_desc: [
+		"전투에서 철구를 물리치고 &#46ABFF너클&r 배지를 획득하세요!"
+		""
+		"철구의 &#FF050A격투-타입&r 포켓몬은 빠르고 강력하게 공격합니다. 재치를 발휘해 상대를 제압하고 승리를 쟁취하세요!"
+	]
+	quest.33EEC20142FBF5E8.quest_subtitle: "전투에서 철구를 쓰러뜨리세요!"
+	quest.33EEC20142FBF5E8.title: "&#46ABFF너클&r 배지 (철구)"
+	quest.34144BB3D56283D4.quest_desc: [""]
+	quest.34144BB3D56283D4.quest_subtitle: "점적석, 무성한, 으스스한, 늪 또는 타이가 생물군계에서 수불 열매를 찾아보세요!"
+	quest.3465440E3F77623C.quest_subtitle: "소울 샌드 계곡에서 진토의 사당을 찾으세요!"
+	quest.3465440E3F77623C.title: "진토의 사당"
+	quest.34830EF8CA75A8B8.quest_subtitle: "뇌우가 치는 동안 바람이 세찬 언덕 및 바람이 세찬 사바나 생물군계에서 초희귀하게 생성됩니다!"
+	quest.34830EF8CA75A8B8.title: "볼트로스"
+	quest.348DCA4DE302CEF8.quest_desc: ["전설적인 구조물의 지도를 제작하는 데 사용됩니다."]
+	quest.348DCA4DE302CEF8.quest_subtitle: "포켓 레이더를 만들어 보세요!"
+	quest.34ED97CB94A2C48E.quest_desc: ["C 키(또는 \"요약 보기\"로 설정한 키)를 눌러 첫 번째 포켓몬을 고르세요!"]
+	quest.34ED97CB94A2C48E.quest_subtitle: "첫 번째 포켓몬을 선택하세요!"
+	quest.34ED97CB94A2C48E.title: "스타팅 선택"
+	quest.34FF76951665936A.quest_desc: ["드래곤 지느러미를 제작한 후, &#8B4C33오버월드&r의 지도 제작대에서 빈 지도와 결합하면 신오 리그 위치 지도를 얻을 수 있습니다!"]
+	quest.34FF76951665936A.quest_subtitle: "드래곤 지느러미를 제작하세요!"
+	quest.355E658B216DCC2A.quest_subtitle: "신오에서 풍력 발전소를 찾아라!"
+	quest.355E658B216DCC2A.title: "풍력 발전소"
+	quest.35693050C289BDBB.quest_subtitle: "전설의 펄기아를 소환하고 잡으세요!"
+	quest.35693050C289BDBB.title: "펄기아"
+	quest.35861957E0DB31E6.quest_desc: ["빛나는 복제 촉매는 흔들풍손이 있는 희귀한 로켓 타워 변종에서 찾을 수 있습니다!"]
+	quest.35861957E0DB31E6.quest_subtitle: "화석 기계에서 '고대 DNA'와 '빛나는 복제 촉매'를 사용하여 색이 다른 뮤츠를 되살리세요!"
+	quest.35861957E0DB31E6.title: "&z색이 다른&r 뮤츠"
+	quest.35D7BD22E3177EB9.quest_desc: [""]
+	quest.35D7BD22E3177EB9.quest_subtitle: "&2진화 아이템&r을 모두 모으면 마스터볼을 얻을 수 있습니다!"
+	quest.35D7BD22E3177EB9.title: "모두 진화시켜야 해!"
+	quest.3638994A7F17AFED.quest_desc: [
+		"전투에서 윤진을 물리치고 &#0560FF레인&r 배지를 획득하세요!"
+		""
+		"윤진의 &#66A9FF물타입&r 포켓몬은 힘과 정밀함을 겸비해 움직입니다. 전투의 흐름을 잘 읽어 승리를 쟁취하세요!"
+	]
+	quest.3638994A7F17AFED.quest_subtitle: "전투에서 윤진을 쓰러뜨리세요!"
+	quest.3638994A7F17AFED.title: "&#0560FF레인&r 배지 (윤진)"
+	quest.3686738AFEA5C4D8.quest_subtitle: "루나 헨지 유적을 찾아라!"
+	quest.3686738AFEA5C4D8.title: "루나 헨지 유적"
+	quest.36A0DF7E5E26BF36.quest_subtitle: "하늘 기둥에서 아쿠아단의 아강을 쓰러뜨려 원시 보석을 획득하세요!"
+	quest.36B24DE8AA40DC42.quest_subtitle: "낮 시간대에 사바나, 사바나 고원, 엔드 생물군계에서 초희귀하게 생성됩니다!"
+	quest.36B24DE8AA40DC42.title: "솔가레오"
+	quest.36EFDB701FDBBDA8.quest_desc: [""]
+	quest.36EFDB701FDBBDA8.quest_subtitle: "메가 크리스탈을 부수면 원석 상태의 메가 스톤을 얻을 수 있습니다!"
+	quest.36EFDB701FDBBDA8.title: "메가 스톤"
+	quest.370185762ECC6693.quest_subtitle: "하늘 기둥에서 마그마단 마적을 쓰러뜨려 황폐 보석을 획득하세요!"
+	quest.3702E45E52CAC978.quest_subtitle: "열매 변이를 통해 과사 열매를 얻으세요!"
+	quest.371AC9855026DC52.quest_desc: [
+		"전투에서 암페어를 쓰러뜨리고 &#FFDE43다이나모&r 배지를 획득하세요!"
+		""
+		"암페어의 &#FFD861전기타입&r 포켓몬은 번개처럼 빠른 속도로 공격합니다. 경계를 늦추지 말고 적절한 타이밍에 공격하세요!"
+	]
+	quest.371AC9855026DC52.quest_subtitle: "전투에서 암페어를 쓰러뜨리세요!"
+	quest.371AC9855026DC52.title: "&#FFDE43다이나모&r 배지 (암페어)"
+	quest.372621CC96F62BC8.quest_desc: ["굴레의 항아리를 들고 후파를 우클릭하면 감금 형태와 해방 형태를 전환할 수 있습니다."]
+	quest.372621CC96F62BC8.quest_subtitle: "의심스러운 모래나 자갈에 붓을 사용하여 사막 피라미드에서 굴레의 항아리를 찾아보세요!"
+	quest.372E0C9F6FA9F616.quest_desc: ["파티가 꽉 찼을 때 포켓몬을 보관하고 꺼내며 정리하는 데 사용됩니다!"]
+	quest.372E0C9F6FA9F616.quest_subtitle: "PC를 제작하세요!"
+	quest.372E0C9F6FA9F616.title: "PC"
+	quest.372FB6769B427C4F.quest_subtitle: "화산 속에 숨겨진 붉은 구슬을 찾아 원시 그란돈을 해방하세요!"
+	quest.37314753EFADA342.quest_subtitle: "신오 지역의 눈 덮인 타이가에서 설원 신전을 찾아보세요!"
+	quest.37314753EFADA342.title: "설원 신전"
+	quest.3735B0EF06CACBA5.quest_subtitle: "불의 돌을 사용하여 이브이를 진화시키세요!"
+	quest.3735B0EF06CACBA5.title: "부스터"
+	quest.37C314264039C307.quest_desc: [
+		"전투에서 시바를 물리치고 성도의 엘리트 4를 통과하세요!"
+		""
+		"시바의 힘은 끊임없는 훈련을 통해 단련되었습니다. 그의 &#FF050A격투-타입&r와 정면으로 맞서, 어떤 주먹보다 강한 결의를 보여주세요!"
+	]
+	quest.37C314264039C307.quest_subtitle: "전투에서 시바를 쓰러뜨리세요!"
+	quest.37C314264039C307.title: "성도 3번째 사천왕"
+	quest.382C44153E94B2B3.quest_desc: [""]
+	quest.382C44153E94B2B3.quest_subtitle: "복원 장치에 &#AFB8FF턱 화석&r을 사용하여 티고라스를 되살리세요!"
+	quest.382C44153E94B2B3.title: "티고라스 부활"
+	quest.3892A3835F8A5B21.quest_subtitle: "열매 변이를 통해 슈박 열매를 얻으세요!"
+	quest.38A5DC525C3E058B.quest_subtitle: "Y 좌표 -20에서 -32 사이에서 메가로이드를 찾아보세요!"
+	quest.38A5DC525C3E058B.title: "메가로이드"
+	quest.38EA125092BA648A.quest_subtitle: "라디오 타워에서 '합성 매트릭스'를 찾아보세요!"
+	quest.38EA125092BA648A.title: "합성 매트릭스"
+	quest.3914EBF6677C4087.quest_desc: [
+		"전투에서 국화를 물리치고 관동 엘리트 4를 통과하세요!"
+		""
+		"국화는 시간보다 오래된 그림자들을 지배합니다. 그녀의 &9유령 같은&r 시련에 맞서, 어둠 속에서 결코 사라지지 않는 유일한 빛은 용기뿐임을 증명하세요!"
+	]
+	quest.3914EBF6677C4087.quest_subtitle: "전투에서 국화를 물리치세요!"
+	quest.3914EBF6677C4087.title: "관동 3번째 사천왕"
+	quest.395361D15ACEBC50.quest_subtitle: "보름달 섬을 찾아라!"
+	quest.395361D15ACEBC50.title: "보름달 섬"
+	quest.39541AEF900E4E67.quest_desc: ["게노세크트트의 소지품 슬롯에 넣으면 테크노 블라스트가 &b얼음&r 타입으로 변경됩니다."]
+	quest.39541AEF900E4E67.quest_subtitle: "카세트 제작!"
+	quest.3988D3D04D4D8C1C.quest_subtitle: "큐레무와 제크로무 또는 레시라무를 융합하기 위해 유전자쐐기를 제작하세요!"
+	quest.3988D3D04D4D8C1C.title: "유전자쐐기"
+	quest.3990C767657CBBB2.quest_subtitle: "모든 숲 생물군계에서 초희귀하게 생성됩니다!"
+	quest.3990C767657CBBB2.title: "자마젠타"
+	quest.399FE206D33FF43C.quest_subtitle: "모든 타이가 생물군계에서 초희귀하게 생성됩니다!"
+	quest.399FE206D33FF43C.title: "마기아나"
+	quest.39B1CF061B735BA7.quest_desc: [
+		"전투에서 규리를 물리치고 &#7FA6FF스틸&r 배지를 획득하세요!"
+		""
+		"규리의 &#565D70강철 타입&r은 고요한 힘과 흔들리지 않는 방어력으로 빛납니다. 용기를 내어 그녀의 철석같은 결의를 꺾고, 진정한 마음 앞에서는 금속조차도 휘어질 수 있음을 보여주세요!"
+	]
+	quest.39B1CF061B735BA7.quest_subtitle: "전투에서 규리를 쓰러뜨리세요!"
+	quest.39B1CF061B735BA7.title: "&#7FA6FF스틸&r 배지 (규리)"
+	quest.39C0487D95E8D001.quest_desc: ["강철 삽을 제작한 후, &#8B4C33오버월드&r 내 어느 지도 제작대에서나 빈 지도와 결합하여 동관의 체육관 위치 지도를 획득하세요!"]
+	quest.39C0487D95E8D001.quest_subtitle: "강철 삽을 제작하세요!"
+	quest.39CA3E8FE27D5EB3.quest_subtitle: "밤에 사막 생물군계에서 드물게 등장합니다!"
+	quest.39CA3E8FE27D5EB3.title: "무쇠손"
+	quest.3A3EF6A3704F2057.quest_desc: [""]
+	quest.3A3EF6A3704F2057.quest_subtitle: "테라 조각 50개를 사용하여 포켓몬의 테라 타입을 변경하세요!"
+	quest.3A3EF6A3704F2057.title: "테라 유형 변경"
+	quest.3A53AFD2DDCA465C.quest_subtitle: "열매 변이를 통해 야타비 열매를 얻으세요!"
+	quest.3A5DDBE47841AD25.quest_desc: [""]
+	quest.3A5DDBE47841AD25.quest_subtitle: "무성한 동굴에서 다이 버섯을 찾아라!"
+	quest.3A5DDBE47841AD25.title: "다이 버섯"
+	quest.3AABAE3F1725ED6A.quest_desc: [""]
+	quest.3AABAE3F1725ED6A.quest_subtitle: "격투 타입 포켓몬을 쓰러뜨려 '격투 테라 조각'을 획득하세요!"
+	quest.3AD8315E4A9E02DA.quest_subtitle: "색이 다른 전설의 프리져를 소환하고 잡으세요!"
+	quest.3AD8315E4A9E02DA.title: "&z색이 다른&r 프리져"
+	quest.3ADC0E6772867AE0.quest_desc: [
+		"호연의 사천왕을 통과하려면 전투에서 회연을 쓰러뜨리세요!"
+		""
+		"회연의 &9고스트&r 포켓몬은 교묘하고 예측하기 어렵습니다. 집중력을 잃지 말고 그녀의 움직임을 예측하여 승리를 쟁취하세요!"
+	]
+	quest.3ADC0E6772867AE0.quest_subtitle: "전투에서 회연을 물리치세요!"
+	quest.3ADC0E6772867AE0.title: "호연 2번째 사천왕"
+	quest.3B2DBFFAFC4D3E0C.quest_subtitle: "콩 씨앗을 심고 콩을 수확하세요!"
+	quest.3B9D8B88C5831C97.quest_desc: ["두목 반지를 제작한 후, &#8B4C33오버월드&r의 지도 제작대에서 빈 지도와 합치면 비주기 체육관 위치 지도를 얻을 수 있습니다!"]
+	quest.3B9D8B88C5831C97.quest_subtitle: "두목 반지를 제작하세요!"
+	quest.3BDDD63911C262AB.quest_desc: ["게노세크트의 소지품 슬롯에 넣으면 테크노 블라스트가 &c불&r타입으로 변경됩니다."]
+	quest.3BDDD63911C262AB.quest_subtitle: "카세트 제작!"
+	quest.3BDFE1B5955FCF42.quest_subtitle: "시련 회당의 '불길한 금고'나 엔드 시티, 네더 요새의 전리품 상자에서 '위치 추적 칩'을 보상으로 획득하세요!"
+	quest.3C38E3482344D27A.quest_desc: [""]
+	quest.3C38E3482344D27A.quest_subtitle: "복원 기계에 &#FF8920비밀의 호박&r을 사용하여 프테라를 되살리세요!"
+	quest.3C38E3482344D27A.title: "프테라 부활시키기"
+	quest.3C5CFFEFA814D04D.quest_desc: [""]
+	quest.3C5CFFEFA814D04D.quest_subtitle: "복원 기계에 &6화석새&r와 &#A0FF4A화석용&r을 사용하여 파치래곤을 되살리세요!"
+	quest.3C5CFFEFA814D04D.title: "파치래곤 부활"
+	quest.3CBC785359409B0B.quest_desc: [
+		"아르세우스의 소지품 슬롯에 넣으면 타입이 &#565D70강철&r 타입으로 변경됩니다."
+		""
+		"제거하면 다시 기본 타입로 돌아갑니다."
+	]
+	quest.3CBC785359409B0B.quest_subtitle: "신오 지역 체육관에서 발견됩니다!"
+	quest.3D12FE3FB19938AE.quest_subtitle: "모닥불 냄비에서 나만의 미끼를 만들어 보세요!"
+	quest.3D12FE3FB19938AE.title: "사용자 정의 미끼"
+	quest.3D18C1AE2B0B18DF.quest_subtitle: "호연의 깊은 차가운 바다 생물군계에서 수중 신전을 찾아보세요!"
+	quest.3D18C1AE2B0B18DF.title: "수중 신전"
+	quest.3D1F9AC747146ACD.quest_desc: [""]
+	quest.3D1F9AC747146ACD.quest_subtitle: "복원 기계에 &#FF9F4A껍질 화석&r을 사용하여 투구를 되살리세요!"
+	quest.3D1F9AC747146ACD.title: "투구 부활"
+	quest.3D2093FE7CC91D7F.quest_desc: [""]
+	quest.3D2093FE7CC91D7F.quest_subtitle: "숲 생물군계에서 유루 열매를 찾아보세요!"
+	quest.3D6AFA178188AC32.quest_subtitle: "드림캐처를 제작하여 크레세리아를 소환하세요!"
+	quest.3D7A81D94BF8F839.quest_subtitle: "지라치를 소환하고 잡으세요!"
+	quest.3D7A81D94BF8F839.title: "지라치"
+	quest.3E2361944AE27CD8.quest_subtitle: "사바나, 사바나 고원, 황무지, 사막 생물군계에서 드물게 생성됩니다!"
+	quest.3E2361944AE27CD8.title: "위대한 엄니"
+	quest.3E6E1E380560209B.quest_desc: [""]
+	quest.3E6E1E380560209B.quest_subtitle: "복원 기계에 &#DFFF57뿌리 화석&r을 사용하여 릴링을 되살리세요!"
+	quest.3E6E1E380560209B.title: "릴링 부활"
+	quest.3E87F3E2327574AA.quest_desc: [""]
+	quest.3E87F3E2327574AA.quest_subtitle: "정글, 모래, 열대, 화산 생물군계에서 오카 열매를 찾아보세요!"
+	quest.3E8F71EBCC332087.quest_desc: [""]
+	quest.3E8F71EBCC332087.quest_subtitle: "모든 &#FF050F몬스터볼&r을 모아서 마스터 볼을 얻으세요!"
+	quest.3E8F71EBCC332087.title: "넌 정말 대단해, 꼬마야!"
+	quest.3E919DDD395ECAD3.quest_subtitle: "관동의 돌 해안 생물군계에서 썬더의 탑을 찾아보세요!"
+	quest.3E919DDD395ECAD3.title: "썬더의 탑"
+	quest.3EA045F31152B159.quest_desc: [
+		"전투에서 강석을 물리치고 &#583011콜&r 배지를 획득하세요!"
+		""
+		"강석의 &#FFC8A9바위 타입&r 포켓몬은 산봉우리만큼이나 단단하게 버티고 있습니다. 전략을 세워 그들의 방어를 뚫고 당신의 힘을 증명하세요!"
+	]
+	quest.3EA045F31152B159.quest_subtitle: "전투에서 강석을 쓰러뜨리세요!"
+	quest.3EA045F31152B159.title: "&#583011콜&r 배지 (강석)"
+	quest.3EA22637BA8D419F.quest_subtitle: "열매 변이를 통해 두리 열매를 획득하세요!"
+	quest.3ECCCDF9B5D6E550.quest_subtitle: "엔드에서 초희귀 몬스터가 등장합니다!"
+	quest.3ECCCDF9B5D6E550.title: "코스모그"
+	quest.3ED45E727496B99E.quest_subtitle: "엔드에 도착하면 포털 근처에서 깜짝 선물이 기다리고 있을 거예요!"
+	quest.3F1738FC061C4D93.title: "개굴닌자로 진화하세요"
+	quest.3F3D6090AC478ADF.quest_desc: [""]
+	quest.3F3D6090AC478ADF.quest_subtitle: "정글, 온대 또는 무성한 생물군계에서 린드 열매를 찾아보세요!"
+	quest.3F8751801E83C84F.quest_desc: [
+		"아르세우스의 소지품 슬롯에 넣으면 타입이 &#8F316B에스퍼&r-타입으로 변경됩니다."
+		""
+		"제거하면 다시 기본 타입로 돌아갑니다."
+	]
+	quest.3F8751801E83C84F.quest_subtitle: "신오 지역 체육관에서 발견됩니다!"
+	quest.3F8ED7008A06D835.quest_subtitle: "화석을 찾기 위해 솔을 제작하세요!"
+	quest.3FC42A252443B85B.quest_subtitle: "색이 다른 전설의 레쿠쟈를 소환하고 잡으세요!"
+	quest.3FC42A252443B85B.title: "빛나는 레쿠쟈"
+	quest.3FECD45A6A5760AC.quest_subtitle: "어떤 종류든 테라 샤드 50개를 모으세요!"
+	quest.3FECD45A6A5760AC.title: "50 테라 샤드"
+	quest.4005277FFB305F91.quest_subtitle: "시공 레이더를 제작하세요!"
+	quest.40A113596F2AF8A9.quest_desc: [
+		"아르세우스의 소지품 슬롯에 넣으면 타입이 &4격투&r 타입으로 바뀝니다."
+		""
+		"제거하면 다시 기본 타입로 돌아갑니다."
+	]
+	quest.40A113596F2AF8A9.quest_subtitle: "신오 지역 체육관에서 발견됩니다!"
+	quest.41101779BA40981A.quest_subtitle: "야생에서 발견되는 민트 식물에서 민트 잎을 수집하세요!"
+	quest.412EC842AB9BEB38.quest_subtitle: "밤에 어두운 숲 생물군계에서 드물게 등장합니다!"
+	quest.412EC842AB9BEB38.title: "무쇠암석"
+	quest.412F11D43F24CDD1.quest_subtitle: "메타몽과 마나피를 교배하여 피오네를 얻으세요!"
+	quest.412F11D43F24CDD1.title: "피오네"
+	quest.4160EE7C1D79584B.quest_subtitle: "오래된 소나무 타이가에서 왕관 묘지를 찾아라!"
+	quest.4160EE7C1D79584B.title: "왕관 묘지"
+	quest.41655B1667C9F2DD.quest_subtitle: "열매 변이를 통해 무화 열매를 얻으세요!"
+	quest.41E636911F1E38A9.quest_desc: ["버드렉스-백마 레이더를 제작한 후, &#8B4C33오버월드&r 내 지도 제작 테이블에서 빈 지도와 합치면 왕관 첨탑 위치 지도를 얻을 수 있습니다!"]
+	quest.41E636911F1E38A9.quest_subtitle: "버드렉스-백마 레이더를 제작하세요!"
+	quest.422AB5AF7E0973A9.quest_desc: ["이온 듀오 레이더를 제작한 후, &#8B4C33오버월드&r의 지도 제작대에서 빈 지도와 결합하면 비밀 정원 위치 지도를 얻을 수 있습니다!"]
+	quest.422AB5AF7E0973A9.quest_subtitle: "이온 듀오 레이더를 제작하세요!"
+	quest.4248FFB81408706C.quest_desc: [
+		"관동 챔피언을 이겨내신 것을 축하합니다!"
+		""
+		"다음 도전 과제는 성도 체육관입니다. 8명의 리더를 모두 물리치고 배지를 수집하세요."
+		""
+		"&#106CFF성도&r 체육관이 생성되려면 블루를 이긴 후 월드를 다시 시작해 주세요."
+		"(죄송합니다만, 모드팩이 그렇게 작동합니다!)"
+		""
+		"&#106CFF체육관 및 리그 맵&r :"
+		"[ { \"text\": \"이곳 클릭!\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"5DA3EBD97480D3C4\" } } ]"
+	]
+	quest.4248FFB81408706C.quest_subtitle: "첫 번째 성도 체육관을 찾아 배지를 모으기 시작하세요!"
+	quest.4248FFB81408706C.title: "성도 체육관"
+	quest.42554D80C823C7FE.quest_desc: [
+		"1. 지우의 모자를 들고 있는 상태에서 개굴닌자를 우클릭하세요."
+		""
+		"2. 전투 중: 포켓몬을 쓰러뜨리면 개굴닌자가 변신합니다!"
+	]
+	quest.42554D80C823C7FE.quest_subtitle: "지우 개굴닌자를 획득하세요!"
+	quest.42554D80C823C7FE.title: "지우 개굴닌자"
+	quest.428065F9206DA3E9.title: "코인 100개를 포케달러 100개와 교환하세요!"
+	quest.429743D39B484A9D.quest_subtitle: "전설의 마나피를 소환하고 잡으세요!"
+	quest.429743D39B484A9D.title: "마나피"
+	quest.42D1FF7788C331F6.quest_desc: [""]
+	quest.42D1FF7788C331F6.quest_subtitle: "복원 기계에 &#8385FF덮개 화석&r을 사용하여 프로토가를 되살리세요!"
+	quest.42D1FF7788C331F6.title: "프로토가 부활시키기"
+	quest.42DBF92696D438AE.quest_desc: [
+		"아르세우스의 소지품 슬롯에 넣으면 타입이 &#FFC961전기&r 타입으로 변경됩니다."
+		""
+		"제거하면 다시 기본 타입로 돌아갑니다."
+	]
+	quest.42DBF92696D438AE.quest_subtitle: "신오 지역 체육관에서 발견됩니다!"
+	quest.42F08207FC9BA20F.quest_subtitle: "화산 안에 숨겨진 지오스톤을 모두 파내고, 대지의 핵을 제작하여 그란돈을 소환하세요!"
+	quest.42F2A7BB476EB34E.quest_desc: [
+		"배틀에서 충호를 물리치고 신오 지방의 사천왕을 통과하세요!"
+		""
+		"충호의 &#719D4B벌레&r 포켓몬은 빠르게 공격하며 끊임없는 압박으로 상대를 압도합니다. 집중력을 발휘해 그의 무리를 상대하고, 이 도전을 극복하세요!"
+	]
+	quest.42F2A7BB476EB34E.quest_subtitle: "전투에서 충호를 쓰러뜨리세요!"
+	quest.42F2A7BB476EB34E.title: "신오 지역 첫 번째 사천왕"
+	quest.42F5F26E94AF2E70.title: "동전 10개를 포켓달러 100개와 교환하세요!"
+	quest.430BED5C1DBABF11.quest_desc: [
+		"전투에서 목호를 물리치고 \"&#034DFF쌍둥이 지방&r의 지배자\"라는 칭호를 획득하세요!"
+		""
+		"목호는 &#0337FF드래곤&r의 위력과 영웅의 영혼으로 하늘을 지배합니다. 두려움 없이 그의 치솟는 힘에 맞서고, 성도의 새로운 전설로 거듭나세요!"
+		""
+		"&#106CFF체육관 및 리그 맵&r :"
+		"[ { \"text\": \"이곳 클릭!\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"5DA3EBD97480D3C4\" } } ]"
+	]
+	quest.430BED5C1DBABF11.quest_subtitle: "전투에서 목호를 쓰러뜨리세요!"
+	quest.430BED5C1DBABF11.title: "&#034DFF챔피언&r &#034DFF랜스&r"
+	quest.433BB294AA1FF468.quest_desc: [
+		"실버디의 소지품 슬롯에 넣으면 유형이 &#B25AFF독&r 유형으로 변경됩니다."
+		""
+		"제거하면 다시 기본 타입로 돌아갑니다."
+	]
+	quest.433BB294AA1FF468.quest_subtitle: "불길한 시련의 금고에서 무작위로 드롭되며, 로켓단 타워 보스를 처치하여 불길한 시련의 열쇠를 획득하세요!"
+	quest.4341B175E0DE3908.title: "마스터볼을 구입하세요!"
+	quest.43505B1CAEBCDC82.quest_desc: [
+		"실버디의 소지품 슬롯에 넣으면 타입이 &#3BA545풀&r 타입으로 바뀝니다."
+		""
+		"제거하면 다시 기본 타입로 돌아갑니다."
+	]
+	quest.43505B1CAEBCDC82.quest_subtitle: "불길한 시련의 금고에서 무작위로 드롭되며, 로켓단 타워 보스를 처치하여 불길한 시련의 열쇠를 획득하세요!"
+	quest.439031E526E3FF10.quest_desc: [""]
+	quest.439031E526E3FF10.quest_subtitle: "어떤 생물군계에서든 시몬 열매를 찾아보세요!"
+	quest.43CD16A376EBA017.quest_desc: [
+		"전투에서 일목을 물리치고 성도의 사천왕을 통과하세요!"
+		""
+		"일목의 &#8F316B고스트-타입&r은 현실과 인식을 뒤틀어 놓습니다. 마음을 맑게 하고, 그의 환상을 꿰뚫어 보며, 진정한 힘은 흔들리지 않는 집중력에서 나온다는 것을 증명하세요!"
+	]
+	quest.43CD16A376EBA017.quest_subtitle: "전투에서 일목을 쓰러뜨리세요!"
+	quest.43CD16A376EBA017.title: "성도 첫번째 사천왕"
+	quest.43ED5448C5EE38D9.quest_desc: ["상점 카드를 획득한 후, &#8B4C33오버월드&r 내 지도 제작대에서 빈 지도와 합치면 백화점 위치 지도를 얻을 수 있습니다!"]
+	quest.43ED5448C5EE38D9.quest_subtitle: "상점 카드 제작!"
+	quest.4415A9D186D4FDEB.quest_desc: [
+		"- 10% 폼을 얻으려면 지가르데 세포 9개가 필요합니다."
+		""
+		"- 50% 폼을 얻으려면 지가르데 세포 49개가 필요합니다."
+		""
+		"- '퍼펙트 폼'를 완성하려면 지가르드 세포 95개가 필요합니다."
+	]
+	quest.4415A9D186D4FDEB.quest_subtitle: "위싱 웰드(Wishing Weald)의 고고학 유적지 상자에서 지가르드 세포를 찾으세요!"
+	quest.44736382F275CD3C.quest_subtitle: "솔 헨지 유적을 찾아라!"
+	quest.44736382F275CD3C.title: "솔 헨지 유적"
+	quest.44756E38D55AFF0B.quest_desc: [""]
+	quest.44756E38D55AFF0B.quest_subtitle: "정글, 얼어붙은 강을 제외한 모든 강 생물군계, 늪, 맹그로브 늪에서 초희귀하게 생성됩니다. 낚시나 수중에서도 얻을 수 있습니다!"
+	quest.44756E38D55AFF0B.title: "개구마르"
+	quest.44A23680A8A4C465.quest_subtitle: "디아루가를 소환하려면 금강옥을 제작하세요!"
+	quest.44AF0215FB0C67B4.quest_desc: [
+		"펄기아의 소지품 슬롯에 이 아이템을 넣으면 펄기아가 오리진 폼으로 변합니다."
+		""
+		"제거하면 원래대로 돌아갑니다."
+	]
+	quest.44AF0215FB0C67B4.quest_subtitle: "의심스러운 모래나 자갈에 솔을 사용하여 따뜻한 바다 유적에서 비추는 거울을 찾아보세요!"
+	quest.44FD24EC72184047.quest_desc: [""]
+	quest.44FD24EC72184047.quest_subtitle: "코르니의 글러브를 제작하세요!"
+	quest.44FD24EC72184047.title: "코르니의 글러브"
+	quest.45520BABAFFF5E83.quest_desc: [
+		"전투에서 이슬이를 물리치고 &#6197FF블루&r 배지를 획득하세요!"
+		""
+		"이슬은 차분하고 정교하게 조수를 조종합니다. &#66A9FF물처럼 적응하세요 — 그녀의 방어선을 &r흐르듯&r 우회하고, 조류가 유리할 때 공격하세요!"
+	]
+	quest.45520BABAFFF5E83.quest_subtitle: "전투에서 이슬을 물리치세요!"
+	quest.45520BABAFFF5E83.title: "&#6197FF블루&r 배지 (이슬)"
+	quest.458240AFB97A8A45.quest_subtitle: "TM 대장간 템플릿을 제작하세요!"
+	quest.458240AFB97A8A45.title: "TM 대장장이 템플릿"
+	quest.45834ACBBC0E0FD9.quest_subtitle: "민트 식물을 채집하여 민트 씨앗을 모으세요!"
+	quest.458B1C073D788C64.quest_subtitle: "히드런 레이더를 제작하세요!"
+	quest.45B2CEABBB6F843C.quest_subtitle: "밤에 초원, 숲, 눈 덮인 사면, 들쭉날쭉한 봉우리, 얼어붙은 봉우리, 바위 봉우리 생물군계에서 드물게 생성됩니다!"
+	quest.45B2CEABBB6F843C.title: "무쇠머리"
+	quest.461EF03301508A00.quest_subtitle: "열매 변이를 통해 에건트 열매를 획득하세요!"
+	quest.463E582C12C27986.quest_desc: ["근처: 레드스톤 블록, 리피터, 레드스톤 횃불, 일광 감지기, 비교기, 레드스톤 광석, 레드스톤 램프, 피뢰침, PC, 모니터, 치유 기계, 회복 탱크, 화석 분석기."]
+	quest.463E582C12C27986.quest_subtitle: "모든 오버월드 생물군계에 공통적으로 생성됩니다!"
+	quest.463E582C12C27986.title: "로토무"
+	quest.464EDB98C6B02B41.quest_desc: [""]
+	quest.464EDB98C6B02B41.quest_subtitle: "관동의 정글 생물군계에서 오리진 사원(뮤 사원)을 찾으세요!"
+	quest.464EDB98C6B02B41.title: "오리진 사원"
+	quest.468A24666355269F.quest_subtitle: "열매 변이를 통해 자야 열매를 얻으세요!"
+	quest.46AF61850A606112.quest_subtitle: "바다 생물군계를 제외한 모든 오버월드 생물군계에서 드물게 생성됩니다!"
+	quest.46AF61850A606112.title: "이브이"
+	quest.470121EB4578767A.quest_desc: ["암석 광석은 높이 0에서 64 사이의 황무지, 숲이 우거진 황무지 또는 침식된 황무지 생물군계에서 발견됩니다!"]
+	quest.470121EB4578767A.quest_subtitle: "암석 광석에서 자갈 유물을 채굴하세요!"
+	quest.475FBD9533C051A1.quest_subtitle: "이 열매 중 아무 개나 찾아서 열매 변이 실험에 사용해 보세요!"
+	quest.475FBD9533C051A1.title: "에건트 열매 부모님!"
+	quest.47919B89016A46AE.quest_subtitle: "민트 식물을 채집하여 민트 씨앗을 모으세요!"
+	quest.4794402E0455A8F5.quest_desc: [""]
+	quest.4794402E0455A8F5.quest_subtitle: "일반 타입 포켓몬을 쓰러뜨려 일반 테라 조각을 획득하세요!"
+	quest.47F40A14BF09BD12.quest_subtitle: "전설의 루기아를 소환하고 잡으세요!"
+	quest.47F40A14BF09BD12.title: "루기아"
+	quest.483BF2435D3C7E0B.quest_subtitle: "향기 나는 편지를 만들어 보세요!"
+	quest.4846731695C684D6.quest_subtitle: "전설의 위유이를 포획하려면 화마의 사당을 열어라!"
+	quest.4846731695C684D6.title: "위유이"
+	quest.4858F655261CE9C9.quest_subtitle: "모든 숲 생물군계에서 초희귀하게 생성됩니다!"
+	quest.4858F655261CE9C9.title: "자시안"
+	quest.4874494DF630F862.quest_desc: [
+		"1. 유대의 고삐를 들고 레이스포스에게 우클릭하여 고삐에 힘을 불어넣으세요."
+		""
+		"2. 충전된 고삐를 들고 버드렉스를 우클릭하여 흑마-라이더 버드렉스로 변신시키세요."
+		""
+		"(&n'유대의 고삐'를 장착한 채 흑마-라이더 버드렉스를 우클릭하면 &r합병을 취소&n할 수 있습니다)"
+	]
+	quest.4874494DF630F862.quest_subtitle: "버드렉스와 레이스포스를 융합하여 흑마-라이더 버드렉스를 얻으세요!"
+	quest.4874494DF630F862.title: "흑마-라이더 버드렉스 퓨전"
+	quest.48754C845085257D.quest_desc: [""]
+	quest.48754C845085257D.quest_subtitle: "키스톤 광석을 부수면 키스톤을 얻을 수 있습니다!"
+	quest.48754C845085257D.title: "키스톤"
+	quest.4876B97D80390646.quest_desc: ["흑마-라이더 버드렉스 레이더를 제작한 후, &#8B4C33오버월드&r 내 어느 지도 제작 테이블에서든 빈 지도와 결합하여 왕관 묘지 위치 지도를 획득하세요!"]
+	quest.4876B97D80390646.quest_subtitle: "흑마-라이더 버드렉스 레이더를 제작하세요!"
+	quest.488F1229085CD951.quest_desc: [
+		"오거폰의 소지품 슬롯에 이 아이템을 넣으면 오거폰이 우물 형태로 변합니다."
+		""
+		"제거하면 원래대로 돌아갑니다."
+	]
+	quest.488F1229085CD951.quest_subtitle: "'의심스러운 모래'나 '자갈'에 솔을 사용하여 '얼어붙은 기미 타워'에서 '우물의 가면'를 찾아보세요!"
+	quest.48B2DFD9162C3F5C.quest_subtitle: "색이 다른 전설의 라티아스를 소환하고 잡으세요!"
+	quest.48B2DFD9162C3F5C.title: "&z색이 다른&r 라티아스"
+	quest.491447D80DE3F5A7.quest_desc: [
+		"- 10% 폼을 얻으려면 지가르데 코어 1개가 필요합니다."
+		""
+		"- 50% 폼을 얻으려면 지가르데 코어 1개가 필요합니다."
+		""
+		"- 퍼펙트폼에는 지가르데 코어 5개가 필요합니다."
+	]
+	quest.491447D80DE3F5A7.quest_subtitle: "이끼 낀 우빌리에트 유적지나 무너져가는 아치 유적지에서 의심스러운 모래나 자갈에 솔을 사용해 지가르데 코어를 찾아보세요!"
+	quest.4990A4F5016C8AFE.quest_subtitle: "강철산 용광로에서 마그마의 돌을 제작하여 히드런을 소환하세요!"
+	quest.49B0732D27567A51.quest_desc: [""]
+	quest.49B0732D27567A51.quest_subtitle: "산, 대나무 또는 타이가 생물군계에서 로플 열매를 찾아보세요!"
+	quest.4A4AD38C0AACA676.quest_desc: [""]
+	quest.4A4AD38C0AACA676.quest_subtitle: "복원 기계에 &#A0FF4A화석용&r과 &#3AA5FF화석물고기&r를 사용하여 어래곤을 되살리세요!"
+	quest.4A4AD38C0AACA676.title: "어래곤 부활"
+	quest.4A545C169A6AC333.quest_subtitle: "색이 다른 전설의 그란돈을 소환하고 잡으세요!"
+	quest.4A545C169A6AC333.title: "&z색이 다른&r 그란돈"
+	quest.4A75D2279DAFF7EF.quest_desc: [""]
+	quest.4A75D2279DAFF7EF.quest_subtitle: "평원 생물군계에서 서배 열매를 찾아보세요!"
+	quest.4AA3DF8563E733D1.quest_subtitle: "불탄 탑에서 현자를 이겨 무지개 날개를 획득하고 칠색조를 소환하세요!"
+	quest.4ACB92DE9BA0BF8B.quest_desc: ["물 낚싯대를 제작한 후, &#8B4C33오버월드&r의 지도 제작대에서 빈 지도와 합치면 윤진의 체육관 위치 지도를 얻을 수 있습니다!"]
+	quest.4ACB92DE9BA0BF8B.quest_subtitle: "물 낚싯대를 제작하세요!"
+	quest.4AD1F4687AFB7236.quest_subtitle: "모든 강 생물군계와 정글 생물군계에서 초희귀하게 생성됩니다!"
+	quest.4AD1F4687AFB7236.title: "카푸브루루 찾기"
+	quest.4AE01A2E82B1DA29.quest_desc: ["바위 두루마리를 제작한 후, &#8B4C33오버월드&r의 지도 제작대에서 빈 지도와 합치면 원규의 체육관 위치 지도를 얻을 수 있습니다!"]
+	quest.4AE01A2E82B1DA29.quest_subtitle: "바위 두루마리를 제작하세요!"
+	quest.4B065CE217D80FA3.quest_subtitle: "해변 생물군계에서 초희귀 몬스터가 등장합니다!"
+	quest.4B065CE217D80FA3.title: "코라이돈"
+	quest.4B306C1AD156A0F1.quest_desc: [""]
+	quest.4B306C1AD156A0F1.quest_subtitle: "지역 지도 제작대를 제작하세요!"
+	quest.4B306C1AD156A0F1.title: "오버월드 지도 제작 테이블"
+	quest.4B46D4DCDE85A946.quest_subtitle: "늪 생물군계의 물 속에서 자라는 '싱싱이삭'을 찾아보세요!"
+	quest.4B61EF60B5526554.quest_desc: [""]
+	quest.4B61EF60B5526554.quest_subtitle: "벌레 타입 포켓몬을 쓰러뜨려 벌레 테라 조각을 획득하세요!"
+	quest.4B84DE7B507CFC4C.quest_subtitle: "밤에 다이나 트리 아래에서 초희귀 몬스터가 등장합니다!"
+	quest.4B84DE7B507CFC4C.title: "가라르 프리져"
+	quest.4B85674247ECBD95.quest_subtitle: "사바나, 사바나 고원 생물군계에서 초희귀하게 생성됩니다!"
+	quest.4B85674247ECBD95.title: "테라키온"
+	quest.4B9985FE32E37675.quest_subtitle: "버드렉스를 레이스포스 또는 블리자포스와 융합하려면 '유대의 고삐'를 제작하세요!"
+	quest.4B9985FE32E37675.title: "유대의 고삐"
+	quest.4BA05B905DCF0450.quest_desc: [
+		"전투에서 권수를 쓰러뜨리고 호연의 챔피언에게 도전하세요!"
+		""
+		"권수의 &#0337FF드래곤&r 포켓몬은 강력하고 사나워요. 신중한 계획과 강력한 전술만이 이들을 쓰러뜨릴 수 있어요!"
+	]
+	quest.4BA05B905DCF0450.quest_subtitle: "전투에서 권수를 쓰러뜨리세요!"
+	quest.4BA05B905DCF0450.title: "호연 4번째 사천왕"
+	quest.4BCD0D4DE8D80C71.quest_subtitle: "슬로우포크에게 가위를 사용하면 꼬리를 자르면서 '맛있는 꼬리'를 얻을 수 있습니다!"
+	quest.4C2DFB9312C60300.quest_desc: [
+		"전투에서 꼭두를 물리치고 &#FFCC5D레귤러&r 배지를 획득하세요!"
+		""
+		"그녀의 매력에 속지 마세요 — 꼭두의 &#A3A1A5노멀-타입&r은 감정의 강렬함을 선사합니다! 침착함을 유지하고, 눈물을 이겨내며, 진정한 힘은 침착함에서 나온다는 것을 증명하세요!"
+	]
+	quest.4C2DFB9312C60300.quest_subtitle: "전투에서 꼭두를 쓰러뜨리세요!"
+	quest.4C2DFB9312C60300.title: "&#FFCC5D레귤러&r 배지 (꼭두)"
+	quest.4C4C4003E821CDBB.quest_subtitle: "열매 변이를 통해 유석 열매를 얻으세요!"
+	quest.4C60788DE58C9453.quest_desc: [""]
+	quest.4C60788DE58C9453.quest_subtitle: "사막에서 '분열의 사원'을 찾아라!"
+	quest.4C60788DE58C9453.title: "분열의 사원"
+	quest.4C9C15098404C778.quest_desc: ["비밀 약을 제작한 후, &#8B4C33오버월드&r의 지도 제작대에서 빈 지도와 합치면 규리의 체육관 위치 지도를 얻을 수 있습니다!"]
+	quest.4C9C15098404C778.quest_subtitle: "비밀 약을 만들어 보세요!"
+	quest.4D1460A49AC68F57.quest_subtitle: "열매 변이를 통해 또뽀 열매를 얻으세요!"
+	quest.4D7D49B848BC8A1D.quest_subtitle: "해양의 핵을 제작하여 가이오가를 소환하세요!"
+	quest.4E39214A94701EEF.quest_subtitle: "야생에 있는 규토리 나무에서 규토리와 규토리 새싹을 수집하세요!"
+	quest.4EB0F4E451270A2A.quest_subtitle: "모든 메가 쇼다운 기믹을 사용할 수 있도록 모두링을 제작하세요!"
+	quest.4EB0F4E451270A2A.title: "모두링"
+	quest.4EE8ADFEC5D4036F.quest_desc: ["레지스틸 레이더를 제작한 후, &#8B4C33오버월드&r의 지도 제작대에서 빈 지도와 합치면 레지스틸 사원 위치를 알 수 있는 지도를 얻을 수 있습니다!"]
+	quest.4EE8ADFEC5D4036F.quest_subtitle: "레지스틸 레이더 제작!"
+	quest.4F1069C7BBDD436D.quest_subtitle: "열매 변이를 통해 아바 열매를 얻으세요!"
+	quest.4F8B993E55749CC1.quest_desc: [""]
+	quest.4F8B993E55749CC1.quest_subtitle: "포켓볼을 사용하여 첫 번째 포켓몬을 잡으세요!"
+	quest.4F8B993E55749CC1.title: "첫 번째 포획"
+	quest.4F906D5B0C3695B4.quest_subtitle: "모든 숲 생물군계에서 초희귀하게 생성됩니다!"
+	quest.4F906D5B0C3695B4.title: "러브로스"
+	quest.4FBDE77BB66E5380.quest_desc: ["전기 커넥터를 제작한 후, &#8B4C33오버월드&r의 지도 제작대에서 빈 지도와 결합하면 암페어의 체육관 위치 지도를 얻을 수 있습니다!"]
+	quest.4FBDE77BB66E5380.quest_subtitle: "전기 커넥터를 제작하세요!"
+	quest.4FDD467AF4AC2154.title: "다이아몬드 3개를 동전 1개와 교환하세요!"
+	quest.500DF1D5DE83C619.quest_desc: ["메가 레쿠쟈 레이더를 제작한 후, &#8B4C33오버월드&r의 지도 제작대에서 빈 지도와 결합하면 하늘 기둥의 위치를 알 수 있는 지도를 얻을 수 있습니다!"]
+	quest.500DF1D5DE83C619.quest_subtitle: "메가 레쿠쟈 레이더를 제작하세요!"
+	quest.503020CFA1A31E9E.title: "모닥불 위에 솥을 올려두세요"
+	quest.5054736C2E99076C.quest_subtitle: "벚나무 계곡의 벚나무 숲 생물군계에서 초희귀하게 등장합니다!"
+	quest.5054736C2E99076C.title: "케르디오"
+	quest.5061B77A641D8C96.quest_desc: ["닌자 독을 제작한 후, &#8B4C33오버월드&r의 지도 제작대에서 빈 지도와 합치면 독수 체육관 위치 지도를 얻을 수 있습니다!"]
+	quest.5061B77A641D8C96.quest_subtitle: "닌자 독을 만들어 보세요!"
+	quest.508536B54BEC5056.quest_desc: [""]
+	quest.508536B54BEC5056.quest_subtitle: "초원, 구릉 또는 하늘 생물군계에서 초나 열매를 찾아보세요!"
+	quest.512024848E5EF49B.quest_desc: [
+		"아르세우스의 소지품 슬롯에 넣으면 타입이 &#FF783A불&r-타입으로 변경됩니다."
+		""
+		"제거하면 다시 기본 타입로 돌아갑니다."
+	]
+	quest.512024848E5EF49B.quest_subtitle: "신오 지역 체육관에서 발견됩니다!"
+	quest.5171CAB9596EF011.quest_subtitle: "고고학 유적지의 '수상한 모래'에 솔을 사용하면 '빛나는 돌'을 얻을 수 있습니다!"
+	quest.5174FDDF82ED5C9A.quest_subtitle: "뇌우가 치는 동안 다이나 트리 아래에서 초희귀 몬스터가 등장합니다!"
+	quest.5174FDDF82ED5C9A.title: "가라르 썬더"
+	quest.51A1DA8EEAC5BAC4.quest_desc: ["'중위 메달'을 제작한 후, &#8B4C33오버월드&r 내 어느 지도 제작대에서나 빈 지도와 결합하면 '마티스의 체육관 위치 지도'를 얻을 수 있습니다!"]
+	quest.51A1DA8EEAC5BAC4.quest_subtitle: "중위 메달!"
+	quest.51AB823889B9CDAF.quest_desc: [
+		"아르세우스의 소지품 슬롯에 넣으면 타입이 &#0337FF드래곤-&r타입으로 변경됩니다."
+		""
+		"제거하면 다시 기본 타입로 돌아갑니다."
+	]
+	quest.51AB823889B9CDAF.quest_subtitle: "신오 지역 체육관에서 발견됩니다!"
+	quest.51BF615744006CFC.quest_desc: [""]
+	quest.51BF615744006CFC.quest_subtitle: "마스터볼을 얻으려면 모든 &#034DFF열매&r들을 모으세요!"
+	quest.51BF615744006CFC.title: "모두 모아야 해!"
+	quest.51F1EC954C60D8AD.quest_subtitle: "체리 숲, 꽃의 숲, 초원, 해바라기 평원, 해변 생물군계에서 초희귀하게 생성됩니다!"
+	quest.51F1EC954C60D8AD.title: "카푸나비나"
+	quest.5201FD9AA88689CD.quest_subtitle: "딩루 레이더를 제작하세요!"
+	quest.5211E76EA3B1D523.quest_desc: [""]
+	quest.5211E76EA3B1D523.quest_subtitle: "무성한 김미 타워를 찾아라!"
+	quest.5211E76EA3B1D523.title: "무성한 김미 타워"
+	quest.521B1FFE6E6B38F2.quest_subtitle: "호연의 눈 덮인 황무지 생물군계에서 레지아이스의 사원을 찾아라!"
+	quest.521B1FFE6E6B38F2.title: "레지아이스의 사원"
+	quest.524CE7E6765F6FD5.quest_subtitle: "날씨가 맑을 때 초원, 돌산, 돌언덕, 뾰족산, 숲, 얼음산 생물군계에서 초희귀하게 생성됩니다!"
+	quest.524CE7E6765F6FD5.title: "레시라무"
+	quest.527716A2C1E50714.quest_subtitle: "레지기가스 레이더를 제작하세요!"
+	quest.527816EE61F8BA7D.quest_subtitle: "열매 변이를 통해 토가 열매를 획득하세요!"
+	quest.527D8DB71E449C50.quest_desc: [
+		"아르세우스의 소지품 슬롯에 넣으면 타입이 &#83BFFFF비행&r 타입으로 변경됩니다."
+		""
+		"제거하면 다시 기본 타입로 돌아갑니다."
+	]
+	quest.527D8DB71E449C50.quest_subtitle: "신오 지역 체육관에서 발견됩니다!"
+	quest.52ACAF22D08CCD11.quest_desc: ["영혼의 스카프를 제작한 후, &#8B4C33오버월드&r의 지도 제작대에서 빈 지도와 합치면 유빈의 체육관 위치 지도를 얻을 수 있습니다!"]
+	quest.52ACAF22D08CCD11.quest_subtitle: "영혼의 스카프 제작!"
+	quest.52E771715C3A8FA4.quest_desc: [
+		"전투에서 종길을 물리치고 &#AEA7FF밸런스&r 배지를 획득하세요!"
+		""
+		"종길의 &#A3A1A5노멀-타입&r 포켓몬은 다재다능하고 예측하기 어렵습니다. 그의 균형 잡힌 힘을 이겨내기 위해 전술을 조정하세요! "
+	]
+	quest.52E771715C3A8FA4.quest_subtitle: "전투에서 종길을 쓰러뜨리세요!"
+	quest.52E771715C3A8FA4.title: "&#AEA7FF밸런스&r 배지 (종길)"
+	quest.52F69985DDF53CB2.quest_subtitle: "정글, 진홍빛 숲 생물군계에서 드물게 등장합니다!"
+	quest.52F69985DDF53CB2.title: "땅을기는날개"
+	quest.53187A1CDF392AA2.quest_desc: [""]
+	quest.53187A1CDF392AA2.quest_subtitle: "산 지형에서 배리 열매를 찾아보세요!"
+	quest.5338C9265D8C54AB.quest_subtitle: "열매 변이를 통해 용아 열매를 획득하세요!"
+	quest.534FBD7084B569D1.quest_desc: [
+		"전투에서 오엽을 쓰러뜨리고 신오의 챔피언에게 도전하세요!"
+		""
+		"오엽의 &#8F316B에스퍼&r 포켓몬은 정신력과 의지를 모두 시험합니다. 정신을 차리고, 그의 움직임을 읽으며, 그의 정신적 지배력을 이겨내세요!"
+	]
+	quest.534FBD7084B569D1.quest_subtitle: "전투에서 오엽을 쓰러뜨리세요!"
+	quest.534FBD7084B569D1.title: "신오 지역 4번째 사천왕"
+	quest.5374EB577D364121.quest_desc: ["칠색조 레이더를 제작한 후, &#8B4C33오버월드&r의 지도 제작 테이블에서 빈 지도와 합치면 칠색조의 방울탑 위치 지도를 얻을 수 있습니다!"]
+	quest.5374EB577D364121.quest_subtitle: "칠색조 레이더를 제작하세요!"
+	quest.538A9B0BC6CAEA6D.quest_desc: [
+		"자시안의 소지품 슬롯에 넣으면 자시안이 검왕 형태로 변합니다."
+		""
+		"제거하면 원래대로 돌아갑니다."
+	]
+	quest.538A9B0BC6CAEA6D.quest_subtitle: "루나 헨지 유적지에서 의심스러운 모래나 자갈에 솔을 사용해 녹슨 검을 찾아보세요!"
+	quest.53BC6608F831BD71.quest_subtitle: "번개 막대 근처의 모든 평원 생물군계에서 드물게 생성됩니다!"
+	quest.53BC6608F831BD71.title: "무쇠무인"
+	quest.53E7928EE0B9B970.quest_subtitle: "이 열매 중 아무 개나 찾아서 열매 변이 실험에 사용해 보세요!"
+	quest.53E7928EE0B9B970.title: "스타 열매 부모"
+	quest.53F245619B3B44F2.quest_desc: [
+		"1. Z-링 중 하나를 손에 든 상태에서 우클릭하여 장착하세요."
+		""
+		"2. 새벽의 날개 또는 황혼의 갈기 네크로즈마 중 하나에 울트라네크로지움-Z를 장착하세요."
+		""
+		"3. 전투 중: Z-기술 버튼을 클릭하여 울트라 버스트를 발동한 후, 원하는 기술을 선택하세요."
+		""
+		"4. 전투 외 상황: 포켓몬을 보고, Shift 키를 누른 상태에서 우클릭한 뒤 \"울트라 버스트\"를 선택하세요. "
+	]
+	quest.53F245619B3B44F2.quest_subtitle: "울트라 버스트를 발동하여 울트라 네크로즈마를 획득하세요!"
+	quest.53F245619B3B44F2.title: "하늘을 태우는 빛"
+	quest.53FADEC9E1C2ED2D.quest_subtitle: "다크 포레스트 생물군계에서 초희귀 몬스터가 등장합니다!"
+	quest.53FADEC9E1C2ED2D.title: "복숭악동"
+	quest.54612F2E44423D9F.quest_desc: [
+		"호연의 사천왕을 통과하려면 전투에서 혁진을 쓰러뜨리세요!"
+		""
+		"혁진의 &#0F1218악&r 포켓몬은 그림자 속에서 공격하며, 당신의 전략과 결의를 시험합니다. 그를 이기기 위해 그의 전술을 밝혀내세요!"
+	]
+	quest.54612F2E44423D9F.quest_subtitle: "전투에서 혁진을 쓰러뜨리세요!"
+	quest.54612F2E44423D9F.title: "호연의 첫 번째 사천왕"
+	quest.54CAE124E890F3F7.quest_subtitle: "로토무를 커트 폼으로 변신시키려면 잔디깎이를 제작하세요!"
+	quest.54CAE124E890F3F7.title: "잔디깎이"
+	quest.54CAED172FD57906.quest_subtitle: "낚싯대를 만들어 보세요!"
+	quest.54F4335AF6E44891.quest_desc: ["네크로즈마 새벽 레이더를 제작한 후, 어떤 &l&#F7FFC6엔드&r&r 지도 제작대에서도 빈 지도와 결합하여 새벽 탑의 위치를 표시한 지도를 얻으세요!"]
+	quest.54F4335AF6E44891.quest_subtitle: "네크로즈마 새벽 레이더를 제작하세요!"
+	quest.55003C6458ADE099.quest_desc: ["낮 시간대에 3배의 확률로 생성됩니다!"]
+	quest.55003C6458ADE099.quest_subtitle: "불탄 탑 근처에서 엔테이를 잡으세요!"
+	quest.55003C6458ADE099.title: "엔테이"
+	quest.551DA239D5910EB8.quest_subtitle: "백화점을 찾으세요!"
+	quest.551DA239D5910EB8.title: "도시 생활"
+	quest.5551B93A4D34567E.quest_subtitle: "성도의 숲 생물군계에서 종탑을 찾으세요!"
+	quest.5551B93A4D34567E.title: "종탑"
+	quest.556733907AEC013F.quest_subtitle: "네크로즈마와 루나아라를 융합하려면 네크로플러스루나를 제작하세요!"
+	quest.556733907AEC013F.title: "네크로플러스루나"
+	quest.55B4534197FA3343.quest_subtitle: "콩 씨앗을 심고 콩을 수확하세요!"
+	quest.55CA6B69314C17AA.quest_subtitle: "정글이나 평원 생물군계에서 버려진 천문대를 찾아보세요!"
+	quest.55CA6B69314C17AA.title: "버려진 천문대"
+	quest.560AC5F538588BE3.quest_subtitle: "색이 다른 전설의 라티오스를 소환하고 잡으세요!"
+	quest.560AC5F538588BE3.title: "&z색이 다른&r 라티오스"
+	quest.56765A55E1776820.quest_desc: ["비주기를 쓰러뜨리거나 오리진 사원을 방문하여 고대 DNA를 획득하세요!"]
+	quest.56765A55E1776820.quest_subtitle: "고대 DNA를 획득하세요!"
+	quest.56BA323EBC322347.quest_desc: ["포케내브 제작 레시피의 일부로 사용됩니다!"]
+	quest.56BA323EBC322347.quest_subtitle: "오래된 포케내브를 찾아라!"
+	quest.56BA323EBC322347.title: "구형 PokéNav"
+	quest.56BC185856A00906.quest_desc: [
+		"오거폰의 소지품 슬롯에 이 아이템을 넣으면 오거폰이 주춧돌의 가면 형태로 변합니다."
+		""
+		"제거하면 원래대로 돌아갑니다."
+	]
+	quest.56BC185856A00906.quest_subtitle: "무성한 기미 타워에서 의심스러운 모래나 자갈에 솔을 사용하여 주춧돌의 가면을 찾아보세요!"
+	quest.56FEB210F7B8086E.quest_desc: [
+		"아르세우스의 소지품 슬롯에 넣으면 타입이 &#FFB7E2페어리&r-타입으로 변경됩니다."
+		""
+		"제거하면 다시 기본 타입로 돌아갑니다."
+	]
+	quest.56FEB210F7B8086E.quest_subtitle: "신오 지역 체육관에서 발견됩니다!"
+	quest.57401DDE6A08A5CB.quest_subtitle: "관동의 눈 덮인 평원 생물군계에서 프리져의 탑을 찾아보세요!"
+	quest.57401DDE6A08A5CB.title: "프리져의 탑"
+	quest.57482A59E7B70BA5.quest_desc: [
+		"전투에서 웅을 물리치고 &#A1A1A1회색&r 배지를 획득하세요!"
+		""
+		"웅은 산처럼 굳건히 서 있습니다. 그의 &#FFC8A9바위처럼 단단한&r 방어를 뚫고, 아무리 견고한 벽이라도 당신의 힘 앞에서는 무너질 수 있음을 증명하세요!"
+	]
+	quest.57482A59E7B70BA5.quest_subtitle: "전투에서 웅을 쓰러뜨리세요!"
+	quest.57482A59E7B70BA5.title: "&#A1A1A1회색&r 배지 (웅)"
+	quest.57644F9D5D425090.quest_subtitle: "전설의 프리져를 소환하고 잡으세요!"
+	quest.57644F9D5D425090.title: "프리져"
+	quest.576EF42CB41E231A.quest_desc: ["최면 채찍을 제작한 후, &#8B4C33오버월드&r의 지도 제작대에서 빈 지도와 결합하면 초련의 체육관 위치 지도를 얻을 수 있습니다!"]
+	quest.576EF42CB41E231A.quest_subtitle: "최면 채찍을 제작하세요!"
+	quest.5789AC3E0FEC0716.quest_desc: [""]
+	quest.5789AC3E0FEC0716.quest_subtitle: "건조 지대나 초원 생물군계에서 슈캐 열매를 찾아보세요!"
+	quest.57A9EC6A63B26566.quest_desc: [
+		"전투에서 성호를 물리치고 \"&6호연의&r &4궁극의&r&0마스터&r\"라는 칭호를 획득하세요!"
+		""
+		"성호의 &#565D70강철&r타입 포켓몬은 강하고 꿋꿋합니다. 두려움 없이 그의 철갑 같은 위력을 맞서고, 그를 이겨내어 당신의 진정한 실력을 증명하세요!"
+		""
+		"&#82FF05체육관 및 리그 맵&r :"
+		"[ { \"text\": \"이곳 클릭!\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"0A8C3CC12E167F8B\" } } ]"
+	]
+	quest.57A9EC6A63B26566.quest_subtitle: "전투에서 성호를 쓰러뜨리세요!"
+	quest.57A9EC6A63B26566.title: "챔피언 성호"
+	quest.57EB44EA217D009F.quest_desc: [""]
+	quest.57EB44EA217D009F.quest_subtitle: "얼어붙은 기미 타워를 찾아라!"
+	quest.57EB44EA217D009F.title: "얼어붙은 기미 타워"
+	quest.57F6DBF0AB777133.quest_subtitle: "밤에 모든 숲 생물군계에서 초희귀하게 생성됩니다!"
+	quest.57F6DBF0AB777133.title: "무쇠잎새"
+	quest.582A86BC367CEF90.quest_desc: [""]
+	quest.582A86BC367CEF90.quest_subtitle: "회복 기계에 &#52AB93지느러미 화석&r을 사용하여 아마루스를 되살리세요!"
+	quest.582A86BC367CEF90.title: "아마루스 부활"
+	quest.5837BFBA39A2912A.quest_desc: [
+		"아르세우스의 소지품 슬롯에 넣으면 타입이 &#FFC8A9바위&r타입으로 변경됩니다."
+		""
+		"제거하면 다시 기본 타입로 돌아갑니다."
+	]
+	quest.5837BFBA39A2912A.quest_subtitle: "신오 지역 체육관에서 발견됩니다!"
+	quest.5888AE797F4529B7.quest_subtitle: "무성한 동굴에서 초희귀 몬스터가 출현합니다!"
+	quest.5888AE797F4529B7.title: "디안시"
+	quest.590FE492158D2A37.quest_desc: [
+		"전투에서 민지를 쓰러뜨리고 &#FFC16A히&r&c트&r 배지를 획득하세요!"
+		""
+		"민지의 &#FF7749불타입&r 포켓몬은 맹렬한 불꽃을 뿜어냅니다. 침착하게 전략을 세우고 그녀의 팀을 불태워 버리세요!"
+	]
+	quest.590FE492158D2A37.quest_subtitle: "전투에서 민지를 쓰러뜨리세요!"
+	quest.590FE492158D2A37.title: "&#FFC16A히&r&c트&r배지 (민지)"
+	quest.5949CA954F1F4FD8.quest_desc: [""]
+	quest.5949CA954F1F4FD8.quest_subtitle: "온대 또는 초원 생물군계에서 카리 열매를 찾아보세요!"
+	quest.59938E5EE6D4EB45.quest_subtitle: "야생에 있는 규토리 나무에서 규토리와 규토리 새싹을 수집하세요!"
+	quest.5994F82E4460AC72.quest_desc: [
+		"실버디의 소지품 슬롯에 넣으면 타입이 &#FFC961전기&r 타입으로 변경됩니다."
+		""
+		"제거하면 다시 기본 타입로 돌아갑니다."
+	]
+	quest.5994F82E4460AC72.quest_subtitle: "불길한 시련의 금고에서 무작위로 드롭되며, 로켓단 타워 보스를 처치하여 불길한 시련의 열쇠를 획득하세요!"
+	quest.599FEE353E8E4EC1.quest_desc: [
+		"1. 오른손에 다이맥스 밴드를 들고 우클릭하여 장착하세요."
+		""
+		"2. 파워 스팟에서 20블록 이내여야 합니다."
+		""
+		"3. 전투 중 다이맥스 사용법: 다이나맥스 버튼을 클릭한 후, 아무 기술이나 선택하세요."
+	]
+	quest.599FEE353E8E4EC1.quest_subtitle: "포켓몬이 다이맥스했다!"
+	quest.599FEE353E8E4EC1.title: "다이맥스"
+	quest.59A907D75C51F503.quest_subtitle: "관동 챔피언 그린이나 다른 강력한 트레이너를 물리치고 고대 오리진 볼을 획득하세요!"
+	quest.59C8B62D9F7BCB48.quest_subtitle: "벚나무 숲 생물군계에서 다이나 나무를 찾아보세요!"
+	quest.59C8B62D9F7BCB48.title: "다이나 트리"
+	quest.59D22899D889518E.quest_subtitle: "열매 변이를 통해 콘 열매를 얻으세요!"
+	quest.59DB38DEE5C2338D.quest_desc: ["방랑 상인에게서 독특한 색상의 포케내브를 구입할 수 있습니다!"]
+	quest.59DB38DEE5C2338D.quest_subtitle: "방랑자 포케내브를 얻으세요!"
+	quest.59DB38DEE5C2338D.title: "방랑자 포케내비"
+	quest.5A202A73EE743996.quest_subtitle: "해변 생물군계에서 가라두구 열매를 찾아보세요!"
+	quest.5A57F949AF757A2E.title: "모닥불 냄비 제작"
+	quest.5A7D0F68E3232932.quest_desc: [""]
+	quest.5A7D0F68E3232932.quest_subtitle: "숲, 정글 또는 늪 생물군계에서 리체 열매를 찾아보세요!"
+	quest.5AC36993477AA2FA.quest_desc: [
+		"1. Z-링 중 하나를 손에 든 상태에서 우클릭하여 장착하세요."
+		""
+		"2. 포켓몬이 Z-크리스탈을 들고 있어야 합니다. 오른손에 Z-크리스탈을 든 상태에서 포켓몬을 바라보고, Shift 키를 누른 채 우클릭한 다음 \"들고 있는 아이템 변경\"을 선택하세요."
+		""
+		"3. 전투 중: Z-무브 버튼을 클릭한 다음, 새로 강조 표시된 기술을 선택하세요."
+		""
+		"4. Z-크리스탈을 소지하고 있는 포켓몬은 다른 전투 기믹이므로 다이맥스나 메가진화를 할 수 없습니다."
+	]
+	quest.5AC36993477AA2FA.quest_subtitle: "전투에서 Z-기술를 사용하세요!"
+	quest.5AC36993477AA2FA.title: "Z-파워"
+	quest.5ACBF606DD9F152F.quest_subtitle: "샤이니 지라치를 소환하고 잡으세요!"
+	quest.5ACBF606DD9F152F.title: "&z색이 다른&r 지라치"
+	quest.5ADFF3B45FD11618.quest_desc: [""]
+	quest.5ADFF3B45FD11618.quest_subtitle: "전기 타입 포켓몬을 쓰러뜨려 전기 테라 조각을 획득하세요!"
+	quest.5B706A3D5F4078A9.quest_subtitle: "운석 속에 숨겨진 운석 크리스탈을 찾아 테오키스를 소환하세요!"
+	quest.5B959C31FB5D0983.quest_subtitle: "호연 챔피언 성호를 물리쳐 루비 이슬을 획득하고 라티아스를 소환하세요!"
+	quest.5BC2F48F8260306E.quest_subtitle: "솔라라이저를 제작하여 네크로즈마와 솔가레오를 융합하세요!"
+	quest.5BC2F48F8260306E.title: "N 솔라라이저"
+	quest.5BDC746EF37B78EB.quest_desc: [""]
+	quest.5BDC746EF37B78EB.quest_subtitle: "숲 생물군계에서 라즈 열매를 찾아보세요!"
+	quest.5BEFF13CC3806C4A.quest_subtitle: "펄기아를 소환하려면 백옥을 제작하세요!"
+	quest.5C2B765D6061DE9B.quest_desc: [
+		"실버디의 소지품 슬롯에 넣으면 타입이 &#8F316B에스퍼&r-타입으로 변경됩니다."
+		""
+		"제거하면 다시 기본 타입로 돌아갑니다."
+	]
+	quest.5C2B765D6061DE9B.quest_subtitle: "불길한 시련의 금고에서 무작위로 드롭되며, 로켓단 타워 보스를 처치하여 불길한 시련의 열쇠를 획득하세요!"
+	quest.5C38E663AF730969.quest_desc: ["게노세크트의 소지품 슬롯에 넣으면 테크노 블라스트가 &#FFC961전기&r타입으로 변경됩니다."]
+	quest.5C38E663AF730969.quest_subtitle: "번개 카세트 제작!"
+	quest.5C3A4DB41252390B.quest_desc: [
+		"전투에서 비상을 물리치고 &#7AADFF윙&r 배지를 획득하세요!"
+		""
+		"비상은 자신의 &#9AB6FF비행형&r 포켓몬을 자랑스럽게 여깁니다. 전략을 세워 그의 날개를 꺾고, 당신의 결심 앞에서는 어떤 높이도 넘을 수 없다는 것을 증명하세요!"
+	]
+	quest.5C3A4DB41252390B.quest_subtitle: "전투에서 비상을 쓰러뜨리세요!"
+	quest.5C3A4DB41252390B.title: "&#7AADFF윙&r 배지 (비상)"
+	quest.5C5D6D9F056AC58C.quest_subtitle: "테오키스를 소환하고 잡으세요!"
+	quest.5C5D6D9F056AC58C.title: "테오키스"
+	quest.5CBE1AB363FD8F6F.quest_subtitle: "모든 강 생물군계와 해변 생물군계에서 초희귀하게 생성됩니다!"
+	quest.5CBE1AB363FD8F6F.title: "카푸느지느"
+	quest.5CE9A579D4BB2E14.quest_desc: ["힘든 전투 후 포켓몬을 완전히 회복시키는 데 사용됩니다!"]
+	quest.5CE9A579D4BB2E14.quest_subtitle: "회복 장치를 제작하세요!"
+	quest.5CE9A579D4BB2E14.title: "회복 장치"
+	quest.5D0D6A06E3527D59.quest_desc: [
+		"아르세우스의 소지품 슬롯에 넣으면 타입이 &#4E9FFF물&r타입으로 변경됩니다."
+		""
+		"제거하면 다시 기본 타입로 돌아갑니다."
+	]
+	quest.5D0D6A06E3527D59.quest_subtitle: "신오 지역 체육관에서 발견됩니다!"
+	quest.5D105B8B1B613103.quest_subtitle: "세레비를 소환하고 잡으세요!"
+	quest.5D105B8B1B613103.title: "세레비"
+	quest.5D25CBBF0FC05003.quest_subtitle: "위시 동굴 정상 근처에 숨겨진 멜로디 테이프를 찾아 지라치를 소환하세요!"
+	quest.5D41B6DCA0F110E0.quest_subtitle: "뇌우나 비가 내리는 날씨에 사바나, 사바나 고원, 사막, 황무지 생물군계에서 초희귀하게 생성됩니다!"
+	quest.5D41B6DCA0F110E0.title: "날뛰는우레"
+	quest.5DA3EBD97480D3C4.title: "성도 맵!"
+	quest.5DC9554891253A1C.quest_subtitle: "민트 식물을 채집하여 민트 씨앗을 모으세요!"
+	quest.5DE3626B0D30FCFF.quest_desc: [
+		"아르세우스의 소지품 슬롯에 넣으면 타입이 &#3BA545풀&r타입으로 변경됩니다."
+		""
+		"제거하면 다시 기본 타입로 돌아갑니다."
+	]
+	quest.5DE3626B0D30FCFF.quest_subtitle: "신오 지역 체육관에서 발견됩니다!"
+	quest.5DEDAD3D42CD6F5E.quest_subtitle: "민트 식물을 채집하여 민트 씨앗을 모으세요!"
+	quest.5E1D04CE58394AD7.quest_subtitle: "콩 씨앗을 심고 콩을 수확하세요!"
+	quest.5E2DCF4788367C5B.quest_desc: [
+		"전투에서 난천을 물리치고 \"&#FFA013퀸즈 갬빗&r\"이라는 칭호를 획득하세요!"
+		""
+		"난천은 &z다중 타입&r의 강력한 팀을 지휘하며, 당신이 어떤 전략을 펼치든 그에 맞춰 대응합니다. 주저하지 말고 그녀의 타의 추종을 불허하는 실력에 맞서 보세요. 그리고 신오 지방의 새로운 전설로 거듭나세요!"
+		""
+		"&#FF2EAA체육관 및 리그 맵&r :"
+		"[ { \"text\": \"이곳 클릭!\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"0D47E527E6F73D28\" } } ]"
+	]
+	quest.5E2DCF4788367C5B.quest_subtitle: "전투에서 난천을 쓰러뜨리세요!"
+	quest.5E2DCF4788367C5B.title: "&#FFA013챔피언 난천&r"
+	quest.5E82E18644CAD37A.quest_subtitle: "총지엔 레이더를 만드세요!"
+	quest.5E8AD454A0FD2A21.quest_desc: [
+		"전투에서 유빈을 물리치고 &#31018F팬텀&r 배지를 획득하세요!"
+		""
+		"유빈은 &9유령 같은&r 영혼들의 인도를 받으며 보이는 세계와 보이지 않는 세계 사이를 떠돌고 있습니다. 그의 환상이 드리운 그림자를 밝혀내고, 당신의 결의가 그 어떤 유령보다도 더 밝게 타오른다는 것을 보여주세요!"
+	]
+	quest.5E8AD454A0FD2A21.quest_subtitle: "전투에서 유빈을 물리치세요!"
+	quest.5E8AD454A0FD2A21.title: "&#31018F팬텀&r 배지 (유빈)"
+	quest.5EF398EDD82D0094.quest_subtitle: "호연의 알파인 고원 생물군계에서 레지스틸의 사원을 찾아라!"
+	quest.5EF398EDD82D0094.title: "레지스틸의 사원"
+	quest.5F1F02E77E580267.quest_desc: [""]
+	quest.5F1F02E77E580267.quest_subtitle: "&#604D32모든 화석 포켓몬을 &r부활시켜 마스터볼을 획득하세요!"
+	quest.5F1F02E77E580267.title: "모두 되살려야 해!"
+	quest.5F4E6B8138053B92.quest_desc: [
+		"실버디의 소지품 슬롯에 넣으면 유형이 &#0337FF드래곤&r타입으로 변경됩니다."
+		""
+		"제거하면 다시 기본 타입로 돌아갑니다."
+	]
+	quest.5F4E6B8138053B92.quest_subtitle: "불길한 시련의 금고에서 무작위로 드롭되며, 로켓단 타워 보스를 처치하여 불길한 시련의 열쇠를 획득하세요!"
+	quest.5F6B6659DB90DDFF.quest_subtitle: "버섯 아래나 얼음 덩어리 아래에서 통을 찾아보세요!"
+	quest.5F7F2EEB375C0C11.quest_desc: [
+		"이 아이템을 디아루가의 소지품 슬롯에 넣으면 디아루가가 오리진 폼으로 변합니다."
+		""
+		"제거하면 원래대로 돌아갑니다."
+	]
+	quest.5F7F2EEB375C0C11.quest_subtitle: "'의심스러운 모래'나 '자갈'에 솔을 사용하여 '차가운 바다 유적'에서 '큰금강옥'를 찾아보세요!"
+	quest.5F811EED2AB27E23.quest_desc: [""]
+	quest.5F811EED2AB27E23.quest_subtitle: "&9소지 아이템&r을 모두 모으면 마스터볼 두 개를 얻을 수 있습니다!"
+	quest.5F811EED2AB27E23.title: "모두 잡아야 해!"
+	quest.5F9F04B4DAFAD2EC.quest_desc: ["자연의 부채을 제작한 후, &#8B4C33오버월드&r의 지도 제작 테이블에서 빈 지도와 결합하면 민화의 체육관 위치 지도를 얻을 수 있습니다!"]
+	quest.5F9F04B4DAFAD2EC.quest_subtitle: "자연의 부채를 만들어 보세요!"
+	quest.5FC16B575C97C26C.quest_desc: [
+		"전투에서 강연을 물리치고 &#FF050F진홍색&r 배지를 획득하세요!"
+		""
+		"블레인의 &#FF7749불꽃&r은 지혜와 혼돈을 모두 품고 타오릅니다. 그의 시련이 내뿜는 열기를 마주하고, 불꽃 속에서 단련되어 앞으로 닥칠 어떤 도전에도 대비하세요!"
+	]
+	quest.5FC16B575C97C26C.quest_subtitle: "전투에서 강연을 쓰러뜨리세요!"
+	quest.5FC16B575C97C26C.title: "&#FF050F진홍색&r 배지 (강연)"
+	quest.60218BB20C603FD5.quest_desc: [
+		"아르세우스의 소지품 슬롯에 넣으면 타입이 &#719D4B벌레&r-타입으로 변경됩니다."
+		""
+		"제거하면 다시 기본 타입로 돌아갑니다."
+	]
+	quest.60218BB20C603FD5.quest_subtitle: "신오 지역 체육관에서 발견됩니다!"
+	quest.607202BD97521172.quest_subtitle: "어두운 숲 생물군계에서 소원의 숲을 찾아보세요!"
+	quest.607202BD97521172.title: "소원의 숲"
+	quest.60818FF865F50099.quest_desc: [
+		"전투에서 독수를 쓰러뜨리고 성도의 사천왕을 통과하세요!"
+		""
+		"독수의 독은 포켓몬뿐만 아니라 당신의 인내심도 시험합니다. 안개 속에서도 숨을 고르고, 승리를 결정하는 것은 &#622670독&r이 아니라 전략임을 보여주세요!"
+	]
+	quest.60818FF865F50099.quest_subtitle: "전투에서 독수를 쓰러뜨리세요!"
+	quest.60818FF865F50099.title: "성도 두번째 사천왕"
+	quest.60994214FA72A276.quest_subtitle: "열매 변이를 통해 라부탐 열매를 얻으세요!"
+	quest.60A0E7B3EE51147B.quest_subtitle: "뇌우가 치는 동안 초원, 돌산, 돌언덕, 들쭉날쭉한 산, 숲, 얼어붙은 산 생물군계에서 초희귀하게 생성됩니다!"
+	quest.60A0E7B3EE51147B.title: "제크로무"
+	quest.60A63A3BD6E9470E.quest_desc: [
+		"전투에서 사도를 쓰러뜨리고 &#854424쇼크&r 배지를 획득하세요!"
+		""
+		"사도의 &#FF050A주먹&r은 부서지는 파도처럼 내리쳐, 당신의 인내력과 힘을 시험합니다. 폭풍 속에서도 당당히 버티며, 당신의 의지가 파도보다 강하다는 것을 증명하세요!"
+	]
+	quest.60A63A3BD6E9470E.quest_subtitle: "전투에서 사도를 쓰러뜨리세요!"
+	quest.60A63A3BD6E9470E.title: "&#854424쇼크&r 배지 (사도)"
+	quest.60E2711B769DBA32.quest_subtitle: "깊고 차가운 바다 생물군계에서 소용돌이 섬을 찾아보세요!"
+	quest.60E2711B769DBA32.title: "소용돌이 섬"
+	quest.60E2CC6013ECEB67.quest_subtitle: "신오의 시조신전으로 가려면 천계의 피리를 제작하세요!"
+	quest.61048AC7DC30F12A.quest_subtitle: "신오 지방에서 귀혼 동굴을 찾아라!"
+	quest.611F696A263435B6.quest_desc: ["특정 열매를 사용하거나, 프렌드 볼로 잡거나, 그냥 함께 걸어 다니며 타입: 널의 친밀도를 최대로 올려 실버디로 진화시키세요!"]
+	quest.611F696A263435B6.quest_subtitle: "타입:널 을 실버디로 진화시키세요!"
+	quest.611F696A263435B6.title: "실버디"
+	quest.611FA09FBFF3A10D.quest_subtitle: "로토무를 워시 폼으로 변신시키려면 세탁기를 제작하세요!"
+	quest.611FA09FBFF3A10D.title: "세탁기"
+	quest.612EFC3CF52F6DA2.quest_subtitle: "정글 생물군계에서 초희귀 몬스터가 등장합니다!"
+	quest.612EFC3CF52F6DA2.title: "이야후"
+	quest.61384D60137F2882.quest_desc: ["풀 향기를 제작한 후, &#8B4C33오버월드&r의 지도 제작대에서 빈 지도와 합치면 유채의 체육관 위치 지도를 얻을 수 있습니다!"]
+	quest.61384D60137F2882.quest_subtitle: "풀 향기 만들기!"
+	quest.61528B25DD398C57.quest_desc: [""]
+	quest.61528B25DD398C57.quest_subtitle: "평원 생물군계에서 버치 열매를 찾아보세요!"
+	quest.61578682D958D89B.quest_desc: [
+		"실버디의 소지품 슬롯에 넣으면 타입이 &#4E9FFF물&r타입으로 바뀝니다."
+		""
+		"제거하면 다시 기본 타입로 돌아갑니다."
+	]
+	quest.61578682D958D89B.quest_subtitle: "불길한 시련의 금고에서 무작위로 드롭되며, 로켓단 타워 보스를 처치하여 불길한 시련의 열쇠를 획득하세요!"
+	quest.6165FBAE1DB401CE.quest_desc: ["강철 광석은 -60에서 -1 높이 사이의 깊은 어둠 생물군계에서 발견됩니다!"]
+	quest.6165FBAE1DB401CE.quest_subtitle: "강철 광석에서 금속 유물을 채굴하세요!"
+	quest.61770E75C9709FCC.quest_desc: ["랩터 팔찌를 제작한 후, &#8B4C33오버월드&r의 지도 제작대에서 빈 지도와 결합하면 비상 체육관 위치 지도를 얻을 수 있습니다!"]
+	quest.61770E75C9709FCC.quest_subtitle: "랩터 팔찌를 제작하세요!"
+	quest.617786972465CAD8.quest_subtitle: "신오의 네더 황무지에서 하드 마운틴을 찾아라!"
+	quest.617786972465CAD8.title: "하드 마운틴"
+	quest.6184EA6319A35D71.quest_subtitle: "낮 시간에 다이나 트리 아래에서 초희귀 몬스터가 등장합니다!"
+	quest.6184EA6319A35D71.title: "가라르 파이어"
+	quest.61A49F4B74018F38.quest_subtitle: "벚나무숲, 꽃의 숲, 초원, 해바라기 평원 생물군계에서 드물게 등장합니다!"
+	quest.61A49F4B74018F38.title: "우렁찬꼬리"
+	quest.6224E8D42D331EFE.quest_desc: [""]
+	quest.6224E8D42D331EFE.quest_subtitle: "산 또는 타이가 생물군계에서 블라 열매를 찾아보세요!"
+	quest.6229D6CFF331EEA2.quest_desc: [""]
+	quest.6229D6CFF331EEA2.quest_subtitle: "숲, 버섯, 유령, 늪 생물군계에서 으름 열매를 찾아보세요!"
+	quest.62427FBC65211340.quest_subtitle: "물 돌을 사용하여 이브이를 진화시키세요!"
+	quest.62427FBC65211340.title: "샤미드"
+	quest.6252D1C2144154E0.quest_subtitle: "사원 안에 숨겨진 쪽빛 구슬을 찾아 원시 가이오가를 해방하세요!"
+	quest.6263CF17A44DD5A5.quest_subtitle: "색이 다른 전설의 파이어를 소환하고 잡으세요!"
+	quest.6263CF17A44DD5A5.title: "&z색이 다른&r 파이어"
+	quest.626448D57A0D02C5.quest_subtitle: "근원 화석을 제작하여 뮤를 소환하세요!"
+	quest.626E9BB1B8A372FF.quest_desc: [""]
+	quest.626E9BB1B8A372FF.quest_subtitle: "바위 타입 포켓몬을 쓰러뜨려 바위 테라 조각을 획득하세요!"
+	quest.62DD247E716E73B1.quest_desc: [""]
+	quest.62DD247E716E73B1.quest_subtitle: "색이 다른 뮤를 소환하고 잡으세요!"
+	quest.62DD247E716E73B1.title: "&z색이 다른&r 뮤"
+	quest.631DE1C9C0D688EB.quest_desc: [""]
+	quest.631DE1C9C0D688EB.quest_subtitle: "땅 타입 포켓몬을 쓰러뜨려 땅 테라 조각을 획득하세요!"
+	quest.63324A400A88BDC8.quest_desc: [
+		"전투에서 민화를 쓰러뜨려 &z무지개&r 배지를 획득하세요!"
+		""
+		"민화의 차분한 태도 뒤에는 거친 자연의 힘이 숨어 있습니다. 그녀의 &#386A48풀 타입&r, 꽃무늬 환상을 상대하고, 아름다움이 아닌 균형이야말로 진정한 숙련을 결정한다는 것을 보여주세요!"
+	]
+	quest.63324A400A88BDC8.quest_subtitle: "전투에서 민화를 쓰러뜨리세요!"
+	quest.63324A400A88BDC8.title: "&z무지개&r 배지 (민화)"
+	quest.63A04956089298EC.quest_desc: [
+		"아르세우스의 소지품 슬롯에 넣으면 타입이 &0악&r 타입으로 변경됩니다."
+		""
+		"제거하면 다시 기본 타입로 돌아갑니다."
+	]
+	quest.63A04956089298EC.quest_subtitle: "신오 지역 체육관에서 발견됩니다!"
+	quest.63E82094EE64A2DB.quest_desc: ["격투 붕대를 제작한 다음, &#8B4C33오버월드&r의 지도 제작대에서 빈 지도와 결합하면 자두의 체육관 위치 지도를 얻을 수 있습니다!"]
+	quest.63E82094EE64A2DB.quest_subtitle: "격투 붕대를 제작하세요!"
+	quest.63F9D004F7CA2513.quest_desc: ["에스퍼 메달을 제작한 후, 어떤 &#8B4C33오버월드&r 지도 제작대에서도 빈 지도와 결합하여 풍 과 란의 체육관 위치 지도를 획득하세요!"]
+	quest.63F9D004F7CA2513.quest_subtitle: "에스퍼 메달리온을 제작하세요!"
+	quest.6434E069D0AAD322.quest_desc: [
+		"[ { \"text\": \"모닥불 냄비\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"5A57F949AF757A2E\" } }, \"에서 만든 포켓 스낵은 바닥에 설치해서 야생 포켓몬을 유인할 때 사용할 수 있습니다.\" ]"
+		""
+		"포켓 스낵에 끌리는 포켓몬의 종류는 요리할 때 사용한 양념 아이템에 따라 달라집니다."
+	]
+	quest.6434E069D0AAD322.quest_subtitle: "포켓몬 간식을 만들어 보세요!"
+	quest.6434E069D0AAD322.title: "포케 스낵"
+	quest.64D52F01D79A1516.quest_subtitle: "콩 씨앗을 심고 콩을 수확하세요!"
+	quest.6550E727B9032883.quest_subtitle: "열매 변이를 통해 치리 열매를 획득하세요!"
+	quest.65567009D401C3B2.quest_desc: [
+		"전투에서 들국화를 물리치고 신오 지방의 사천왕을 통과하세요!"
+		""
+		"들국화의 &#6A3629땅&r 포켓몬은 튼튼하고 무자비합니다. 그녀의 힘에 맞서 굳건히 버티고, 흔들리지 않는 방어를 뚫어내세요!"
+	]
+	quest.65567009D401C3B2.quest_subtitle: "전투에서 들국화를 쓰러뜨리세요!"
+	quest.65567009D401C3B2.title: "신오 2번째 사천왕"
+	quest.655BBC1A286D27F8.quest_desc: [
+		"전투에서 카렌을 물리치고 성도의 챔피언에게 도전하세요!"
+		""
+		"카렌의 &#0F1218악 타입&r은 그림자 속에서 번성하며, 의심과 두려움을 먹이로 삼습니다. 당신의 자신감을 빛나게 하여, 진정한 힘은 마음에서 나온다는 것을 그녀에게 상기시켜 주세요!"
+	]
+	quest.655BBC1A286D27F8.quest_subtitle: "전투에서 카렌을 물리치세요!"
+	quest.655BBC1A286D27F8.title: "성도 4번째 엘리트"
+	quest.65650936ABCA8113.quest_desc: [
+		"전투에서 챔피언 그린을 물리치고 \"&#FFC272관동 챔피언&r\"이라는 칭호를 획득하세요!"
+		""
+		"자신감 넘치고 날카로운 그린은 궁극의 &z 다중 유형 &r 챔피언입니다. 그의 모든 움직임은 당신의 실력과 투지를 증명하도록 몰아붙입니다. 그의 자만심을 뛰어넘고 챔피언의 진정한 심장을 보여주세요!"
+		""
+		"&#FF0514체육관 및 리그 맵&r :"
+		"[ { \"text\": \"이곳 클릭!\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"7C0DA6EC2DD8CD24\" } } ]"
+	]
+	quest.65650936ABCA8113.quest_subtitle: "전투에서 그린을 물리치세요!"
+	quest.65650936ABCA8113.title: "&#FFC272챔피언 그린&r"
+	quest.657A8C119E2CF089.quest_subtitle: "유성에 숨겨진 테오키스 유성 블록을 파내어 테오키스의 형태를 전환하세요!"
+	quest.6585AE70F0D36234.quest_subtitle: "전설의 레지아이스를 소환하고 잡으세요!"
+	quest.6585AE70F0D36234.title: "레지아이스"
+	quest.658D290BF45D2BAC.quest_subtitle: "낮 시간대에 꽃 숲 생물군계에서 초희귀하게 등장합니다!"
+	quest.658D290BF45D2BAC.title: "제르네아스"
+	quest.65939782BBD8D866.quest_subtitle: "호연의 심해 생물군계에서 하늘 기둥을 찾아라!"
+	quest.65939782BBD8D866.title: "하늘 기둥"
+	quest.65D6EAC610F007B2.quest_desc: [
+		"실버디의 소지품 슬롯에 넣으면 타입이 &#565D70강철&r 타입으로 변경됩니다."
+		""
+		"제거하면 다시 기본 타입로 돌아갑니다."
+	]
+	quest.65D6EAC610F007B2.quest_subtitle: "불길한 시련의 금고에서 무작위로 드롭되며, 로켓단 타워 보스를 처치하여 불길한 시련의 열쇠를 획득하세요!"
+	quest.65F5C22F94686446.quest_subtitle: "정글 생물군계에서 초희귀 몬스터가 등장합니다!"
+	quest.65F5C22F94686446.title: "자루도"
+	quest.662821677D70E1AB.quest_desc: [""]
+	quest.662821677D70E1AB.quest_subtitle: "다음 포켓몬을 처치하면 로셀 열매를 얻을 수 있습니다: 앱솔, 깜까미, 모노두, 곤율랭, 조로아, 판짱, 메롱꿍, 모르페코, 훔처우!"
+	quest.66398F545180979F.quest_subtitle: "왕관 묘지에 심어진 그림자뿌리 당근을 수확하세요!"
+	quest.664F8E36AE0E335E.quest_subtitle: "성도의 자작나무 숲 생물군계에서 불탄 탑을 찾아보세요!"
+	quest.664F8E36AE0E335E.title: "불타버린 탑"
+	quest.664FA788FF9C5670.title: "다이아몬드 1개를 코인 1개와 교환하세요!"
+	quest.66820A08762D8E7B.quest_subtitle: "신오 지역의 빙하 협곡에서 예지 호수를 찾아라!"
+	quest.66820A08762D8E7B.title: "예지 호수"
+	quest.67159D699FF628FE.quest_subtitle: "비가 올 때 모든 바다 생물군계에서 초희귀하게 생성됩니다!"
+	quest.67159D699FF628FE.title: "토네로스"
+	quest.671DA7E1E799AD7A.quest_subtitle: "신오의 건조한 고원 지대에서 입지 호수를 찾아보세요!"
+	quest.671DA7E1E799AD7A.title: "입지 호수"
+	quest.672B6AF5403F8B78.quest_subtitle: "열매 변이를 통해 파야 열매를 얻으세요!"
+	quest.677132478CC94AF8.quest_desc: ["진주 초커를 제작한 후, &l&#952430네더&r&r 지도 제작대에서 빈 지도와 합치면 이향의 체육관 위치 지도를 얻을 수 있습니다!"]
+	quest.677132478CC94AF8.quest_subtitle: "진주 초커를 제작하세요!"
+	quest.678924BD44B83557.quest_subtitle: "신오 지방에서 갤럭시단 본부를 찾아라!"
+	quest.678924BD44B83557.title: "갤럭시단"
+	quest.67CDB0E984FF17C6.quest_desc: [""]
+	quest.67CDB0E984FF17C6.quest_subtitle: "스텔라 테라 조각 50개를 사용하여 포켓몬의 테라 타입을 &z스텔라&r로 변경하세요!"
+	quest.67CDB0E984FF17C6.title: "스텔라 테라 타입"
+	quest.681B265CBF6E37A9.quest_subtitle: "로켓단 라디오 타워에서 보스 비주기를 물리치고 은빛 날개를 획득하여 루기아를 소환하세요!"
+	quest.681D892C724D7A8E.quest_desc: [
+		"기라티나의 소지품 슬롯에 넣으면 기라티나가 오리진 폼으로 변합니다."
+		""
+		"제거하면 원래대로 돌아갑니다."
+	]
+	quest.681D892C724D7A8E.quest_subtitle: "난천을 이기면 드롭됩니다!"
+	quest.6843029E8684E923.quest_subtitle: "전설의 파이어를 소환하고 잡으세요!"
+	quest.6843029E8684E923.title: "파이어"
+	quest.6893FA8E1AB4E169.quest_desc: [""]
+	quest.6893FA8E1AB4E169.quest_subtitle: "메가링을 제작하세요!"
+	quest.6893FA8E1AB4E169.title: "메가링"
+	quest.68B15C9BBFED8C6D.title: "엔더 포털 12개를 구매하세요!"
+	quest.68F1636948045034.quest_subtitle: "열매 변이를 통해 켈프시 열매를 얻으세요!"
+	quest.69341AF36BC5352F.quest_desc: [""]
+	quest.69341AF36BC5352F.quest_subtitle: "건조 생물군계에서 로스트 열매를 찾아보세요!"
+	quest.6993B716D1DAF9FB.quest_desc: [
+		"아르세우스의 소지품 슬롯에 넣으면 타입이 &9고스트&r 타입으로 바뀝니다."
+		""
+		"제거하면 다시 기본 타입로 돌아갑니다."
+	]
+	quest.6993B716D1DAF9FB.quest_subtitle: "신오 지역 체육관에서 발견됩니다!"
+	quest.6994593D9EC154BE.quest_desc: ["파이어 레이더를 제작한 후, &l&#952430네더&r&r의 지도 제작대에서 빈 지도와 결합하면 파이어 타워 위치 지도를 얻을 수 있습니다!"]
+	quest.6994593D9EC154BE.quest_subtitle: "파이어 레이더를 제작하세요!"
+	quest.69B1F2357D187878.quest_subtitle: "신오 지역 체육관에서 발견됩니다!"
+	quest.69B7480B652E9BB1.quest_desc: [""]
+	quest.69B7480B652E9BB1.quest_subtitle: "물타입 포켓몬을 쓰러뜨려 물 테라 조각을 획득하세요!"
+	quest.69B8B6275C0AB51D.quest_desc: [
+		"호연&r 배지 8개를 모두 모았습니다 — 이제 사천왕과 맞설 시간입니다!"
+		""
+		"호연 리그(스텝)로 가서 도전을 시작하세요. 4명의 멤버를 모두 쓰러뜨리면 호연 챔피언과 대결할 자격을 얻게 됩니다!"
+		""
+		"&#82FF05체육관 및 리그 맵&r :"
+		"[ { \"text\": \"이곳 클릭!\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"0A8C3CC12E167F8B\" } } ]"
+	]
+	quest.69B8B6275C0AB51D.quest_subtitle: "호연 포켓몬 리그를 찾아라!"
+	quest.69B8B6275C0AB51D.title: "호연 사천왕"
+	quest.69C6D708010EB6AD.quest_subtitle: "야생에 있는 규토리 나무에서 규토리와 규토리 새싹을 수집하세요!"
+	quest.69E754DB4A1119F0.quest_desc: ["그란돈 레이더를 제작한 후, &#8B4C33오버월드&r의 지도 제작대에서 빈 지도와 합치면 화산 위치가 표시된 지도를 얻을 수 있습니다!"]
+	quest.69E754DB4A1119F0.quest_subtitle: "그란돈 레이더를 제작하세요!"
+	quest.69F14BA9B10AE31C.quest_desc: [
+		"전투에서 호일을 물리치고 &#FF0B0B인섹트&r 배지를 획득하세요!"
+		""
+		"라파엘로는 &#719D4B벌레&r를 자유자재로 다루며 기발한 전술의 그물을 엮어냅니다. 집중력을 발휘해 그의 무리를 뚫고 나가, 적응력이야말로 진화의 진정한 증거임을 보여주세요!"
+	]
+	quest.69F14BA9B10AE31C.quest_subtitle: "전투에서 라파엘로를 물리치세요!"
+	quest.69F14BA9B10AE31C.title: "&#FF0B0B인섹트&r 배지 (호일)"
+	quest.6A170D72D6CDA3D0.quest_subtitle: "잎돌을 사용하여 이브이를 진화시키세요!"
+	quest.6A170D72D6CDA3D0.title: "리피아"
+	quest.6A2770243FDE9E56.quest_subtitle: "열매 변이를 통해 마고 열매를 획득하세요!"
+	quest.6AA5D3F4F0EE5833.quest_subtitle: "천둥의 돌을 사용하여 이브이를 진화시키세요!"
+	quest.6AA5D3F4F0EE5833.title: "쥬피썬더"
+	quest.6AE160F476570C4A.quest_subtitle: "포켓몬의 다이나맥스 레벨을 높이려면 다이나맥스 캔디를 제작하세요!"
+	quest.6AE160F476570C4A.title: "다이맥스 캔디"
+	quest.6B5A90DA2AA73DEF.quest_desc: ["파티에 속하지 않은 포켓몬을 선택해 방목하여, 포켓몬이 돌아다니며 상호작용할 수 있게 해줍니다. 포켓몬이 깜짝 선물을 남겨줄 수도 있습니다!"]
+	quest.6B5A90DA2AA73DEF.quest_subtitle: "목초지 블록을 제작하세요!"
+	quest.6B5A90DA2AA73DEF.title: "목초지 블록"
+	quest.6B98504D833D9B37.quest_desc: ["일반 지도판을 제작한 후, &#8B4C33오버월드&r지도 제작대 중 아무 곳에서나 빈 지도와 합치면 노먼의 체육관 위치 지도를 얻을 수 있습니다!"]
+	quest.6B98504D833D9B37.quest_subtitle: "일반 석판을 제작하세요!"
+	quest.6C0AB447039C3240.quest_subtitle: "드래곤 광석에서 드래곤 유물을 채굴하세요!"
+	quest.6C0C1243C016F915.quest_desc: ["루기아 레이더를 제작한 후, &#8B4C33오버월드&r의 지도 제작대에서 빈 지도와 합치면 루기아의 소용돌이 섬 위치 지도를 얻을 수 있습니다!"]
+	quest.6C0C1243C016F915.quest_subtitle: "루기아 레이더를 제작하세요!"
+	quest.6C1E3EF5D7B66CDE.quest_subtitle: "전설의 기라티나를 소환하고 잡으세요!"
+	quest.6C1E3EF5D7B66CDE.title: "기라티나"
+	quest.6C1F62B3F4D313FB.quest_desc: [""]
+	quest.6C1F62B3F4D313FB.quest_subtitle: "불타입 포켓몬을 쓰러뜨려 파이어 테라 조각을 획득하세요!"
+	quest.6C6D5D42AD0C0A3B.quest_desc: ["마스터 망토를 제작한 후, &l&#F7FFC6엔드&r&r 지도 제작대에서 빈 지도와 합치면 성도 리그 위치 지도를 얻을 수 있습니다!"]
+	quest.6C6D5D42AD0C0A3B.quest_subtitle: "마스터 망토!"
+	quest.6C9D318BBBFB71CC.quest_desc: ["탐험 중에 포켓몬을 찾는 데 사용됩니다. 포켓몬 이름을 입력하면 해당 포켓몬이 언제, 어디에 등장하는지 확인할 수 있습니다!"]
+	quest.6C9D318BBBFB71CC.quest_subtitle: "포켓파인더를 제작하세요!"
+	quest.6C9D318BBBFB71CC.title: "PokéFinder"
+	quest.6CFF41376AB37C01.quest_subtitle: "전설의 라티아스를 소환하고 잡으세요!"
+	quest.6CFF41376AB37C01.title: "라티아스"
+	quest.6DA1F6622EA8B2C9.quest_subtitle: "열매 변이를 통해 포흐 열매를 획득하세요!"
+	quest.6DDE648965DA85F3.quest_subtitle: "천문대에서 빈 Z 크리스탈을 찾아보세요!"
+	quest.6E14B8C30CF57E9B.quest_subtitle: "사령관 새턴을 쓰러뜨려 용맹의 증표를 획득하세요!"
+	quest.6E4B9435A23DD309.quest_desc: [
+		"전투에서 독수를 쓰러뜨리고 &#FF93CE핑크&r 배지를 획득하세요!"
+		""
+		"독수는 눈에 띄지 않게 움직이며 그림자 속에서 공격합니다. 그의 &#622670독&r 함정을 피하고, 당신의 집중력이 아무리 짙은 안개도 뚫을 수 있음을 증명하세요!"
+	]
+	quest.6E4B9435A23DD309.quest_subtitle: "전투에서 독수를 쓰러뜨리세요!"
+	quest.6E4B9435A23DD309.title: "&#FF93CE핑크&r 배지 (독수)"
+	quest.6E68323B58AC1CEF.quest_desc: [""]
+	quest.6E68323B58AC1CEF.quest_subtitle: "드래곤 타입 포켓몬을 쓰러뜨려 드래곤 테라 조각을 획득하세요!"
+	quest.6EE93A97E7EDD03C.quest_subtitle: "더 많은 셀을 얻으려면 변두리 스탠드 섬을 찾아보세요!"
+	quest.6EE93A97E7EDD03C.title: "변두리 스탠드"
+	quest.6EF78E8EADAECAD0.quest_subtitle: "Z-파워 링을 제작하면 Z-기술을 사용할 수 있습니다!"
+	quest.6EFDBB6DBE212809.quest_desc: [""]
+	quest.6EFDBB6DBE212809.quest_subtitle: "버려진 기미 타워를 찾아라!"
+	quest.6EFDBB6DBE212809.title: "버려진 기미 타워"
+	quest.6F006887B5DD8E0B.quest_subtitle: "정글 생물군계에서 드물게 등장합니다!"
+	quest.6F006887B5DD8E0B.title: "사나운버섯"
+	quest.6F16A34612064F23.quest_subtitle: "현무암 삼각주에서 동파의 사당을 찾아라!"
+	quest.6F16A34612064F23.title: "동파의 사당"
+	quest.6F5FDB290DFD0418.quest_subtitle: "열매 변이를 통해 루베 열매를 얻으세요!"
+	quest.6FF87B71101C853A.quest_desc: [
+		"전투에서 류옹을 물리치고 &#30A6FF아이스&r 배지를 획득하세요!"
+		""
+		"류옹의 &b차갑고&r 침착한 모습 뒤에는 수십 년에 걸친 지혜와 절제가 숨어 있습니다. 그의 냉철한 전술을 견뎌내고, 당신의 젊은 열정이 아무리 차가운 경험이라도 녹일 수 있음을 증명해 보세요!"
+	]
+	quest.6FF87B71101C853A.quest_subtitle: "전투에서 류옹을 쓰러뜨리세요!"
+	quest.6FF87B71101C853A.title: "&#30A6FF아이스&r 배지 (류옹)"
+	quest.6FF930DB71CC93F8.quest_subtitle: "로토무를 스핀 폼으로 변신시키기 위해 선풍기를 제작하세요!"
+	quest.6FF930DB71CC93F8.title: "선풍기"
+	quest.700F5892EC342A3D.quest_subtitle: "해변 생물군계에서 초희귀 몬스터가 등장합니다!"
+	quest.700F5892EC342A3D.title: "미라이돈"
+	quest.7011C6E2DBBA7D76.quest_desc: [""]
+	quest.7011C6E2DBBA7D76.quest_subtitle: "강철 타입 포켓몬을 쓰러뜨려 강철 테라 조각을 획득하세요!"
+	quest.7031EDDEB769A2D4.quest_desc: [""]
+	quest.7031EDDEB769A2D4.quest_subtitle: "고스트 타입 포켓몬을 쓰러뜨려 고스트 테라 조각을 획득하세요!"
+	quest.7051DB3A302B7D2D.quest_desc: ["두 종류의 뿌리 중 하나를 부수면 항상 힘의뿌리 하나가 드롭됩니다."]
+	quest.7051DB3A302B7D2D.quest_subtitle: "심층암 층 위의 동굴 천장에 매달려 있는 것을 발견했습니다!"
+	quest.709D857B1D2AD7C1.quest_desc: [""]
+	quest.709D857B1D2AD7C1.quest_subtitle: "첫 번째 색이 다른 포켓몬을 잡으세요!"
+	quest.709D857B1D2AD7C1.title: "첫 번째 &z색이 다른&r 포켓몬"
+	quest.70A366DA87716259.quest_subtitle: "부활의 허브의 마지막 단계를 캐면 PP풀 1~2개가 드롭됩니다"
+	quest.70DD4A0DFD0984BE.quest_desc: [""]
+	quest.70DD4A0DFD0984BE.quest_subtitle: "사막, 꽃밭, 마법, 사바나 또는 유령의 생물군계에서 야파 열매를 찾아보세요!"
+	quest.70EDC63DC2496E0E.quest_desc: ["네크로즈마 황혼 레이더를 제작한 후, 어떤 &l&#F7FFC6엔드&r&r 지도 제작대에서도 빈 지도와 결합하여 황혼의 탑 위치 지도를 획득하세요!"]
+	quest.70EDC63DC2496E0E.quest_subtitle: "네크로즈마 황혼 레이더를 제작하세요!"
+	quest.70F4748FDC3B9C61.quest_subtitle: "색이 다른 전설의 레지록을 소환하고 잡으세요!"
+	quest.70F4748FDC3B9C61.title: "&z색이 다른&r 레지록"
+	quest.711B4BCD90278EA5.title: "모닥불 만들기"
+	quest.71C0CAF5D1009425.quest_subtitle: "제단을 지키고 있는 히스이 미끄래곤을 처치하여 아그놈의 이빨을 획득하세요!"
+	quest.71FB90B108B1D2E0.quest_desc: ["날아다니는 깃털을 제작한 후, &#8B4C33오버월드&r지도 제작대 중 아무 곳에서나 빈 지도와 합치면 앨리스 체육관 위치 지도를 얻을 수 있습니다!"]
+	quest.71FB90B108B1D2E0.quest_subtitle: "날아다니는 깃털을 제작하세요!"
+	quest.722085FB745C80FD.quest_subtitle: "스텔라 테라 조각 50개를 모으세요!"
+	quest.722085FB745C80FD.title: "50개의 스텔라 테라 조각"
+	quest.7225563FDE10A7A4.quest_subtitle: "엔드에서 초희귀 몬스터가 등장합니다!"
+	quest.7225563FDE10A7A4.title: "무한다이노"
+	quest.72DD1356F26C51BB.quest_desc: [""]
+	quest.72DD1356F26C51BB.quest_subtitle: "비행형 포켓몬을 쓰러뜨려 비행 테라 조각을 획득하세요!"
+	quest.7347687D138BC30C.quest_desc: [""]
+	quest.7347687D138BC30C.quest_subtitle: "평원 생물군계에서 지우의 집을 찾아라!"
+	quest.7347687D138BC30C.title: "지우의 집"
+	quest.737EE014577C5F2D.quest_desc: [""]
+	quest.737EE014577C5F2D.quest_subtitle: "회복 기계에 &#EBFF45발톱 화석&r을 사용하여 아노딥스를 되살리세요!"
+	quest.737EE014577C5F2D.title: "아노딥스 부활"
+	quest.74621726B38004DD.quest_desc: ["낮 시간대에 3배의 확률로 생성됩니다!"]
+	quest.74621726B38004DD.quest_subtitle: "불탄 탑 근처에서 색이 다른 엔테이를 잡으세요!"
+	quest.74621726B38004DD.title: "&z색이 다른&r 엔테이"
+	quest.74A93472D684FA8F.quest_subtitle: "전설의 레지스틸을 소환하고 잡으세요!"
+	quest.74A93472D684FA8F.title: "레지스틸"
+	quest.74C4DAB9D2B0BBFC.quest_subtitle: "색이 다른 세레비를 소환하고 잡으세요!"
+	quest.74C4DAB9D2B0BBFC.title: "&z색이 다른&r 세레비"
+	quest.74C8481122DEEA64.quest_subtitle: "무성한 동굴에서 부활의 허브를 찾아라!"
+	quest.752B11EB6EA415B7.quest_desc: [
+		"실버디의 소지품 슬롯에 넣으면 유형이 &#FF783A불&r-타입으로 변경됩니다."
+		""
+		"제거하면 다시 기본 타입로 돌아갑니다."
+	]
+	quest.752B11EB6EA415B7.quest_subtitle: "불길한 시련의 금고에서 무작위로 드롭되며, 로켓단 타워 보스를 처치하여 불길한 시련의 열쇠를 획득하세요!"
+	quest.7530755917865FBD.quest_desc: ["장식이나 참고용으로 희귀 아이템, 포켓볼 또는 수집품을 소개하는 데 사용됩니다!"]
+	quest.7530755917865FBD.quest_subtitle: "받침대를 제작하세요!"
+	quest.7530755917865FBD.title: "받침대"
+	quest.757C3429CBBDE124.quest_subtitle: "로토무를 히트 폼으로 변환하려면 오븐을 제작하세요!"
+	quest.757C3429CBBDE124.title: "오븐"
+	quest.75969455148170AC.quest_desc: [""]
+	quest.75969455148170AC.quest_subtitle: "&6자갈 요리&r 음식을 모두 조리하면 마스터 볼 두 개를 얻을 수 있습니다!"
+	quest.75969455148170AC.title: "'Eat 'em All!'을 완료했습니다!"
+	quest.75F38C501D058147.quest_subtitle: "선택의 기로 레이더를 제작하세요!"
+	quest.75F978B1E39C1091.quest_subtitle: "커다란 무덤을 찾아서, 그 안에 그림자뿌리 당근을 던져 레이스포스를 소환하세요!"
+	quest.75F978B1E39C1091.title: "레이스포스"
+	quest.761A63864834610F.quest_subtitle: "고고학 유적지의 '수상한 모래'에 솔을 사용하면 '빛나는 돌'을 얻을 수 있습니다!"
+	quest.764E9FD93FFE1C1A.quest_subtitle: "포켓몬을 더 많이 잡아서 6마리 파티를 완성하세요!"
+	quest.764E9FD93FFE1C1A.title: "풀하우스"
+	quest.765971F12F119CEB.quest_desc: [""]
+	quest.765971F12F119CEB.quest_subtitle: "정글이나 늪 생물군계에서 나나열매를 찾아보세요!"
+	quest.765D5611DA57D109.quest_subtitle: "다양한 맛으로 만든 규드링크를 먹여 모든 포켓몬의 탑승 능력치를 최대치로 올리세요!"
+	quest.765D5611DA57D109.title: "모든 능력치 최대치"
+	quest.768B1CFF89837E48.quest_desc: [
+		"8개의 &#106CFF성도&r 배지를 모두 모았습니다. 이제 사천왕과 맞설 시간입니다!"
+		""
+		"도전을 시작하려면 &#772AB7엔드&r에 있는 리그 타워로 가세요. 4명의 멤버를 모두 쓰러뜨려 성도 챔피언과 맞설 자격을 얻으세요!"
+		""
+		"&#106CFF체육관 및 리그 맵&r :"
+		"[ { \"text\": \"이곳 클릭!\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"5DA3EBD97480D3C4\" } } ]"
+	]
+	quest.768B1CFF89837E48.quest_subtitle: "성도 포켓몬 리그를 찾아라!"
+	quest.768B1CFF89837E48.title: "사천왕"
+	quest.76AB3FB76B983FB2.quest_desc: [""]
+	quest.76AB3FB76B983FB2.quest_subtitle: "엔드에서 무한다이노 고치에 가라르 입자를 주입하세요!"
+	quest.76AB3FB76B983FB2.title: "무한다이노 고치"
+	quest.76DAFAD122916CCC.quest_desc: [
+		"실버디의 소지품 슬롯에 넣으면 유형이 &#719D4B벌레&r-타입으로 변경됩니다."
+		""
+		"제거하면 다시 기본 타입로 돌아갑니다."
+	]
+	quest.76DAFAD122916CCC.quest_subtitle: "불길한 시련의 금고에서 무작위로 드롭되며, 로켓단 타워 보스를 처치하여 불길한 시련의 열쇠를 획득하세요!"
+	quest.77931A451F72C283.quest_subtitle: "짧은 풀을 부수어 콩 씨앗을 모으세요!"
+	quest.77931A451F72C283.title: "콩 씨앗"
+	quest.7797AB848553F05A.quest_subtitle: "야생에서 발견되는 민트 식물에서 민트 잎을 수집하세요!"
+	quest.77D9071D420969FE.quest_desc: ["물 마스크를 제작한 후, &#8B4C33오버월드&r의 지도 제작대에서 빈 지도와 합치면 맥실러의 체육관 위치 지도를 얻을 수 있습니다!"]
+	quest.77D9071D420969FE.quest_subtitle: "물 마스크를 제작하세요!"
+	quest.78020A754F4F01F4.quest_desc: [
+		"초련을 전투에서 물리치고 &#FFCD6F골드&r 배지를 획득하세요!"
+		""
+		"초련은 &#8F316B초능력&r으로 현실을 뒤틀어 놓습니다. 의지를 굳건히 다지세요 — 단 한 순간의 의심만으로도, 당신의 생각은 당신을 가두는 감옥이 될 것입니다!"
+	]
+	quest.78020A754F4F01F4.quest_subtitle: "전투에서 초련을 물리치세요!"
+	quest.78020A754F4F01F4.title: "&#FFCD6F골드&r 배지 (초련)"
+	quest.7824482E9ADF775B.quest_subtitle: "호연의 무성한 사막 생물군계에서 레지록의 사원을 찾아라!"
+	quest.7824482E9ADF775B.title: "레지록의 사원"
+	quest.78292FA77022653F.quest_desc: ["겨울 지팡이를 제작한 후, &#8B4C33오버월드&r의 지도 제작대에서 빈 지도와 합치면 류옹의 체육관 위치 지도를 얻을 수 있습니다!"]
+	quest.78292FA77022653F.quest_subtitle: "겨울 지팡이를 제작하세요!"
+	quest.788498BFCE9DE33B.quest_desc: ["포켓 미끼는 포켓 낚싯대에 미끼로 달 수 있는 아이템으로, 사용하는 재료에 따라 다양한 효과를 낼 수 있습니다!"]
+	quest.788498BFCE9DE33B.title: "포켓 미끼 만들기"
+	quest.78B384641F20D91A.quest_desc: [""]
+	quest.78B384641F20D91A.quest_subtitle: "해안, 담수, 섬 또는 바다 생물군계에서 꼬시개 열매를 찾아보세요!"
+	quest.794CF1D3743688FE.quest_desc: [""]
+	quest.794CF1D3743688FE.quest_subtitle: "회복 기계에 &#8385FF깃털 화석&r을 사용하여 아켄을 되살리세요!"
+	quest.794CF1D3743688FE.title: "아켄을 되살리세요"
+	quest.7978FA57A7405742.quest_subtitle: "파오젠 레이더를 제작하세요!"
+	quest.7A0B40134A198B80.quest_desc: [
+		"호연 지역 챔피언을 이겨내신 것을 축하합니다!"
+		""
+		"다음 도전 과제는 신오 지역 체육관입니다. 8명의 체육관 관장을 모두 물리치고 배지를 획득하세요."
+		""
+		"&#FF2EAA신오&r 체육관이 생성되려면 챔피언 성호를 물리친 후 월드를 다시 시작해 주세요."
+		"(죄송합니다만, 모드팩이 그렇게 작동합니다!)"
+		""
+		"&#FF2EAA체육관 및 리그 지도&r :"
+		"[ { \"text\": \"이곳 클릭!\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"0D47E527E6F73D28\" } } ]"
+	]
+	quest.7A0B40134A198B80.quest_subtitle: "첫 번째 신오 지역 체육관을 찾아 배지를 모으기 시작하세요!"
+	quest.7A0B40134A198B80.title: "신오 지역 체육관"
+	quest.7A59F426DD0B1D95.quest_subtitle: "엘피오를 쓰러뜨리고 멤버 카드를 획득하세요!"
+	quest.7A5A532DF0F25D75.quest_subtitle: "해바라기 평원 생물군계에서 초희귀 몬스터가 등장합니다!"
+	quest.7A9463500B98755C.quest_subtitle: "열매 변이를 통해 랑사 열매를 획득하세요!"
+	quest.7AE1C303AD95628D.quest_subtitle: "로토무를 프로스트 폼으로 변신시키려면 냉장고를 제작하세요!"
+	quest.7AE1C303AD95628D.title: "냉장고"
+	quest.7AEA525DC0F5B697.quest_desc: ["보라꿀을 들고 오리코리오를 우클릭하면 하늘하늘 스타일로 형태가 바뀝니다."]
+	quest.7AEA525DC0F5B697.quest_subtitle: "보라꿀을 만들어 보세요!"
+	quest.7B1E0D44B64C1E36.quest_desc: [""]
+	quest.7B1E0D44B64C1E36.quest_subtitle: "회복 기계에 &6화석새&r와 &#5E4FFFF화석용&r을 사용하여 파치르돈를 되살리세요!"
+	quest.7B1E0D44B64C1E36.title: "파치르돈 부활"
+	quest.7B5263F8392BE6F0.quest_desc: [
+		"실버디의 소지품 슬롯에 넣으면 타입이 &#6A3629땅&r-타입으로 변경됩니다."
+		""
+		"제거하면 다시 기본 타입로 돌아갑니다."
+	]
+	quest.7B5263F8392BE6F0.quest_subtitle: "불길한 시련의 금고에서 무작위로 드롭되며, 로켓단 타워 보스를 처치하여 불길한 시련의 열쇠를 획득하세요!"
+	quest.7BC6F724F1E393EE.quest_desc: [""]
+	quest.7BC6F724F1E393EE.quest_subtitle: "건조 생물군계에서 파인 열매를 찾아보세요!"
+	quest.7BEB926070B840EF.quest_subtitle: "라디오 타워 안의 관리자 아폴로를 처치하여 그림자 심장을 획득하세요!"
+	quest.7CB77BFBCF7C93A8.quest_subtitle: "멜탄이 모루를 들고 있는 상태에서 레벨 70까지 올려 멜메탈로 진화시키세요!"
+	quest.7CB77BFBCF7C93A8.title: "멜메탈"
+	quest.7CF8D81142353BAD.quest_desc: [""]
+	quest.7CF8D81142353BAD.quest_subtitle: "정글, 마법, 산, 하늘 또는 화산 생물군계에서 하반 열매를 찾아보세요!"
+	quest.7D0DE721F3E31E34.quest_desc: [""]
+	quest.7D0DE721F3E31E34.quest_subtitle: "회복 기계에 &#A0FF4A화석용e&r과 &#5E4FFF화석긴목&r을 사용하여 어치르돈을 되살리세요!"
+	quest.7D0DE721F3E31E34.title: "어치르돈 부활"
+	quest.7D287680D90D613C.quest_subtitle: "호연 챔피언 성호를 물리쳐 사파이어 이슬을 획득하고 라티오스를 소환하세요!"
+	quest.7D3311A23B29FB40.quest_desc: [""]
+	quest.7D3311A23B29FB40.quest_subtitle: "&#874C31이브이&r를 모든 형태로 진화시키세요!"
+	quest.7D3311A23B29FB40.title: "이브이, 모두 진화시켜라!"
+	quest.7D7201E2E6EBA14C.quest_subtitle: "민트 식물을 채집하여 민트 씨앗을 모으세요!"
+	quest.7D758383E4774587.quest_subtitle: "열매 변이를 통해 타라프 열매를 얻으세요!"
+	quest.7D9F61E8956B2B6B.quest_desc: ["라이벌 슬링을 제작한 후, &l&#F7FFC6엔드&r&r 지도 제작 테이블에서 빈 지도와 합치면 관동 리그 위치 지도를 얻을 수 있습니다!"]
+	quest.7D9F61E8956B2B6B.quest_subtitle: "라이벌 슬링 제작!"
+	quest.7DEF04487C5ED466.quest_subtitle: "신오의 추운 관목 지대에서 창 기둥을 찾아라!"
+	quest.7DEF04487C5ED466.title: "창 기둥"
+	quest.7E1480583CEBA4C6.quest_subtitle: "열매 변이를 통해 파비 열매를 획득하세요!"
+	quest.7EA216363C997225.quest_desc: [
+		"1. 메가 액세서리 중 하나를 손에 든 상태에서 우클릭하여 장착하세요."
+		""
+		"2. 포켓몬은 해당 메가 스톤을 소지하고 있어야 합니다. 오른손에 메가 스톤을 든 상태에서 포켓몬을 바라보고, Shift 키를 누른 채 우클릭한 다음 \"소지 아이템 변경\"을 선택하세요."
+		""
+		"3. 전투 중: 메가진화 버튼을 클릭한 다음, 아무 기술이나 선택하세요."
+		""
+		"4. 전투 외: 포켓몬을 보고, Shift 키를 누른 상태에서 우클릭한 뒤 \"메가진화\"를 선택하세요."
+	]
+	quest.7EA216363C997225.quest_subtitle: "포켓몬을 메가진화시켜 보세요!"
+	quest.7EA216363C997225.title: "메가 진화"
+	quest.7F3B6D439DACE855.quest_subtitle: "야생에 있는 규토리 나무에서 규토리와 규토리 새싹을 수집하세요!"
+	quest.7F44752FAEDC9581.quest_desc: ["장식이나 참고용으로 희귀 아이템, 포켓볼 또는 수집품을 소개하는 데 사용됩니다!"]
+	quest.7F44752FAEDC9581.quest_subtitle: "진열장을 제작하세요!"
+	quest.7F44752FAEDC9581.title: "디스플레이 케이스"
+	quest.7FFA1234E5E6111C.quest_desc: ["로켓단 열쇠를 제작한 후, &#8B4C33오버월드&r의 지도 제작대에서 빈 지도와 합치면 로켓단 타워 위치 지도를 얻을 수 있습니다!"]
+	quest.7FFA1234E5E6111C.quest_subtitle: "로켓단 열쇠를 제작하세요!"
+	reward.2B703510B61EC385.title: "10 포켓달러"
+	reward.35E5B438E2BA74DA.title: "1000 포켓달러"
+	reward.6A28038E4E1FAC07.title: "100 포켓달러"
+	reward.740122F35A10896F.title: "1000 포켓달러"
+	reward_table.03691623482CA61F.title: "포켓몬 이름"
+	reward_table.0974FEEBF2892AD5.title: "포켓몬도감"
+	reward_table.229A212FD1958900.title: "사탕"
+	reward_table.25A699FF246D3DFD.title: "Z-링"
+	reward_table.47C9C4284F205D61.title: "PokeFinders"
+	reward_table.4C78724E05769FA8.title: "파워업"
+	reward_table.5E93FA892A1F238F.title: "약"
+	reward_table.640A47595391B71F.title: "코인"
+	task.01214F72434C8967.title: "피오네 획득"
+	task.023AC3080478C459.title: "디안시 획득"
+	task.02AD93416028096D.title: "모두 모아야 해!"
+	task.02F2EB6EB71C12B6.title: "암나이트 획득"
+	task.04FFD42A95196527.title: "티고라스 획득"
+	task.068BCF6AA793BE97.title: "일격의 태세 우라오스 획득"
+	task.069DF0F0DD5D7462.title: "자시안 획득"
+	task.06BB541F22BCCF86.title: "라이코 획득"
+	task.07CFB99DEC9B3E31.title: "모두 심어야 해!"
+	task.0953707F7F1FA122.title: "날개치는머리 획득"
+	task.09A9181EF9437635.title: "퓨전"
+	task.09EB92388DBE400B.title: "두개도스 획득"
+	task.09FFAC026BD30A13.title: "마기아나 획득"
+	task.0A4E0B98BE0CC92E.title: "가라르 썬더 획득"
+	task.0AB86E5612396B2E.title: "실버디 획득"
+	task.0B6F13F549E375BF.title: "개굴닌자 획득"
+	task.0B6F78485B5F0186.title: "토네로스 획득"
+	task.0BD36F75F1A3C0DC.title: "무쇠무인 획득"
+	task.0BE0BEF7DFA4A8BF.title: "무쇠암석 획득"
+	task.0BE3CAF777FEA5DB.title: "크레세리아 획득"
+	task.0E7CEB252F5CCC9F.title: "퓨전!"
+	task.0EEB733C86380F12.title: "비리디온 획득"
+	task.0F19BA27730971C2.title: "이브이 획득"
+	task.0FB26D3F9204043E.title: "이브이, 모두 진화시켜야지!"
+	task.11986DAC5345187D.title: "'Eat 'em All!'을 획득했습니다!"
+	task.137BB1AFBCCF344A.title: "제르네아스 획득"
+	task.142E50A6E9FD2CCB.title: "스톤 배지"
+	task.14D82A9FBE422C7F.title: "블래키 획득"
+	task.154C36CF7DD40070.title: "어래곤 획득"
+	task.172127861A9A656F.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.17F9426F19366228.title: "관동의 체육관들!"
+	task.191E8117FDC6371D.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.1B10787679400D9A.title: "지도 제작!"
+	task.1BCEB0282560D433.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.1CAA310D4E8A5CDA.title: "넌 정말 대단하구나, 꼬마야!"
+	task.1CE20C253462A440.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.1CF805441C940703.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.1DE727CF8FC9B0CB.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.1F4404B0E6C68226.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.2030C96D2CB1A711.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.2035B3A11218929B.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.206D46E2557CAF0C.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.20915F3F70059AE0.title: "모두 심어야 해!"
+	task.21099AC3ADB7B19F.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.214AECE8C83BE047.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.2237207BF048C413.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.224F5729CAB6D5AF.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.24AC362700525389.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.2556FA993369F5E4.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.25A2EA64F15AD653.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.263C9C47A80A94C4.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.271439E2FC25E344.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.2A9AB7CABC4DE9A0.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.2AC14167586809D7.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.2AE1D33F61786C31.title: "다이나맥스 하는 법!"
+	task.2B3855B6993789D9.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.2B40036CE4ABC213.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.2BCF33166DAC0602.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.2C16B07D3BE38BEF.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.2D7909AB972B27B5.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.2DDEB71994D8D1F4.title: "코블버스 위치!"
+	task.2EF57E7C7085C32F.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.2FF6C8B8BCE15D31.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.3030ECE2A23B66E0.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.30ECB2574DE7050E.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.327B26EB7E6BBED3.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.331F7FFB66CA3CF2.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.33E99C527C7C826A.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.3423E3070AD16849.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.34B41CC85C9CDA23.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.35C1B040867AE34E.title: "모두 되살려야 해!"
+	task.35E05A11FD6D18EF.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.378C00EE65023D94.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.37B2ECDFAC5CA181.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.38E0701D958BAE6A.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.3920985533B3B53A.title: "코블버스에 오신 것을 환영합니다!"
+	task.394C00596DA7702A.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.3A545CCAF7877363.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.3B13B9FDD6B8BA54.title: "관동 맵!"
+	task.3D0CCE6CC9C40CA7.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.3D59DA5339EEB1D5.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.3F9C8C8138F4820F.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.40532F16BD6A56CE.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.407D93409070350C.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.41E494809F121B33.title: "호연 맵!"
+	task.434AE90B26D2E373.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.435E255BE44B3DA0.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.43A1C00FA57257F7.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.4447B45D491AE55B.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.46A56083545687F7.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.477F797952598847.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.4813C2A1AB01480E.title: "메가 진화!"
+	task.484E4F3F43E30219.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.489E3B0156EFDAC2.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.4BB450A9F347FD53.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.4C73C0B23FD793CA.title: "모두 잡아야 해!"
+	task.4D4B5968BDC17C9D.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.4D668686900ABCA1.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.4DB825D84EA875D7.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.4DEDFFCD8063650C.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.4F9D1C178A11ADBC.title: "우라오스를 자이언트맥스시키는 방법!"
+	task.4FD656A8A0E8C5D5.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.501344F40B022A6E.title: "그 중 하나!"
+	task.502AD55E4FF21CD7.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.50533185418B0CD9.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.51837F7BB6A069A1.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.52F8A86F69772705.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.54E806F12C5C5432.title: "모두 진화시켜야 해!"
+	task.54F884F091FE328E.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.55202AE45F066463.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.55E9406641CF64DD.title: "웅 체육관"
+	task.56B4ADB5AD7B380A.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.56F54CC970B78638.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.571ADC2282AA244E.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.574D0AA5F88A1387.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.5978CC780EEE32A7.title: "모두를 치료해야 해!"
+	task.59958CF1F951AFA6.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.5CA54D3BAACF1315.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.5D4219D66E4C669D.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.5E8DF134CD05CECC.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.5EF55632F30353ED.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.5FB50AF116A763BF.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.5FD9E6DE545811AE.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.611045E2B57FD7CE.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.616D5FC18274A5AC.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.61C1A4B626309EBE.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.629E888ACD0E26C5.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.645885DB67F0A041.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.64B7D652755923D3.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.64E2871D21992D4C.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.65891F12E3DEDDDF.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.67FB424D3A8B9149.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.68AAE5066E55E491.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.6905524260A0D715.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.6908C5CF4C591F5D.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.6984DE32BF0BE428.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.69BDF420CB1B6513.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.6B036CEB12D03CC5.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.6C402DFEB9C241B1.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.6C6FAE828C10A539.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.6C879B9D5BE27E70.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.6D6229EB384DE2FC.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.6E17E77A2C922D38.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.6F7A491AA5FD4248.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.6FF98EBAEC298AD3.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.703C02E08C0B3DAA.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.7148BE5EA879941C.title: "Z-Moves 사용법?"
+	task.724C162CCAF3B7E6.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.72D5CF5CCCD1191E.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.73DA46026524BA27.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.764A2B05A955A6F3.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.7675D102177EDE26.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.771333CC48B19678.title: "모두 잡아야 해!"
+	task.78DE7C3BCD2C54C5.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.79D70546DBF2E976.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.7A56191B63B44F31.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.7AAA74F84D81BE29.title: "모두 잡아야 해!"
+	task.7B3E23254ACCC979.title: "신노 지도!"
+	task.7B60C86E7AC7A991.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.7C30A6B5B4F9FEBD.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.7C847ACCAEAB5E39.title: "기가맥스 하는 법!"
+	task.7D044A4844DFF261.title: "메가사이트를 찾으세요!"
+	task.7D3A08FD6AD9F566.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.7E32C08EA000B98C.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.7EE877848096D70F.title: "알 수 없는 유형: cobblemon_tasks:cobblemon_task"
+	task.7F3F5555EE829D1F.title: "쥬피썬더"
+	task.7F496645F7F7EE8A.title: "모두를 정복해야 해!"
+}

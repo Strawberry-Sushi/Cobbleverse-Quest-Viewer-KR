@@ -1,0 +1,2313 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "legendaries_6187957A8895DBF9"
+	group: "4827DCA20016B109"
+	id: "6187957A8895DBF9"
+	images: [
+		{
+			height: 4.0d
+			id: "7786711215C1C3CD"
+			image: "cobblemon_quests:item/uxie"
+			rotation: 0.0d
+			width: 4.0d
+			x: -9.0d
+			y: -9.15d
+		}
+		{
+			height: 3.0d
+			id: "4AE32EA50D4A63EB"
+			image: "cobblemon_quests:item/mesprit"
+			rotation: 0.0d
+			width: 3.0d
+			x: -6.0d
+			y: -9.5d
+		}
+		{
+			height: 4.0d
+			id: "1617CE6134C58E06"
+			image: "cobblemon_quests:item/azelf"
+			rotation: 0.0d
+			width: 4.0d
+			x: -3.0d
+			y: -9.0d
+		}
+		{
+			height: 2.5d
+			id: "5433B01AF50A5D8F"
+			image: "cobblemon_quests:item/heatran"
+			rotation: 0.0d
+			width: 2.5d
+			x: 7.0d
+			y: -9.25d
+		}
+		{
+			height: 2.5d
+			id: "799D332F25D7F37F"
+			image: "cobblemon_quests:item/regigigas"
+			rotation: 0.0d
+			width: 2.5d
+			x: 9.75d
+			y: -9.5d
+		}
+		{
+			height: 2.5d
+			id: "32BDC0A264EA319F"
+			image: "cobblemon_quests:item/cresselia"
+			rotation: 0.0d
+			width: 2.5d
+			x: 3.0d
+			y: -12.0d
+		}
+		{
+			height: 2.5d
+			id: "37910020CB217B48"
+			image: "cobblemon_quests:item/dialga"
+			rotation: 0.0d
+			width: 2.5d
+			x: -6.269047619047619d
+			y: 0.36071428571428754d
+		}
+		{
+			height: 2.4d
+			id: "39F3188DC1BE75E5"
+			image: "cobblemon_quests:item/palkia"
+			rotation: 0.0d
+			width: 2.4d
+			x: -1.31666666666667d
+			y: 0.5511904761904773d
+		}
+		{
+			height: 2.0d
+			id: "6ADF32A8AD525239"
+			image: "cobblemon_quests:item/giratina-altered"
+			rotation: 0.0d
+			width: 2.0d
+			x: -10.0d
+			y: 0.0d
+		}
+		{
+			height: 2.0d
+			id: "2D455785C39BCB8A"
+			image: "cobblemon_quests:item/arceus-normal"
+			rotation: 0.0d
+			width: 2.0d
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			height: 2.5d
+			id: "6524104500435B66"
+			image: "cobblemon_quests:item/giratina-origin"
+			rotation: 0.0d
+			width: 2.5d
+			x: -10.0d
+			y: -2.5d
+		}
+		{
+			height: 2.5d
+			id: "42B139CC25EDEB5F"
+			image: "cobblemon_quests:item/palkia-origin-form"
+			rotation: 0.0d
+			width: 2.5d
+			x: -1.4119047619047649d
+			y: -2.3535714285714278d
+		}
+		{
+			height: 2.5d
+			id: "12D9C351F08B21FE"
+			image: "cobblemon_quests:item/dialga-origin-form"
+			rotation: 0.0d
+			width: 2.5d
+			x: -6.411904761904765d
+			y: -2.3535714285714278d
+		}
+		{
+			height: 3.0d
+			id: "78FDF58F1D208761"
+			image: "cobblemon_quests:item/shaymin-land"
+			rotation: 0.0d
+			width: 3.0d
+			x: 10.1d
+			y: 4.5d
+		}
+		{
+			color: 1579032
+			height: 15.0d
+			id: "0C836B327CB15D02"
+			image: "sophisticatedstorage:block/barrel_side_packed"
+			rotation: 0.0d
+			width: 0.2d
+			x: 0.5d
+			y: -1.5d
+		}
+		{
+			color: 1579032
+			height: 10.0d
+			id: "53737BA141E7DE7C"
+			image: "sophisticatedstorage:block/barrel_side_packed"
+			rotation: 90.0d
+			width: 0.2d
+			x: -4.5d
+			y: -4.0d
+		}
+		{
+			color: 1579032
+			height: 10.0d
+			id: "0E7D9603ABD76C6B"
+			image: "sophisticatedstorage:block/barrel_side_packed"
+			rotation: 90.0d
+			width: 0.2d
+			x: 5.5d
+			y: -4.0d
+		}
+		{
+			color: 1579032
+			height: 10.0d
+			id: "4C2522518512A57D"
+			image: "sophisticatedstorage:block/barrel_side_packed"
+			rotation: 90.0d
+			width: 0.2d
+			x: 7.0d
+			y: 2.0d
+		}
+		{
+			height: 2.0d
+			id: "13DBB029A97AFE67"
+			image: "cobblemon_quests:item/manaphy"
+			rotation: 0.0d
+			width: 2.0d
+			x: 3.5d
+			y: 3.0d
+		}
+		{
+			height: 2.0d
+			id: "57C122F5B3551E98"
+			image: "cobblemon_quests:item/phione"
+			rotation: 0.0d
+			width: 2.0d
+			x: 5.5d
+			y: 4.5d
+		}
+		{
+			height: 2.0d
+			id: "017135146BC7383F"
+			image: "cobblemon_quests:item/darkrai"
+			rotation: 0.0d
+			width: 2.0d
+			x: 4.0d
+			y: -6.0d
+		}
+		{
+			color: 1579032
+			height: 5.0d
+			id: "73F02FE7CB20B026"
+			image: "sophisticatedstorage:block/barrel_side_packed"
+			rotation: 0.0d
+			width: 0.2d
+			x: 0.5d
+			y: -10.0d
+		}
+		{
+			color: 1579032
+			height: 5.0d
+			id: "33834F339E4528F2"
+			image: "sophisticatedstorage:block/barrel_side_packed"
+			rotation: 0.0d
+			width: 0.2d
+			x: 5.0d
+			y: -10.0d
+		}
+		{
+			color: 1579032
+			height: 10.0d
+			id: "4A69684F2A1CFF2A"
+			image: "sophisticatedstorage:block/barrel_side_packed"
+			rotation: 90.0d
+			width: 0.2d
+			x: 7.0d
+			y: -4.0d
+		}
+		{
+			color: 1579032
+			height: 5.0d
+			id: "0D999C58CE069163"
+			image: "sophisticatedstorage:block/barrel_side_packed"
+			rotation: 0.0d
+			width: 0.2d
+			x: 5.0d
+			y: -6.5d
+		}
+		{
+			color: 1579032
+			height: 10.0d
+			id: "04DD738591695DE5"
+			image: "sophisticatedstorage:block/barrel_side_packed"
+			rotation: 90.0d
+			width: 0.2d
+			x: 5.5d
+			y: 2.0d
+		}
+		{
+			color: 1579032
+			height: 10.0d
+			id: "612D1F6FF007EEE4"
+			image: "sophisticatedstorage:block/barrel_side_packed"
+			rotation: 90.0d
+			width: 0.2d
+			x: -7.5d
+			y: -4.0d
+		}
+		{
+			click_action: "open_uri:https://www.lumyverse.com/cobbleverse/how-to-catch-all-legendary-mythical-pokemon/"
+			height: 0.75d
+			id: "5CC1BA154F57D08B"
+			image: "cobblemon:textures/gui/pokedex/scan/scan_unknown.png"
+			rotation: 0.0d
+			width: 0.75d
+			x: 1.5d
+			y: -3.0d
+		}
+		{
+			height: 1.5d
+			id: "3824C56C07972D0A"
+			image: "ftbquests:block/barrier_open"
+			rotation: 0.0d
+			width: 1.5d
+			x: 1.5d
+			y: -3.0d
+		}
+		{
+			height: 3.0d
+			id: "713B3A7F98F796B8"
+			image: "cobblemon_quests:item/shaymin-sky"
+			rotation: 0.0d
+			width: 3.0d
+			x: 9.0d
+			y: 3.0d
+		}
+	]
+	order_index: 3
+	quest_links: [{
+		id: "4CF9E57A8A745935"
+		linked_quest: "1ECF45F7C46D80EF"
+		x: -6.25d
+		y: 3.5d
+	}]
+	quests: [
+		{
+			dependencies: [
+				"02FD55D3061FB0DE"
+				"24D61C4B2EBF34C8"
+			]
+			id: "6C1E3EF5D7B66CDE"
+			rewards: [
+				{
+					count: 5
+					id: "09BAFE5DABD9E6FC"
+					item: {
+						count: 1
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "22DF03834F5CD0CA"
+					table_id: 7208652602539620127L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.5d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "caught"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "4FD656A8A0E8C5D5"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: "cobblemon:giratina"
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -8.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["1B8559281720C57E"]
+			id: "0A479909202B2559"
+			rewards: [
+				{
+					count: 5
+					id: "5093BD67CB3ADE8B"
+					item: {
+						count: 1
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3E10A007518ACAE7"
+					table_id: 7208652602539620127L
+					type: "random"
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "caught"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "2AC14167586809D7"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: "cobblemon:uxie"
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -9.0d
+			y: -7.75d
+		}
+		{
+			dependencies: ["0CB63EDC973ECE86"]
+			id: "023BA60FD6212391"
+			rewards: [
+				{
+					count: 5
+					id: "4BD0B79479FBF660"
+					item: {
+						count: 1
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "12C5686D7BC84B2A"
+					table_id: 7208652602539620127L
+					type: "random"
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "caught"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "394C00596DA7702A"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: "cobblemon:mesprit"
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -6.0d
+			y: -7.75d
+		}
+		{
+			dependencies: [
+				"02FD55D3061FB0DE"
+				"71C0CAF5D1009425"
+			]
+			id: "19EEA6C0A2E4B241"
+			rewards: [
+				{
+					count: 5
+					id: "7EF96B8894F132D1"
+					item: {
+						count: 1
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7F7F6062A01FD332"
+					table_id: 7208652602539620127L
+					type: "random"
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "caught"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "1DE727CF8FC9B0CB"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: "cobblemon:azelf"
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -3.0d
+			y: -7.75d
+		}
+		{
+			dependencies: [
+				"02FD55D3061FB0DE"
+				"44A23680A8A4C465"
+			]
+			id: "01EAC47694E9247A"
+			rewards: [
+				{
+					count: 5
+					id: "06DB18EA2681EEF0"
+					item: {
+						count: 1
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "345DFB681F6160BE"
+					table_id: 7208652602539620127L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.5d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "caught"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "484E4F3F43E30219"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: "cobblemon:dialga"
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -5.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"02FD55D3061FB0DE"
+				"5BEFF13CC3806C4A"
+			]
+			id: "35693050C289BDBB"
+			rewards: [
+				{
+					count: 5
+					id: "54767E599235254D"
+					item: {
+						count: 1
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4CE0A477C08C57A2"
+					table_id: 7208652602539620127L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.5d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "caught"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "56F54CC970B78638"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: "cobblemon:palkia"
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -3.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"02FD55D3061FB0DE"
+				"3D6AFA178188AC32"
+			]
+			id: "16F3E452E7C64018"
+			rewards: [
+				{
+					count: 5
+					id: "1E559D57CC2114A3"
+					item: {
+						count: 1
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4BB46912E676293F"
+					table_id: 7208652602539620127L
+					type: "random"
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "caught"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "0BE3CAF777FEA5DB"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: "cobblemon:cresselia"
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 2.75d
+			y: -10.5d
+		}
+		{
+			dependencies: [
+				"02FD55D3061FB0DE"
+				"4990A4F5016C8AFE"
+			]
+			id: "1FEFABC2F67C9F9B"
+			rewards: [
+				{
+					count: 5
+					id: "2DFCA8A9C869C708"
+					item: {
+						count: 1
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0B4FE5FB387F469E"
+					table_id: 7208652602539620127L
+					type: "random"
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "caught"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "5E8DF134CD05CECC"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: "cobblemon:heatran"
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 7.0d
+			y: -7.75d
+		}
+		{
+			dependencies: [
+				"02FD55D3061FB0DE"
+				"0BDB242930CBC962"
+			]
+			id: "1EC387AB9779CCC0"
+			rewards: [
+				{
+					count: 5
+					id: "2B6F52ECEDB4F41F"
+					item: {
+						count: 1
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6E076C8C9B6E2AE1"
+					table_id: 7208652602539620127L
+					type: "random"
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "caught"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "33E99C527C7C826A"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: "cobblemon:regigigas"
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 10.0d
+			y: -7.75d
+		}
+		{
+			dependencies: [
+				"02FD55D3061FB0DE"
+				"69B1F2357D187878"
+				"60E2CC6013ECEB67"
+			]
+			hide_dependency_lines: true
+			id: "31FDA9EA436CB998"
+			rewards: [
+				{
+					count: 5
+					id: "6DCF79A6716802E7"
+					item: {
+						count: 1
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7845B60FA6E90D82"
+					table_id: 7208652602539620127L
+					type: "random"
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "caught"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "40532F16BD6A56CE"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: "cobblemon:arceus"
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["02FD55D3061FB0DE"]
+			id: "42DBF92696D438AE"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1C71998A002B5757"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					id: "28D8D36ED25F17EA"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3685CF096BA185C6"
+				item: { count: 1, id: "mega_showdown:zap_plate" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["02FD55D3061FB0DE"]
+			id: "512024848E5EF49B"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1EC9A9F6A44C97F1"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					id: "3E3350C3D22A201C"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5E4D1EBB425483AB"
+				item: { count: 1, id: "mega_showdown:flame_plate" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["02FD55D3061FB0DE"]
+			id: "1F850DF8E2377EBB"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4FD35190781B6079"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					id: "66F063B54E6E6D4C"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "64B670F7CAE4BCDB"
+				item: { count: 1, id: "mega_showdown:toxic_plate" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["02FD55D3061FB0DE"]
+			id: "60218BB20C603FD5"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5E6C9AE39E89A5E4"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					id: "64BCBBA442CADD1B"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3A7B5CCB5B0F2269"
+				item: { count: 1, id: "mega_showdown:insect_plate" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["02FD55D3061FB0DE"]
+			id: "63A04956089298EC"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5B5730C9F410E48D"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					id: "2069D9C15035CDE9"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6C825A0B5A7BBB7D"
+				item: { count: 1, id: "mega_showdown:dread_plate" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["02FD55D3061FB0DE"]
+			id: "40A113596F2AF8A9"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1821C567B5230836"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					id: "12A993F97A50012D"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "41FD96BC6630DF42"
+				item: { count: 1, id: "mega_showdown:fist_plate" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["02FD55D3061FB0DE"]
+			id: "3F8751801E83C84F"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "788928E02D78E516"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					id: "0773FFC6B6BF5C96"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "38D09E26D8BDFCA0"
+				item: { count: 1, id: "mega_showdown:mind_plate" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["02FD55D3061FB0DE"]
+			id: "5D0D6A06E3527D59"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "52FE985BC4009019"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					id: "4C2380CF79FA94A0"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "04D82E490AEC538E"
+				item: { count: 1, id: "mega_showdown:splash_plate" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["02FD55D3061FB0DE"]
+			id: "51AB823889B9CDAF"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "16D10ACE78EFD6F9"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					id: "17B5B6006CC35CFC"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5AA6F7FB42AD8F4F"
+				item: { count: 1, id: "mega_showdown:draco_plate" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["02FD55D3061FB0DE"]
+			id: "5DE3626B0D30FCFF"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "760B145EAE3ADC33"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					id: "1229184E0773033F"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0D8DD127297D0111"
+				item: { count: 1, id: "mega_showdown:meadow_plate" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["02FD55D3061FB0DE"]
+			id: "1BCC799EBCA45304"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7B957513FA5BF3DE"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					id: "271A02D8FC3142CB"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "4E5D6D59A4DB52F0"
+				item: { count: 1, id: "mega_showdown:earth_plate" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["02FD55D3061FB0DE"]
+			id: "5837BFBA39A2912A"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0129C0A565980559"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					id: "4D338706437A925A"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "790CA8D6D90DD169"
+				item: { count: 1, id: "mega_showdown:stone_plate" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["02FD55D3061FB0DE"]
+			id: "3CBC785359409B0B"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1486D8F9FD814639"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					id: "005135F5A07E97E7"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "20485233B14EE96F"
+				item: { count: 1, id: "mega_showdown:iron_plate" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["02FD55D3061FB0DE"]
+			id: "265BF838C3D8E351"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2D0A19EAE7670E33"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					id: "72D56765CD667BA0"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3C9D15229BE4F59C"
+				item: { count: 1, id: "mega_showdown:icicle_plate" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["02FD55D3061FB0DE"]
+			id: "527D8DB71E449C50"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5A4477071B87E724"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					id: "64ED66313F8B8542"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "39916D8257442403"
+				item: { count: 1, id: "mega_showdown:sky_plate" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["02FD55D3061FB0DE"]
+			id: "6993B716D1DAF9FB"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "631573DC8F442B3A"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					id: "7191C3F79D0713BC"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "2F07F96D9F9464D5"
+				item: { count: 1, id: "mega_showdown:spooky_plate" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["02FD55D3061FB0DE"]
+			id: "56FEB210F7B8086E"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "17DDF751F7D818B2"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					id: "6C42FFBA8AA0A8FC"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7048587836033F6E"
+				item: { count: 1, id: "mega_showdown:pixie_plate" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6C1E3EF5D7B66CDE"]
+			icon_scale: 0.9d
+			id: "681D892C724D7A8E"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "03649A9F0F042565"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					count: 3
+					id: "75EF8D454807DF1F"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin"
+					}
+					type: "item"
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				id: "1BA6EAC34B3123D9"
+				item: { count: 1, id: "mega_showdown:griseous_core" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["01EAC47694E9247A"]
+			icon_scale: 0.9d
+			id: "5F7F2EEB375C0C11"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7827778409C870C5"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					count: 3
+					id: "7D929402F4BDCD28"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin"
+					}
+					type: "item"
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				id: "1F9C520782E73A5A"
+				item: { count: 1, id: "mega_showdown:adamant_crystal" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["35693050C289BDBB"]
+			icon_scale: 0.9d
+			id: "44AF0215FB0C67B4"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5B632DEFCA0C93D3"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					count: 3
+					id: "58E1798DC7B8E790"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin"
+					}
+					type: "item"
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				id: "37859756CECF7755"
+				item: { count: 1, id: "mega_showdown:lustrous_globe" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"02FD55D3061FB0DE"
+				"272D2B73C664B23B"
+			]
+			id: "429743D39B484A9D"
+			rewards: [
+				{
+					count: 5
+					id: "52589061677DF2AD"
+					item: {
+						count: 1
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "064F9B812B6E13AD"
+					table_id: 7208652602539620127L
+					type: "random"
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "caught"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "1CE20C253462A440"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: "cobblemon:manaphy"
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 3.75d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"02FD55D3061FB0DE"
+				"2858A648FEA7EBCB"
+			]
+			hide_dependent_lines: true
+			id: "0BCD6868379707C9"
+			rewards: [
+				{
+					count: 5
+					id: "4441EF321B034513"
+					item: {
+						count: 1
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "13A43354C65B1C8C"
+					table_id: 7208652602539620127L
+					type: "random"
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "caught"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "68AAE5066E55E491"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: "cobblemon:darkrai"
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 3.5d
+			y: -7.5d
+		}
+		{
+			dependencies: [
+				"02FD55D3061FB0DE"
+				"483BF2435D3C7E0B"
+			]
+			id: "202F96DD38F1493B"
+			rewards: [
+				{
+					count: 5
+					id: "38A61F08FF31B918"
+					item: {
+						count: 1
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "18C2EC9E5DE92310"
+					table_id: 7208652602539620127L
+					type: "random"
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "caught"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "2237207BF048C413"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: "cobblemon:shaymin"
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 8.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["02FD55D3061FB0DE"]
+			icon: {
+				components: {
+					"ftbquests:icon": "lumymon:textures/map/decorations/uxie.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "66820A08762D8E7B"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "415838A471F20E0D"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					count: 3
+					id: "2C3D9AB9F9666D72"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "26DD11866F39517B"
+				structure: "legendarymonuments:lake_acuity"
+				type: "structure"
+			}]
+			x: -9.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["66820A08762D8E7B"]
+			id: "1B8559281720C57E"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3CF77DFE2A29C735"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					count: 3
+					id: "6B3995F42B12D231"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7BD499459B0F16C7"
+				item: { count: 1, id: "lumymon:uxie_claw" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: -6.25d
+		}
+		{
+			dependencies: ["2F20C7A51192EF19"]
+			id: "0CB63EDC973ECE86"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1D78A18755CFC79C"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					count: 3
+					id: "5B4FF0D3C7D07C19"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0A700B378395F04C"
+				item: { count: 1, id: "lumymon:mesprit_plume" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -6.25d
+		}
+		{
+			dependencies: ["671DA7E1E799AD7A"]
+			id: "71C0CAF5D1009425"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0468D9219EAC7A1F"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					count: 3
+					id: "029BABFECB943E8E"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "365C6F55B8749837"
+				item: { count: 1, id: "lumymon:azelf_fang" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -6.25d
+		}
+		{
+			dependencies: ["02FD55D3061FB0DE"]
+			icon: {
+				components: {
+					"ftbquests:icon": "lumymon:textures/map/decorations/azelf.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "671DA7E1E799AD7A"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "011C3282694E3B43"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					count: 3
+					id: "3D0CEE3CE47909D3"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "728D400ED2465C25"
+				structure: "legendarymonuments:lake_valor"
+				type: "structure"
+			}]
+			x: -3.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["02FD55D3061FB0DE"]
+			icon: {
+				components: {
+					"ftbquests:icon": "lumymon:textures/map/decorations/mesprit.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "2F20C7A51192EF19"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "48E1F6585D32E2EF"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					count: 3
+					id: "1E658CE78415F1A8"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "0B7936B5E8B25DD5"
+				structure: "legendarymonuments:lake_verity"
+				type: "structure"
+			}]
+			x: -6.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["617786972465CAD8"]
+			id: "4990A4F5016C8AFE"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "181E67CBF2EF7A03"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					count: 3
+					id: "240AADC5A9862D5E"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7BDCBAFBB5CE7883"
+				item: { count: 1, id: "lumymon:magma_stone" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: -6.25d
+		}
+		{
+			dependencies: ["02FD55D3061FB0DE"]
+			icon: {
+				components: {
+					"ftbquests:icon": "lumymon:textures/map/decorations/heatran.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "617786972465CAD8"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "42697FE5BB7B0E2A"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					count: 3
+					id: "52D22A3FED121A25"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "1278221934F3932E"
+				structure: "legendarymonuments:stark_mountain"
+				type: "structure"
+			}]
+			x: 7.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["37314753EFADA342"]
+			id: "0BDB242930CBC962"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "14C5E4EF1B1197E5"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					count: 3
+					id: "26A37AA161C1B741"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "08D658355B836625"
+				item: { count: 1, id: "lumymon:titan_relic" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -6.25d
+		}
+		{
+			dependencies: ["02FD55D3061FB0DE"]
+			icon: {
+				components: {
+					"ftbquests:icon": "lumymon:textures/map/decorations/regigigas.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "37314753EFADA342"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "364465BD2246A6B2"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					count: 3
+					id: "546746770E1D301E"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "24533FD92C5BC065"
+				structure: "cobbleverse:snowpoint_temple"
+				type: "structure"
+			}]
+			x: 10.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["02FD55D3061FB0DE"]
+			icon: {
+				components: {
+					"ftbquests:icon": "lumymon:textures/map/decorations/crescent_isle.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "262F3A9A8683B373"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5E8F087849C422B5"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					count: 3
+					id: "306CC638B9E51E10"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "1DE8BA58F2095766"
+				structure: "cobbleverse:crescent_isle"
+				type: "structure"
+			}]
+			x: 2.75d
+			y: -5.0d
+		}
+		{
+			dependencies: ["7A59F426DD0B1D95"]
+			icon: {
+				components: {
+					"ftbquests:icon": "lumymon:textures/map/decorations/cresselia.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "395361D15ACEBC50"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "71540162623DE8A8"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					count: 3
+					id: "46DB6FD43DABC134"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1825E2CA4228A853"
+				structure: "cobbleverse:fullmoon_island"
+				type: "structure"
+			}]
+			x: 2.0d
+			y: -7.65d
+		}
+		{
+			dependencies: ["262F3A9A8683B373"]
+			id: "7A59F426DD0B1D95"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7B116AB2902A88B7"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					count: 3
+					id: "78445A35863D9D4B"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0255267DB9811EAB"
+				item: { count: 1, id: "lumymon:member_card" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -6.25d
+		}
+		{
+			dependencies: ["395361D15ACEBC50"]
+			id: "3D6AFA178188AC32"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "74348CDA69AC74F2"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					count: 3
+					id: "1879AE07A90481A2"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "2C1FD900AFB9A16E"
+				item: { count: 1, id: "lumymon:dream_catcher" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["16F3E452E7C64018"]
+			id: "2858A648FEA7EBCB"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7515A53F2F0B0310"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					count: 3
+					id: "5773CFC81D12641B"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "45ABDE2D0EAA1433"
+				item: { count: 1, id: "lumymon:nightmare_weaver" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["02FD55D3061FB0DE"]
+			icon: {
+				components: {
+					"ftbquests:icon": "cobbreeding:item/manaphy_egg"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "272D2B73C664B23B"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6F10776AAF432A81"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					count: 3
+					id: "79929E4F4A155F47"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "0C928317790595CC"
+				structure: "cobbleverse:mythical/manaphy"
+				type: "structure"
+			}]
+			x: 2.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["02FD55D3061FB0DE"]
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:block/pink_petals"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "04C9B4F6BEA35C70"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6205922C602C3194"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					count: 3
+					id: "272078AF309D73C9"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "79DBEAF3B42876F4"
+				structure: "cobbleverse:flower_paradise"
+				type: "structure"
+			}]
+			x: 11.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["04C9B4F6BEA35C70"]
+			id: "483BF2435D3C7E0B"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0309659E03A948F3"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					count: 3
+					id: "4202588F31AE6600"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "74FC7CEF872E0436"
+				item: { count: 1, id: "lumymon:prof_oak_letter" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["429743D39B484A9D"]
+			dependency_requirement: "all_started"
+			id: "412F11D43F24CDD1"
+			rewards: [
+				{
+					count: 5
+					id: "35E7AD8584EC49ED"
+					item: {
+						count: 1
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "152A60880491FADD"
+					table_id: 7208652602539620127L
+					type: "random"
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "caught"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "01214F72434C8967"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: "cobblemon:phione"
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 5.25d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1ECF45F7C46D80EF"]
+			icon: {
+				components: {
+					"ftbquests:icon": "lumymon:textures/map/decorations/dialga_palkia.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "7DEF04487C5ED466"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7379F42455DDBAE9"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					count: 3
+					id: "18E0D66C32980941"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "3E2BD87C27CC5C98"
+				structure: "cobbleverse:spear_pillar"
+				type: "structure"
+			}]
+			x: -4.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7DEF04487C5ED466"]
+			id: "44A23680A8A4C465"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "02A89B7E23798319"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					count: 3
+					id: "497EB2B9A6084F0A"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7B3A4DCCED1BBC36"
+				item: { count: 1, id: "mega_showdown:adamant_orb" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 1.0499999999999998d
+		}
+		{
+			dependencies: ["7DEF04487C5ED466"]
+			id: "5BEFF13CC3806C4A"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0513641D48A4AD02"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					count: 3
+					id: "16D060B7C1D20D4A"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "56780B3ABCE6F8CC"
+				item: { count: 1, id: "mega_showdown:lustrous_orb" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 1.0499999999999998d
+		}
+		{
+			dependencies: ["1ECF45F7C46D80EF"]
+			icon: {
+				components: {
+					"ftbquests:icon": "lumymon:textures/map/decorations/turnback_cave.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "61048AC7DC30F12A"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "201E24E678EACAFA"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					count: 3
+					id: "4923E9DA0A94C02B"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "389CCFDA7C9B715C"
+				structure: "legendarymonuments:turnback_cave"
+				type: "structure"
+			}]
+			x: -8.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["61048AC7DC30F12A"]
+			id: "24D61C4B2EBF34C8"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3BCDEFC3E79456B2"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					count: 3
+					id: "253605CF94B3A3BA"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "45A8D5F2FD8B91B0"
+				item: { count: 1, id: "mega_showdown:griseous_orb" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: 1.0499999999999998d
+		}
+		{
+			dependencies: ["02FD55D3061FB0DE"]
+			id: "69B1F2357D187878"
+			tasks: [{
+				id: "2A566EC29787D9EF"
+				item: { count: 1, id: "mega_showdown:legend_plate" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"35693050C289BDBB"
+				"01EAC47694E9247A"
+			]
+			hide_dependency_lines: true
+			id: "60E2CC6013ECEB67"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "18F31A148451A275"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					count: 3
+					id: "6CF2972D0AF9B9CB"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "104DBFCA1E0562C4"
+				item: { count: 1, id: "lumymon:azure_flute" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"02FD55D3061FB0DE"
+				"202F96DD38F1493B"
+			]
+			id: "4152E371CA70D0FD"
+			rewards: [
+				{
+					count: 5
+					id: "02614BFB5F875BC2"
+					item: {
+						count: 1
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3D98C75CEBEB2A1C"
+					table_id: 7208652602539620127L
+					type: "random"
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				id: "03EA30A7A92E4329"
+				item: { count: 1, id: "mega_showdown:gracidea_flower" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 3.0d
+		}
+	]
+}

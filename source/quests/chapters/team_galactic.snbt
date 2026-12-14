@@ -1,0 +1,286 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "team_galactic"
+	group: "5D79B3BD438A8363"
+	icon: {
+		components: {
+			"ftbquests:icon": "lumymon:textures/map/decorations/team_galactic_hq.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "01FCBE5AFE720F5B"
+	images: [
+		{
+			height: 2.25d
+			id: "59E6911F7792FC3C"
+			image: "lumymon:block/origin_dialga_statue_icon"
+			rotation: 0.0d
+			width: 2.25d
+			x: -1.5d
+			y: 4.0d
+		}
+		{
+			height: 2.5d
+			id: "70C8CF1B73E2D977"
+			image: "lumymon:block/palkia_statue_icon"
+			rotation: 0.0d
+			width: 2.5d
+			x: 1.5d
+			y: 4.0d
+		}
+		{
+			height: 2.5d
+			id: "6E34868AE1B2B57D"
+			image: "lumymon:textures/map/decorations/team_galactic_hq.png"
+			rotation: 0.0d
+			width: 2.5d
+			x: 0.0d
+			y: -4.0d
+		}
+	]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "lumymon:textures/map/decorations/wind_plant.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "355E658B216DCC2A"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "035ED2887854C704"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					count: 3
+					id: "3911ECA18D2BCFDE"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "39885525BBBA3DEB"
+				structure: "cobbleverse:wind_plant"
+				type: "structure"
+			}]
+			x: -2.5d
+			y: -1.875d
+		}
+		{
+			dependencies: ["355E658B216DCC2A"]
+			id: "0A329D59B3F9700E"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2D0E3A37A3729485"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "75451816E6D8ACB3"
+					table_id: 6815066128165839759L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6B367B97AE607C01"
+					table_id: 6815066128165839759L
+					type: "random"
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				id: "1C0AE6D83339C3C0"
+				item: { count: 1, id: "lumymon:verity_proof" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0A329D59B3F9700E"]
+			icon: {
+				components: {
+					"ftbquests:icon": "lumymon:textures/map/decorations/eterna_building.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "207DFCD298EAEA55"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "713BBC9A5FD9EFF4"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					count: 3
+					id: "086066079DACF2BB"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "461D3EA705D58C95"
+				structure: "cobbleverse:eterna_building"
+				type: "structure"
+			}]
+			x: 0.0d
+			y: -1.875d
+		}
+		{
+			dependencies: ["207DFCD298EAEA55"]
+			id: "3197E3F5B0859FA6"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6D72245C1E276326"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "15415485774CC66C"
+					table_id: 6815066128165839759L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1E381375F79CF5E3"
+					table_id: 6815066128165839759L
+					type: "random"
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				id: "1174BDC92FA6AB45"
+				item: { count: 1, id: "lumymon:acuity_proof" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3197E3F5B0859FA6"]
+			icon: {
+				components: {
+					"ftbquests:icon": "lumymon:textures/map/decorations/team_galactic_hq.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "678924BD44B83557"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6EEBB844142416B6"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					count: 3
+					id: "348A686997F71AD2"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "730FB829C861FAF3"
+				structure: "cobbleverse:team_galactic_hq"
+				type: "structure"
+			}]
+			x: 2.5d
+			y: -1.875d
+		}
+		{
+			dependencies: ["678924BD44B83557"]
+			id: "6E14B8C30CF57E9B"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "22954BCF2463A69C"
+					table_id: 2493341832966408448L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "715E72CEDD26FC56"
+					table_id: 6815066128165839759L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4E7EE8A79965821D"
+					table_id: 6815066128165839759L
+					type: "random"
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				id: "74E43036E66EFDE9"
+				item: { count: 1, id: "lumymon:valor_proof" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6E14B8C30CF57E9B"]
+			id: "1ECF45F7C46D80EF"
+			rewards: [
+				{
+					id: "3A669FFAA4EB9489"
+					item: {
+						count: 1
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "05743D030566F68D"
+					table_id: 5510279823512477608L
+					type: "random"
+				}
+				{
+					id: "7A9553CB90520A91"
+					item: {
+						count: 1
+						id: "cobblemon:relic_coin_pouch"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.25d
+			tasks: [{
+				id: "7B5C5D33DB67BD05"
+				item: { count: 1, id: "lumymon:red_chain" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+	]
+}

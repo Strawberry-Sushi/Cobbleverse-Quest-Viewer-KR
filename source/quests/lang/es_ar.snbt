@@ -1,0 +1,2036 @@
+{
+	chapter.008CC261F35A7805.title: "Generación VI (6)"
+	chapter.066158EB9A2DAF26.title: "Generación V (5)"
+	chapter.0BF415E12AA9ABE0.title: "¡Cañas Poké!"
+	chapter.0D0B0716EC45C880.title: "¡Campeón!"
+	chapter.1020220ECBA88704.title: "¡Alto Mando!"
+	chapter.1472E6AC3EE66D62.title: "¡Dinamax y Gigantamax!"
+	chapter.1839394B9F452169.title: "Generación VIII (8)"
+	chapter.18B1DEB31A23C049.title: "¡Poké Balls!"
+	chapter.1B0E5D0CED5C600C.title: "¡Ubicaciones!"
+	chapter.1D8CB429DA2243D2.title: "¡Objetos de Evolución!"
+	chapter.211FCB576565CD4B.title: "¡El Comienzo!"
+	chapter.2623C5AC186BB224.title: "Generación IX (9)"
+	chapter.29B5FF4288515F44.title: "¡Movimientos Z!"
+	chapter.2F5466DB63F8D674.title: "¡Campeón!"
+	chapter.30C2B0346B02F577.title: "Generación VII (7)"
+	chapter.362FC2E7698D11DD.title: "¡Campeón!"
+	chapter.39839EF1B134613B.title: "¡Medallas!"
+	chapter.3B8391675D6DC885.title: "¡Gourmet!"
+	chapter.3BEABD607533CFCF.title: "¡Medallas!"
+	chapter.3D61312671719F0E.title: "¡Campeón!"
+	chapter.3FAAF64134E794CB.title: "Generación I (1)"
+	chapter.3FCFFB7956A3D182.title: "¡Fósiles!"
+	chapter.41AFF2DA138387A8.title: "¡Omni Anillo!"
+	chapter.430284DBA72F6FCD.title: "¡Objetos Sostenidos!"
+	chapter.43ABEC1E8C7AB131.title: "Generación II (2)"
+	chapter.456A7B79EC4BE573.title: "¡Medicinas y Potenciadores!"
+	chapter.45A5E7C50E557319.title: "¡Mega Evolución!"
+	chapter.486AB1E2FCF6AF59.title: "¡Eeveeluciones!"
+	chapter.545C06ECACEEAC49.title: "¡Alto Mando!"
+	chapter.58ECBF286AB860B8.title: "¡Alto Mando!"
+	chapter.59517BC7C17AD9CD.title: "¡Plantas!"
+	chapter.5A9E6A212D1026BB.title: "Paradox"
+	chapter.5BC3200F9B07DFB0.title: "¡Otras Formas Únicas!"
+	chapter.5E24587AC936477D.title: "¡Alto Mando!"
+	chapter.5EBA1DE7FEE41287.title: "¡Bayas!"
+	chapter.6187957A8895DBF9.title: "Generación IV (4)"
+	chapter.633DF32822519C20.title: "¡Medallas!"
+	chapter.634EE64E777B6BE0.title: "Generación III (3)"
+	chapter.68FC3BCD45EACCD0.title: "¡Medallas!"
+	chapter.7CFF3563420B8C92.title: "¡Teracristalización!"
+	chapter.7D81F917A36C958B.title: "¡Fusiones!"
+	chapter_group.0D71855D01B1484A.title: "&#568553¡Enfrentamiento Mega&r!"
+	chapter_group.11BEA68691B3DB4C.title: "Capítulo 2: &#0736FFJohto&r"
+	chapter_group.272513F47AC86E00.title: "Capítulo 3: &2Hoenn&r"
+	chapter_group.4827DCA20016B109.title: "&#B95FFFLegendarios&r, &#FFBF74Míticos&r, &#8F2536Paradox&r!"
+	chapter_group.5A414AC1BCA19975.title: "&#FFF974¡Coleccionista&r!"
+	chapter_group.5D79B3BD438A8363.title: "Capítulo 4: &#FF5DA7Sinnoh&r"
+	chapter_group.7A3B25ABFD04C294.title: "Capítulo 1: &4Kanto&r"
+	quest.005F4760EFCB952E.quest_subtitle: "¡Aparición Ultra-Rara en biomas de Prado, Arboleda, Laderas Nevadas, Picos Escarpados, Picos Helados, Picos Pedregosos!"
+	quest.005F4760EFCB952E.title: "Volcanion"
+	quest.009D6B0704C825EE.quest_desc: [""]
+	quest.009D6B0704C825EE.quest_subtitle: "¡Encuentra Baya Coba en biomas de Pico, Templados o del Cielo!"
+	quest.00D105BB8339C3B9.quest_subtitle: "¡Invoca y captura al Legendario Rayquaza!"
+	quest.00D105BB8339C3B9.title: "Rayquaza"
+	quest.0112832716E8727F.quest_desc: [
+		"¡Derrota a Alice en batalla para obtener la Medalla &#69AFFFFeather&r!"
+		""
+		"¡Los Pokémon &#9AB6FFFlying-type&r de Alice se elevan con orgullo. ¡Frustra sus planes con una estrategia inteligente y alcanza nuevas alturas!"
+	]
+	quest.0112832716E8727F.quest_subtitle: "¡Derrota a Alice en batalla!"
+	quest.0112832716E8727F.title: "Medalla &#69AFFFFeather&r (Alice)"
+	quest.01B0251080F4C765.quest_desc: [""]
+	quest.01B0251080F4C765.quest_subtitle: "¡Obtén Fragmento Tera Siniestro derrotando a un Pokémon de tipo Siniestro!"
+	quest.01B459E62D92659D.quest_subtitle: "¡Aparición Ultra-Rara en bioma de Bosque Oscuro por la noche!"
+	quest.01B459E62D92659D.title: "Yveltal"
+	quest.01B9BD934F0FD87C.quest_desc: [""]
+	quest.01B9BD934F0FD87C.quest_subtitle: "¡Craftea un Orbe Tera, luego haz Click Derecho para equiparlo!"
+	quest.01B9BD934F0FD87C.title: "Orbe Tera"
+	quest.01EAC47694E9247A.quest_subtitle: "¡Aparición Ultra-Rara en biomas de Picos Pedregosos, Picos Escarpados, Picos Helados, Laderas Nevadas por la noche cuando el clima esté despejado!"
+	quest.01EAC47694E9247A.title: "Dialga"
+	quest.023BA60FD6212391.quest_subtitle: "¡Aparición Ultra-Rara en bioma de Playa!"
+	quest.023BA60FD6212391.title: "Mesprit"
+	quest.02A428333C13CCEB.quest_subtitle: "¡Evoluciona a Eevee con alta amistad mientras conoce un movimiento de tipo Hada!"
+	quest.02A428333C13CCEB.title: "Sylveon"
+	quest.02FD55D3061FB0DE.quest_desc: [
+		"¡Bienvenido a &#3588FFCOB&rBLE&#FFD64EVERSE&r, comienza tu aventura y solo diviértete!"
+		""
+		"&#A8FF65&lNota: ¡Cada cuadrado redondeado significa el inicio de una línea de misiones!&r&r"
+	]
+	quest.02FD55D3061FB0DE.quest_subtitle: "¡Haz clic en la marca de verificación para completar esta misión!"
+	quest.02FD55D3061FB0DE.title: "¡Bienvenido a Cobbleverse!"
+	quest.034CF2F3A7BD2E38.quest_desc: ["¡Craftea un Colgante Fantasma, luego combínalo con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un Mapa de la Ubicación del Gimnasio de Fannie!"]
+	quest.034CF2F3A7BD2E38.quest_subtitle: "¡Craftea un Colgante Fantasma!"
+	quest.037F17A48E12CDF1.title: "¡Compra 12 Ojos de Ender!"
+	quest.0398DE49A8C41B14.quest_subtitle: "¡Encuentra el Volcán en el bioma de Océano Cálido Profundo en Hoenn!"
+	quest.0398DE49A8C41B14.title: "Volcán"
+	quest.03C9EB5A54EFE4B8.quest_desc: ["¡x3 de probabilidad de aparecer durante una tormenta eléctrica!"]
+	quest.03C9EB5A54EFE4B8.quest_subtitle: "¡Captura a Raikou cerca de la Torre Quemada!"
+	quest.03C9EB5A54EFE4B8.title: "Raikou"
+	quest.03FF0E36D82B9ED1.quest_subtitle: "¡Craftea una Unidad de Reensamblaje!"
+	quest.040853A6CB2BB70A.quest_desc: [
+		"Colócalo en la ranura de objeto sostenido de Silvally para cambiar su tipo a &#83BFFFFlying&r."
+		""
+		"Una vez removido, volverá a ser de tipo Normal."
+	]
+	quest.040853A6CB2BB70A.quest_subtitle: "¡Botín aleatorio de Bóvedas de Prueba Ominosas, obtén Llaves de Prueba Ominosa derrotando al jefe de la torre del Team Rocket!"
+	quest.0412555EDD02C321.quest_desc: [""]
+	quest.0412555EDD02C321.quest_subtitle: "¡Obtén una Estrella de los Deseos rompiendo un Cristal de Estrella de los Deseos!"
+	quest.0412555EDD02C321.title: "Estrella de los Deseos"
+	quest.042C93A9650C2F9A.quest_desc: [""]
+	quest.042C93A9650C2F9A.quest_subtitle: "¡Revive a Shieldon usando &#FF8F6BFósil Armadura&r en la Máquina de Restauración!"
+	quest.042C93A9650C2F9A.title: "Revive a Shieldon"
+	quest.044CEBE36ABD4C6E.quest_subtitle: "¡Aparición Ultra-Rara en The End!"
+	quest.044CEBE36ABD4C6E.title: "Cosmoem"
+	quest.04835FCA0F96EFAF.quest_subtitle: "¡Invoca y captura al Legendario Kyogre!"
+	quest.04835FCA0F96EFAF.title: "Kyogre"
+	quest.04979E3541CCF29F.quest_subtitle: "¡Obtén Baya Custap mediante Mutación de Bayas!"
+	quest.04ED3B92B305C3D2.quest_desc: [""]
+	quest.04ED3B92B305C3D2.quest_subtitle: "¡Prepara Sopa Máxima Dulce y dásela a Urshifu!"
+	quest.04ED3B92B305C3D2.title: "Sopa Máxima Dulce"
+	quest.0548F85BD3E8AAB1.quest_desc: [""]
+	quest.0548F85BD3E8AAB1.quest_subtitle: "¡Obtén Fragmento Tera Hada derrotando a un Pokémon de tipo Hada!"
+	quest.056CCE8AEC55AA7D.quest_desc: ["¡Craftea Gafas de Cinabrio, luego combínalas con un Mapa Vacío en una Mesa de Cartografía del &l&#952430Nether&r&r para obtener un Mapa de la Ubicación del Gimnasio de Blaine!"]
+	quest.056CCE8AEC55AA7D.quest_subtitle: "¡Craftea Gafas de Cinabrio!"
+	quest.056CEC5FDCB3921D.quest_desc: ["¡Craftea una Lupa, luego combínala con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un Mapa de la Ubicación del Gimnasio de Raffaello!"]
+	quest.056CEC5FDCB3921D.quest_subtitle: "¡Craftea una Lupa!"
+	quest.05CD90796AD241A0.quest_subtitle: "¡Invoca y captura al Legendario Regice Shiny!"
+	quest.05CD90796AD241A0.title: "&zShiny&r Regice"
+	quest.05DD48CCC386EC3F.quest_subtitle: "¡Aparición Ultra-Rara en The End!"
+	quest.05DD48CCC386EC3F.title: "Necrozma"
+	quest.05E58B21B7AB848C.quest_subtitle: "¡Obtén ambas formas de fusión de Kyurem!"
+	quest.05E58B21B7AB848C.title: "Negro y Blanco"
+	quest.060A335AB9769087.quest_subtitle: "¡Localiza estructuras de Gimnasios, Ligas y Pokémon Legendarios!"
+	quest.06225330AE907264.quest_desc: ["¡Se usa para ver qué puedes pescar!"]
+	quest.06225330AE907264.quest_subtitle: "¡Craftea un FishingNav!"
+	quest.06225330AE907264.title: "FishingNav"
+	quest.06A54B8A3EEF0632.quest_subtitle: "¡Aparición Ultra-Rara en todos los biomas de Bosque!"
+	quest.06A54B8A3EEF0632.title: "Regieleki"
+	quest.06A91D098D66DF74.quest_desc: [
+		"¡Derrota a Corrado en batalla para obtener la Medalla &#FFC776Bea&rc&#8D8D8Don&r!"
+		""
+		"¡Los Pokémon &#FFD861Electric-type&r de Corrado brillan con energía. ¡Mantente alerta y demuestra que ninguna corriente puede detener tu poder!"
+	]
+	quest.06A91D098D66DF74.quest_subtitle: "¡Derrota a Corrado en batalla!"
+	quest.06A91D098D66DF74.title: "Medalla &#FFC776Bea&rc&#8D8D8Don&r (Corrado)"
+	quest.0728A7D663A17F6F.quest_subtitle: "¡Obtén la Gorra de Ash derrotándolo en batalla o recogiéndola en su habitación!"
+	quest.0728A7D663A17F6F.title: "Gorra de Ash"
+	quest.074628B32F22A35F.quest_desc: ["Haz Click Derecho en Kubfu con el Pergamino de la Oscuridad."]
+	quest.074628B32F22A35F.quest_subtitle: "¡Encuentra el Pergamino de la Oscuridad en una Pirámide del Desierto usando un cepillo en Arena o Grava Sospechosa!"
+	quest.078AD18833E69135.quest_subtitle: "¡Encuentra 8 Fragmentos Corruptos escondidos dentro de la Torre de Radio!"
+	quest.079C0EAB9972CC43.quest_subtitle: "¡Encuentra el Emblema Esmeralda escondido en el Pilar Celestial!"
+	quest.085C0A07D4764981.quest_desc: ["Haz Click Derecho en Oricorio con Néctar Rosa para cambiar su forma al Estilo Pa'u."]
+	quest.085C0A07D4764981.quest_subtitle: "¡Craftea un Néctar Rosa!"
+	quest.087B7D2C2FCCD5B4.quest_desc: [
+		"¡Derrota a Vulcano en batalla para avanzar en el Alto Mando de Sinnoh!"
+		""
+		"¡Los Pokémon &#FF7749Fire&r de Vulcano arden con intensidad y fuerza. ¡Enfrenta el calor sin miedo y supera su fuerza abrasadora!"
+	]
+	quest.087B7D2C2FCCD5B4.quest_subtitle: "¡Derrota a Vulcano en batalla!"
+	quest.087B7D2C2FCCD5B4.title: "Tercer Miembro del Alto Mando de Sinnoh"
+	quest.08AD363504827E24.quest_subtitle: "¡Coloca la Corona en la estatua de Calyrex para invocarlo!"
+	quest.08AD363504827E24.title: "Calyrex"
+	quest.093699C4947C82D2.quest_subtitle: "¡Aparición Rara en biomas de Bosque Oscuro y Oscuridad Profunda!"
+	quest.093699C4947C82D2.title: "Flutter Mane"
+	quest.099C322568AFB6F9.quest_desc: [""]
+	quest.099C322568AFB6F9.quest_subtitle: "¡Encuentra Semillas de Vivichoke a través de mercaderes ambulantes, casas de aldeas y cofres de ciertas estructuras!"
+	quest.09A3D8BF648FD961.quest_subtitle: "¡Prepara Sopa Máxima y dásela a tu Pokémon!"
+	quest.09A3D8BF648FD961.title: "Sopa Máxima"
+	quest.0A0EB70368A61DCC.quest_desc: [""]
+	quest.0A0EB70368A61DCC.quest_subtitle: "¡Se encuentra en Llanuras (Ultra-Raro), o puede ser revivido con un Fósilizado Casco (soltado por el Científico del Team Rocket en la Torre del Team Rocket) en la Máquina de Restauración!"
+	quest.0A0EB70368A61DCC.title: "Type: Null"
+	quest.0A22300BEB394EFA.quest_subtitle: "¡Aparición Ultra-Rara en Oscuridad Profunda!"
+	quest.0A22300BEB394EFA.title: "Marshadow"
+	quest.0A479909202B2559.quest_subtitle: "¡Aparición Ultra-Rara en bioma de Playa!"
+	quest.0A479909202B2559.title: "Uxie"
+	quest.0A89AC156A3989E7.quest_subtitle: "¡Invoca y captura al Legendario Ho-Oh Shiny!"
+	quest.0A89AC156A3989E7.title: "&zShiny&r Ho-Oh"
+	quest.0AFB7782EE044EAD.quest_desc: ["¡Craftea un Fusible Eléctrico, luego combínalo con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un Mapa de la Ubicación del Gimnasio de Corrado!"]
+	quest.0AFB7782EE044EAD.quest_subtitle: "¡Craftea un Fusible Eléctrico!"
+	quest.0B1DBB5AB3845AB2.quest_desc: [""]
+	quest.0B1DBB5AB3845AB2.quest_subtitle: "¡Encuentra Baya Oran en cualquier Bioma!"
+	quest.0B22EECE3C094194.quest_subtitle: "¡Obtén Baya Tamato mediante Mutación de Bayas!"
+	quest.0B502AB5A7358516.quest_subtitle: "¡Aparición Ultra-Rara en Cuevas de Dripstone!"
+	quest.0B502AB5A7358516.title: "Genesect"
+	quest.0B91219C515B33FC.quest_desc: [
+		"1. Equipa la Banda Dinamax usando Click Derecho mientras la sostienes en tu mano derecha."
+		""
+		"2. Alimenta a tu Pokémon con Sopa Máxima (o Sopa Máxima Dulce si es Urshifu)."
+		""
+		"3. Debes estar dentro de 20 bloques de un Punto de Poder."
+		""
+		"4. Para Gigantamax en batalla: Haz clic en el botón Dynamax, luego elige cualquier movimiento."
+	]
+	quest.0B91219C515B33FC.quest_subtitle: "¡Gigantamax a un Pokémon!"
+	quest.0B91219C515B33FC.title: "Gigantamax"
+	quest.0BADB2706119833A.quest_subtitle: "¡Encuentra cualquiera de estas Bayas y úsalas para la Mutación de Bayas!"
+	quest.0BADB2706119833A.title: "Padres de la Baya Lum"
+	quest.0BCD6868379707C9.quest_subtitle: "¡Aparición Ultra-Rara en bioma de Bosque Oscuro por la noche!"
+	quest.0BCD6868379707C9.title: "Darkrai"
+	quest.0BD1133509008A8D.quest_subtitle: "¡Evoluciona a Kubfu en Urshifu Estilo Golpe Rápido usando el Pergamino de las Aguas!"
+	quest.0BD1133509008A8D.title: "Urshifu Estilo Golpe Rápido"
+	quest.0C0B95617B4A289A.quest_subtitle: "¡Aparición Ultra-Rara en bioma de Picos de Hielo cuando está lloviendo!"
+	quest.0C0B95617B4A289A.title: "Kyurem"
+	quest.0C208229F620CD40.quest_desc: [
+		"Colócalo en la ranura de objeto sostenido de Silvally para cambiar su tipo a &#FFB7E2Fairy&r."
+		""
+		"Una vez removido, volverá a ser de tipo Normal."
+	]
+	quest.0C208229F620CD40.quest_subtitle: "¡Botín aleatorio de Bóvedas de Prueba Ominosas, obtén Llaves de Prueba Ominosa derrotando al jefe de la torre del Team Rocket!"
+	quest.0C40FE0242F0A093.quest_subtitle: "¡Aparición Ultra-Rara en biomas de Prado, Arboleda, Laderas Nevadas, Picos Escarpados, Picos Helados, Picos Pedregosos por la noche!"
+	quest.0C40FE0242F0A093.title: "Roaring Moon"
+	quest.0CC1FBC4C4D49392.quest_desc: [""]
+	quest.0CC1FBC4C4D49392.quest_subtitle: "¡Craftea todas las &#020202Cañas Poké&r para obtener una Master Ball!"
+	quest.0CC1FBC4C4D49392.title: "¡Hay que Engancharlos a Todos!"
+	quest.0D4F83C70CE87C29.quest_desc: [""]
+	quest.0D4F83C70CE87C29.quest_subtitle: "¡Prepárate para tu primera Teracristalización!"
+	quest.0D4F83C70CE87C29.title: "¡Creación Tera-rífica!"
+	quest.0D7F0660CBC00FFE.quest_subtitle: "¡Obtén Baya Micle mediante Mutación de Bayas!"
+	quest.0D97117805AD175E.quest_subtitle: "¡Encuentra la Torre de Radio Rocket en el bioma de Sabana en Johto!"
+	quest.0D97117805AD175E.title: "Torre de Radio Rocket"
+	quest.0D97C5344EE8CE8F.quest_subtitle: "¡Aparición Ultra-Rara en bioma de Manglar Pantanoso!"
+	quest.0D97C5344EE8CE8F.title: "Wo-Chien"
+	quest.0DB909B0FD28B9A5.quest_desc: [
+		"1. Haz Click Derecho en Zekrom con las Empalmadoras de ADN para cargarlas."
+		""
+		"2. Haz Click Derecho en Kyurem con las Empalmadoras cargadas para transformarlo en Kyurem Negro."
+		""
+		"(Puedes &ndeshacer&r la fusión usando Click Derecho en Kyurem Negro con las Empalmadoras de ADN)"
+	]
+	quest.0DB909B0FD28B9A5.quest_subtitle: "¡Fusiona a Kyurem con Zekrom para obtener a Kyurem Negro!"
+	quest.0DB909B0FD28B9A5.title: "Fusión de Kyurem Negro"
+	quest.0DE4DBAB33452111.quest_subtitle: "¡Invoca y captura al Legendario Kyogre Shiny!"
+	quest.0DE4DBAB33452111.title: "&zShiny&r Kyogre"
+	quest.0DFEEFAA88CEAB48.quest_desc: [""]
+	quest.0DFEEFAA88CEAB48.quest_subtitle: "¡Encuentra Baya Colbur en biomas de Badlands, Espeluznantes o Taiga!"
+	quest.0E06E3498F158291.quest_subtitle: "¡Invoca y captura al Legendario Zapdos Shiny!"
+	quest.0E06E3498F158291.title: "&zShiny&r Zapdos"
+	quest.0E33E095CBC95FA7.quest_subtitle: "¡Evoluciona a Eevee usando una Piedra Hielo!"
+	quest.0E33E095CBC95FA7.title: "Glaceon"
+	quest.0E35F70DB36D4052.quest_desc: ["Haz Click Derecho en Oricorio con Néctar Amarillo para cambiar su forma al Estilo Pom-Pom."]
+	quest.0E35F70DB36D4052.quest_subtitle: "¡Craftea un Néctar Amarillo!"
+	quest.0E71F3652D4EA2F7.quest_desc: ["¡Craftea un Sombrero de Acero, luego combínalo con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un Mapa de la Ubicación de la Liga de Hoenn!"]
+	quest.0E71F3652D4EA2F7.quest_subtitle: "¡Craftea un Sombrero de Acero!"
+	quest.0E7510E524B2BDEC.quest_desc: ["¡Craftea Leche Dulce, luego combínala con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un Mapa de la Ubicación del Gimnasio de Chiara!"]
+	quest.0E7510E524B2BDEC.quest_subtitle: "¡Craftea Leche Dulce!"
+	quest.0E787685D592AFFC.quest_desc: [
+		"Has recolectado las 8 Medallas de &#FF0514Kanto&r — ¡es hora del Alto Mando!"
+		""
+		"Ve a la Torre del Alto Mando en &#772AB7The End&r para comenzar tu desafío. ¡Derrota a los 4 miembros para ganar el derecho de enfrentar al Campeón de Kanto!"
+		""
+		"&#FF0514Mapas de Gimnasios y Liga&r :"
+		"[ { \"text\": \"¡Haz Clic Aquí!\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"7C0DA6EC2DD8CD24\" } } ]"
+	]
+	quest.0E787685D592AFFC.quest_subtitle: "¡Encuentra la Liga Pokémon de Kanto!"
+	quest.0E787685D592AFFC.title: "Alto Mando de Kanto"
+	quest.0E88A7F1D07438BD.quest_subtitle: "¡Obtén Baya Spelon mediante Mutación de Bayas!"
+	quest.0EEAB8742DFC89A7.quest_subtitle: "¡Encuentra el Jardín Secreto en el bioma de Océano Tibio Profundo en Hoenn!"
+	quest.0EEAB8742DFC89A7.title: "Jardín Secreto"
+	quest.0EF2E98AE8867002.quest_desc: [
+		"¡Felicidades por vencer al Campeón de Johto!"
+		""
+		"Tu próximo desafío son los Gimnasios de Hoenn. Derrota a los 8 Líderes y recolecta sus Medallas."
+		""
+		"Por favor, reinicia tu mundo después de vencer a Lance para que comiencen a generarse los Gimnasios de &#82FF05Hoenn&r."
+		"(¡Lo siento, así funciona el modpack!)"
+		""
+		"&#82FF05Mapas de Gimnasios y Liga&r :"
+		"[ { \"text\": \"¡Haz Clic Aquí!\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"0A8C3CC12E167F8B\" } } ]"
+	]
+	quest.0EF2E98AE8867002.quest_subtitle: "¡Encuentra el primer Gimnasio de Hoenn y comienza a recolectar Medallas!"
+	quest.0EF2E98AE8867002.title: "Gimnasios de Hoenn"
+	quest.0F7B4BA231DA2AC4.quest_desc: ["Romper cualquier tipo de raíz siempre soltará una única Raíz Grande."]
+	quest.0F7B4BA231DA2AC4.quest_subtitle: "¡Se encuentran colgando de los techos de las cuevas por encima de la capa de deepslate!"
+	quest.0FAF5C154E4CC224.quest_subtitle: "¡Invoca y captura al Legendario Latios!"
+	quest.0FAF5C154E4CC224.title: "Latios"
+	quest.0FF89F37E6141C8D.quest_subtitle: "¡Obtén ambas formas de fusión de Calyrex!"
+	quest.0FF89F37E6141C8D.title: "Hielo y Sombra"
+	quest.102FA36986394529.quest_desc: [""]
+	quest.102FA36986394529.quest_subtitle: "¡Invoca y captura a Mew!"
+	quest.102FA36986394529.title: "Mew"
+	quest.1073536FDB271B25.quest_desc: [""]
+	quest.1073536FDB271B25.quest_subtitle: "¡Encuentra una Torre del Team Rocket en el bioma de Badlands en Kanto!"
+	quest.1073536FDB271B25.title: "Torre del Team Rocket"
+	quest.10E7617929623D39.quest_desc: [""]
+	quest.10E7617929623D39.quest_subtitle: "¡Craftea cualquier Z-Ring para poder usar Movimientos Z!"
+	quest.11615D7CD0C5EFE0.quest_desc: ["¡Craftea un Guante de Lucha, luego combínalo con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un Mapa de la Ubicación del Gimnasio de Rudi!"]
+	quest.11615D7CD0C5EFE0.quest_subtitle: "¡Craftea un Guante de Lucha!"
+	quest.121C07E7FE81E2E1.quest_subtitle: "¡Encuentra el Santuario Ilex en el bioma de Taiga en Johto!"
+	quest.121C07E7FE81E2E1.title: "Santuario Ilex"
+	quest.12EA4F70C04D5CED.quest_subtitle: "¡Encuentra una Plantilla de Herrería pescando o en cofres de botín!"
+	quest.1311FD98E021E9AF.quest_subtitle: "¡Evoluciona a Eevee con alta amistad durante la noche!"
+	quest.1311FD98E021E9AF.title: "Umbreon"
+	quest.13130CA03346A08F.quest_desc: [
+		"¡Derrota a Giovanni en batalla para obtener la medalla &#05721BEar&r&#AEFFB0th&r!"
+		""
+		"Giovanni comanda poder, control y ambición. ¡Derrota a sus fuerzas &#7C371EGround-type&r para reclamar la Medalla Tierra — ¡la prueba final de que la fuerza sin honor no significa nada!"
+	]
+	quest.13130CA03346A08F.quest_subtitle: "¡Derrota a Giovanni en batalla!"
+	quest.13130CA03346A08F.title: "Medalla &#05721BEar&r&#AEFFB0th&r (Giovanni)"
+	quest.133805E6A31D3E4D.quest_subtitle: "¡Encuentra el Meteorito Deoxys en el bioma de Islas Pequeñas del End en Hoenn!"
+	quest.133805E6A31D3E4D.title: "Meteorito Deoxys"
+	quest.133B933693414CB0.quest_subtitle: "¡Invoca y captura al Legendario Ho-Oh!"
+	quest.133B933693414CB0.title: "Ho-Oh"
+	quest.136E581D1BB5FF4E.quest_desc: ["¡Craftea una Piedra Onix, luego combínala con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un Mapa de la Ubicación del Gimnasio de Brock!"]
+	quest.136E581D1BB5FF4E.quest_subtitle: "¡Craftea una Piedra Onix!"
+	quest.137867AE57F06215.quest_subtitle: "¡Planta Semillas de Frijol y cosecha Frijoles!"
+	quest.13BBEADA7EED5527.quest_desc: [""]
+	quest.13BBEADA7EED5527.quest_subtitle: "¡Obtén Fragmento Tera Veneno derrotando a un Pokémon de tipo Veneno!"
+	quest.13CC7133283FD572.quest_desc: ["¡Craftea un Radar de Regirock, luego combínalo con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un mapa de la ubicación del Templo de Regirock!"]
+	quest.13CC7133283FD572.quest_subtitle: "¡Craftea un Radar de Regirock!"
+	quest.13F27E26C674F4A5.quest_desc: [
+		"¡Derrota a Omar en batalla para obtener la Medalla &#838383F&re&#539EFFn&r!"
+		""
+		"¡Los Pokémon &#66A9FFWater-type&r de Omar fluyen con velocidad y poder. ¡Surfea las olas de la batalla y muestra tu maestría!"
+	]
+	quest.13F27E26C674F4A5.quest_subtitle: "¡Derrota a Omar en batalla!"
+	quest.13F27E26C674F4A5.title: "Medalla &#838383F&re&#539EFFn&r (Omar)"
+	quest.142E3870762DF970.quest_desc: ["¡Craftea un Encendedor de Fuego, luego combínalo con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un Mapa de la Ubicación del Gimnasio de Fiammetta!"]
+	quest.142E3870762DF970.quest_subtitle: "¡Craftea un Encendedor de Fuego!"
+	quest.145986C6F62725EF.quest_subtitle: "¡Invoca y captura a Deoxys Shiny!"
+	quest.145986C6F62725EF.title: "&zShiny&r Deoxys"
+	quest.145CF266951A966D.quest_subtitle: "¡Obtén Baya Jaboca mediante Mutación de Bayas!"
+	quest.14BAB68C888A9078.quest_subtitle: "¡Recolecta Bayas Apricorn y Brotes de Apricorn de los árboles Apricorn que se encuentran en la naturaleza!"
+	quest.14D615E06A5D0E95.quest_desc: [""]
+	quest.14D615E06A5D0E95.quest_subtitle: "¡Revive a Cranidos usando &#FF904CFósil Cráneo&r en la Máquina de Restauración!"
+	quest.14D615E06A5D0E95.title: "Revive a Cranidos"
+	quest.14D70E7DD8855D2B.quest_subtitle: "¡Obtén Baya Nomel mediante Mutación de Bayas!"
+	quest.153B42AFEB5F9670.quest_desc: [
+		"¡Derrota a Frida en batalla para avanzar en el Alto Mando de Hoenn!"
+		""
+		"¡Los Pokémon &bIce&r de Frida son fríos e implacables. ¡Mantente alerta y calienta tu estrategia para abrirte paso!"
+	]
+	quest.153B42AFEB5F9670.quest_subtitle: "¡Derrota a Frida en batalla!"
+	quest.153B42AFEB5F9670.title: "Tercer Miembro del Alto Mando de Hoenn"
+	quest.1565E74BD3A3B19D.quest_subtitle: "¡Recolecta Bayas Apricorn y Brotes de Apricorn de los árboles Apricorn que se encuentran en la naturaleza!"
+	quest.15668E539D9A6E2A.quest_desc: [""]
+	quest.15668E539D9A6E2A.quest_subtitle: "¡Craftea la Pulsera de May!"
+	quest.15668E539D9A6E2A.title: "Pulsera de May"
+	quest.15D6F07686F779D9.quest_desc: [
+		"¡Derrota a Petra en batalla para obtener la Medalla &#FF5C7BS&r&#FAFF81t&r&#663D20o&r&#FAFF81n&r&#FF5C7Be&r!"
+		""
+		"¡Los Pokémon &#FFC8A9Rock-type&r de Petra son tan inflexibles como las montañas mismas. ¡Rompe su defensa con estrategia y demuestra tu fuerza!"
+	]
+	quest.15D6F07686F779D9.quest_subtitle: "¡Derrota a Petra en batalla!"
+	quest.15D6F07686F779D9.title: "Medalla &#FF5C7BS&r&#FAFF81t&r&#663D20o&r&#FAFF81n&r&#FF5C7Be&r (Petra)"
+	quest.15E60D47860894E0.quest_subtitle: "¡Aparición Ultra-Rara en bioma de Deltas de Basalto!"
+	quest.15E60D47860894E0.title: "Gouging Fire"
+	quest.1645AC6DD2C8973B.quest_desc: [""]
+	quest.1645AC6DD2C8973B.quest_subtitle: "¡Recolecta todos los &#7C4B2APotenciadores&r, &#574DFFDulces de Exp&r, &#8FFFFFFeathers&r, &#FF50B6Medicinas&r y &2Mints&r!"
+	quest.1645AC6DD2C8973B.title: "¡Hay que Potenciarlos a Todos!"
+	quest.1684675033C55992.quest_subtitle: "¡Aparición Rara en todos los biomas de Colinas durante el día!"
+	quest.1684675033C55992.title: "Iron Moth"
+	quest.16A283F649D91A0B.quest_desc: [""]
+	quest.16A283F649D91A0B.quest_subtitle: "¡Encuentra Baya Charti en biomas de Dripstone, Montaña, Arenosos o Volcánicos!"
+	quest.16D73EF092FC97B7.quest_subtitle: "¡Aparición Rara en biomas de Cuevas Lush, Jungla Subterránea por la noche!"
+	quest.16D73EF092FC97B7.title: "Iron Crown"
+	quest.16E1B0F3ABE60992.quest_subtitle: "¡Craftea un Punto de Poder y colócalo!"
+	quest.16E1B0F3ABE60992.title: "Punto de Poder"
+	quest.16E9750BD81BD081.quest_desc: [""]
+	quest.16F3E452E7C64018.quest_subtitle: "¡Aparición Ultra-Rara en biomas de Bosque de Flores, Arboleda de Cerezos por la noche!"
+	quest.16F3E452E7C64018.title: "Cresselia"
+	quest.178FCF0F712E434B.quest_subtitle: "¡Aparición Rara en biomas de Prado, Arboleda, Laderas Nevadas, Picos Escarpados, Picos Helados, Picos Pedregosos!"
+	quest.178FCF0F712E434B.title: "Iron Thorns"
+	quest.17AC515A82A97FCC.quest_subtitle: "¡Obtén la GS Ball derrotando a tu legendario rival Rojo cerca del Santuario Ilex para invocar a Celebi!"
+	quest.17AC515A82A97FCC.title: "GS Ball"
+	quest.17D2EA4227096498.quest_desc: ["¡Recolecta todas las &#034DFFBayas&r para desbloquear esto y obtener la Master Ball!"]
+	quest.17D2EA4227096498.quest_subtitle: "¡Recolecta todas las Bayas!"
+	quest.17D2EA4227096498.title: "¡Hay que Recolectarlas a Todas!"
+	quest.18157C94D57A4E1A.quest_desc: ["¡Craftea una Estrella Cerulean, luego combínala con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un Mapa de la Ubicación del Gimnasio de Misty!"]
+	quest.18157C94D57A4E1A.quest_subtitle: "¡Craftea una Estrella Cerulean!"
+	quest.183E9B3AA9615CF4.quest_desc: [
+		"Colócalo en la ranura de objeto sostenido de Zamazenta para cambiar a Zamazenta a su forma Escudo Coronado."
+		""
+		"Una vez removido, volverá a su forma normal."
+	]
+	quest.183E9B3AA9615CF4.quest_subtitle: "¡Encuentra el Escudo Oxidado en unas Ruinas de Sol Henge usando un cepillo en Arena o Grava Sospechosa!"
+	quest.18510690A7718B13.quest_desc: ["¡Craftea un Radar del Árbol Dyna, luego combínalo con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un mapa de la ubicación del Árbol Dyna!"]
+	quest.18510690A7718B13.quest_subtitle: "¡Craftea un Radar del Árbol Dyna!"
+	quest.18B332460F9F7AE8.quest_desc: ["¡Craftea una Tarjeta de Radio, luego combínala con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un Mapa de la Ubicación de la Torre de Radio Rocket!"]
+	quest.18B332460F9F7AE8.quest_subtitle: "¡Craftea una Tarjeta de Radio!"
+	quest.1940451320E830C2.quest_desc: [
+		"Colócalo en la ranura de objeto sostenido de Ogerpon para cambiar a Ogerpon a su Forma Corazónflama."
+		""
+		"Una vez removido, volverá a su forma normal."
+	]
+	quest.1940451320E830C2.quest_subtitle: "¡Encuentra la Máscara Corazónflama en la Torre Gimmi del Desierto usando un cepillo en Arena o Grava Sospechosa!"
+	quest.1946D7F2E54C7697.quest_desc: [""]
+	quest.1946D7F2E54C7697.quest_subtitle: "¡Craftea las Gafas de Maxie!"
+	quest.1946D7F2E54C7697.title: "Gafas de Maxie"
+	quest.19B1F4543974F94D.quest_subtitle: "¡Invoca y captura al Legendario Registeel Shiny!"
+	quest.19B1F4543974F94D.title: "&zShiny&r Registeel"
+	quest.19EEA6C0A2E4B241.quest_subtitle: "¡Aparición Ultra-Rara en bioma de Playa!"
+	quest.19EEA6C0A2E4B241.title: "Azelf"
+	quest.1A22C0265F596665.quest_subtitle: "¡Aparición Ultra-Rara en biomas de Picos Helados, Picos Escarpados, Laderas Nevadas!"
+	quest.1A22C0265F596665.title: "Fezandipiti"
+	quest.1A37CB653D69484B.quest_subtitle: "¡Monta un Pokémon por primera vez!"
+	quest.1A37CB653D69484B.title: "Tu Primer Viaje"
+	quest.1A3B86F549A2BE75.quest_subtitle: "¡Recolecta todos los Cristales Z!"
+	quest.1A3B86F549A2BE75.title: "Coleccionista Z"
+	quest.1A47CBEE47FDB7F0.quest_desc: [""]
+	quest.1A47CBEE47FDB7F0.quest_subtitle: "¡Craftea una Pulsera Mega!"
+	quest.1A47CBEE47FDB7F0.title: "Pulsera Mega"
+	quest.1A904A8302DAC6E0.quest_desc: ["¡Craftea un Radar de Regice, luego combínalo con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un mapa de la ubicación del Templo de Regice!"]
+	quest.1A904A8302DAC6E0.quest_subtitle: "¡Craftea un Radar de Regice!"
+	quest.1AA585D72EF932DD.quest_subtitle: "¡Aparición Ultra-Rara en todos los biomas de Bosque!"
+	quest.1AA585D72EF932DD.title: "Virizion"
+	quest.1AED63D262B3D056.quest_desc: ["¡El Mineral de Hielo se encuentra en biomas de Picos Helados, Océano Helado o Picos de Hielo entre las alturas 65 y 120!"]
+	quest.1AED63D262B3D056.quest_subtitle: "¡Mineraliza Reliquia Cryo del Mineral de Hielo!"
+	quest.1B1D1C845691BC1A.quest_subtitle: "¡Evoluciona a Eevee con alta amistad durante el día!"
+	quest.1B1D1C845691BC1A.title: "Espeon"
+	quest.1BCC799EBCA45304.quest_desc: [
+		"Colócalo en la ranura de objeto sostenido de Arceus para cambiar su tipo a &#6A3629Ground&r."
+		""
+		"Una vez removido, volverá a ser de tipo Normal."
+	]
+	quest.1BCC799EBCA45304.quest_subtitle: "¡Se encuentra en Minas, Ciudades Antiguas, Cofres Aleatorios o Torres/Estructuras!"
+	quest.1BDC96685054FE77.quest_subtitle: "¡Obtén Baya Sitrus mediante Mutación de Bayas!"
+	quest.1BE056394BC0A556.quest_subtitle: "¡Craftea un Núcleo Celestial para invocar a Rayquaza!"
+	quest.1C14120A3C29F973.quest_desc: ["¡El PokéNav te dirá qué Pokémon pueden ser avistados en tu ubicación actual!"]
+	quest.1C14120A3C29F973.quest_subtitle: "¡Craftea un PokéNav!"
+	quest.1C14120A3C29F973.title: "PokéNav"
+	quest.1C35FC8CD94EDB4C.quest_desc: [
+		"1. Haz Click Derecho en Glastrier con las Riendas de la Unidad para cargarlas."
+		""
+		"2. Haz Click Derecho en Calyrex con las Riendas cargadas para transformarlo en Jinete Glacial Calyrex."
+		""
+		"(Puedes &ndeshacer&r la fusión usando Click Derecho en Jinete Glacial Calyrex con las Riendas de la Unidad)"
+	]
+	quest.1C35FC8CD94EDB4C.quest_subtitle: "¡Fusiona a Calyrex con Glastrier para obtener a Jinete Glacial Calyrex!"
+	quest.1C35FC8CD94EDB4C.title: "Fusión de Jinete Glacial Calyrex"
+	quest.1C40D1BB8C3A8271.quest_subtitle: "¡Recolecta Bayas Apricorn y Brotes de Apricorn de los árboles Apricorn que se encuentran en la naturaleza!"
+	quest.1C5FE0369441717E.quest_subtitle: "¡Obtén Baya Lum mediante Mutación de Bayas!"
+	quest.1C63B6BC11B4F97E.quest_desc: [
+		"Colócalo en la ranura de objeto sostenido de Silvally para cambiar su tipo a &bIce&r."
+		""
+		"Una vez removido, volverá a ser de tipo Normal."
+	]
+	quest.1C63B6BC11B4F97E.quest_subtitle: "¡Botín aleatorio de Bóvedas de Prueba Ominosas, obtén Llaves de Prueba Ominosa derrotando al jefe de la torre del Team Rocket!"
+	quest.1C6A069FA07598E4.quest_subtitle: "¡Aparición Ultra-Rara en todos los biomas de Bosque!"
+	quest.1C6A069FA07598E4.title: "Regidrago"
+	quest.1C7BE17A2DAA5A24.title: "¡Intercambia 1 Moneda por 10 PokéDólares!"
+	quest.1CC53F5E30BC1AED.quest_subtitle: "¡Transforma a Mewtwo en Mewtwo Blindado usando la Armadura Rocket!"
+	quest.1CC53F5E30BC1AED.title: "Mewtwo Blindado"
+	quest.1CFDF9BD60692770.quest_desc: [""]
+	quest.1CFDF9BD60692770.quest_subtitle: "¡Craftea la Tiara Mega de Lisia!"
+	quest.1CFDF9BD60692770.title: "Tiara Mega de Lisia"
+	quest.1D1841D0B0670308.quest_subtitle: "¡Encuentra el Sitio Arqueológico en el bioma del Desierto!"
+	quest.1D1841D0B0670308.title: "Sitio Arqueológico"
+	quest.1D62FB37D9900444.quest_desc: [
+		"¡Derrota a Marzia en batalla para obtener la Medalla &#FF7D69C&ro&#FF7D69b&rb&#FF7D69l&re!"
+		""
+		"¡Los Pokémon &#FF050AFighting-type&r de Marzia golpean con precisión y fuerza. ¡Esquiva, contraataca y demuestra que tu habilidad es invencible!"
+	]
+	quest.1D62FB37D9900444.quest_subtitle: "¡Derrota a Marzia en batalla!"
+	quest.1D62FB37D9900444.title: "Medalla &#FF7D69C&ro&#FF7D69b&rb&#FF7D69l&re (Marzia)"
+	quest.1DBA10FFD34DA70.quest_desc: [""]
+	quest.1DBA10FFD34DA70.quest_subtitle: "¡Encuentra Baya Yache en biomas Helados o Taiga!"
+	quest.1DD429BDDB99CF55.quest_subtitle: "¡Obtén Baya Starf mediante Mutación de Bayas!"
+	quest.1EC387AB9779CCC0.quest_subtitle: "¡Aparición Ultra-Rara en bioma de Taiga Nevada en el Templo de Snowpoint!"
+	quest.1EC387AB9779CCC0.title: "Regigigas"
+	quest.1EC66A1A525A2700.quest_subtitle: "¡Aparición Ultra-Rara en bioma de Cuevas Lush!"
+	quest.1EC66A1A525A2700.title: "Ogerpon"
+	quest.1F02EBBF8516864B.quest_desc: [""]
+	quest.1F02EBBF8516864B.quest_subtitle: "¡Craftea el Anillo de Lysandre!"
+	quest.1F02EBBF8516864B.title: "Anillo de Lysandre"
+	quest.1F14066FF412651B.quest_desc: [
+		"¡Derrota a Lance en batalla para llegar al Campeón de Kanto!"
+		""
+		"Alas de leyenda tronando por los cielos. Los &#0337FFDragons&r de Lance encarnan tanto furia como libertad — ¡solo un verdadero campeón puede elevarse por encima de su tormenta!"
+	]
+	quest.1F14066FF412651B.quest_subtitle: "¡Derrota a Lance en batalla!"
+	quest.1F14066FF412651B.title: "Cuarto Miembro del Alto Mando de Kanto"
+	quest.1F850DF8E2377EBB.quest_desc: [
+		"Colócalo en la ranura de objeto sostenido de Arceus para cambiar su tipo a &#B25AFFPoison&r."
+		""
+		"Una vez removido, volverá a ser de tipo Normal."
+	]
+	quest.1F850DF8E2377EBB.quest_subtitle: "¡Se encuentra en Minas, Ciudades Antiguas, Cofres Aleatorios o Torres/Estructuras!"
+	quest.1F8E91037AFB1968.quest_desc: [
+		"Colócalo en la ranura de objeto sostenido de Silvally para cambiar su tipo a &#FFC8A9Rock&r."
+		""
+		"Una vez removido, volverá a ser de tipo Normal."
+	]
+	quest.1F8E91037AFB1968.quest_subtitle: "¡Botín aleatorio de Bóvedas de Prueba Ominosas, obtén Llaves de Prueba Ominosa derrotando al jefe de la torre del Team Rocket!"
+	quest.1FAEC39AEBE3ED15.quest_desc: [""]
+	quest.1FAEC39AEBE3ED15.quest_subtitle: "¡Obtén Fragmento Tera Planta derrotando a un Pokémon de tipo Planta!"
+	quest.1FCB04828260D948.quest_desc: [
+		"1. Haz Click Derecho en Solgaleo con el N Solarizador para cargarlo."
+		""
+		"2. Haz Click Derecho en Necrozma con el N Solarizador cargado para transformarlo en Necrozma Melena Crepuscular."
+		""
+		"(Puedes &ndeshacer&r la fusión usando Click Derecho en Necrozma Melena Crepuscular con el N Solarizador)"
+	]
+	quest.1FCB04828260D948.quest_subtitle: "¡Fusiona a Necrozma con Solgaleo para obtener a Necrozma Melena Crepuscular!"
+	quest.1FCB04828260D948.title: "Fusión de Necrozma Melena Crepuscular"
+	quest.1FEFABC2F67C9F9B.quest_subtitle: "¡Aparición Ultra-Rara en bioma de Tierras Baldías del Nether!"
+	quest.1FEFABC2F67C9F9B.title: "Heatran"
+	quest.1FFCF567DCBDBE58.quest_subtitle: "¡Recolecta Hojas de Menta de plantas de Menta que se encuentran en la naturaleza!"
+	quest.202F96DD38F1493B.quest_subtitle: "¡Aparición Ultra-Rara en biomas de Bosque de Flores, Prado de Girasoles, Llanuras de Girasoles durante el día y clima despejado!"
+	quest.202F96DD38F1493B.title: "Shaymin"
+	quest.204729931C21B30C.quest_subtitle: "¡Craftea una Mesa de Cartografía del End!"
+	quest.20927CA7A8A07DB8.quest_subtitle: "¡Busca un punto de alimentación, luego lanza una Zanahoria Raízhelada para invocar a Glastrier!"
+	quest.20927CA7A8A07DB8.title: "Glastrier"
+	quest.20930D42AB0E8AC8.quest_subtitle: "¡Craftea una Mesa de Cartografía del Nether!"
+	quest.20A447AA417BA690.quest_desc: [""]
+	quest.20A447AA417BA690.quest_subtitle: "¡Obtén Fragmento Tera Estelar con una pequeña probabilidad derrotando a cualquier Pokémon!"
+	quest.20FC08360393822F.quest_subtitle: "¡Invoca y captura al Legendario Lugia Shiny!"
+	quest.20FC08360393822F.title: "&zShiny&r Lugia"
+	quest.214CB99D28FDD8E9.quest_subtitle: "¡Aparición Ultra-Rara en The End!"
+	quest.214CB99D28FDD8E9.title: "Hoopa"
+	quest.21C1045078017179.quest_desc: [""]
+	quest.21C1045078017179.quest_subtitle: "¡Encuentra Baya Pecha en biomas de Jungla o Pantano!"
+	quest.21D1F9211EB00606.quest_desc: ["¡Craftea un Casco de Roca, luego combínalo con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un Mapa de la Ubicación del Gimnasio de Pedro!"]
+	quest.21D1F9211EB00606.quest_subtitle: "¡Craftea un Casco de Roca!"
+	quest.2224196CE7342C1C.quest_desc: [
+		"¡Has elegido a tu primer Pokémon — tu viaje comienza ahora!"
+		""
+		"¡Explora la región, lucha contra los 8 Líderes de Gimnasio, gana sus Medallas y trabaja hacia la Liga Pokémon de Kanto!"
+		""
+		"&#FF0514Mapas de Gimnasios y Liga&r :"
+		"[ { \"text\": \"¡Haz Clic Aquí!\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"7C0DA6EC2DD8CD24\" } } ]"
+	]
+	quest.2224196CE7342C1C.quest_subtitle: "¡Encuentra el primer Gimnasio de Kanto y comienza a recolectar Medallas!"
+	quest.2224196CE7342C1C.title: "Gimnasios de Kanto"
+	quest.222994D96CE12AD6.quest_subtitle: "¡Craftea el Catálogo Rotom usando todas las Unidades anteriores para cambiar entre diferentes formas de Rotom!"
+	quest.222994D96CE12AD6.title: "Catálogo Rotom"
+	quest.223BC3A3F166D181.quest_subtitle: "¡Obtén ambas formas de fusión de Necrozma!"
+	quest.223BC3A3F166D181.title: "Sol y Luna"
+	quest.226EB6102A8B1BEC.quest_subtitle: "¡Invoca y captura al Legendario Zapdos!"
+	quest.226EB6102A8B1BEC.title: "Zapdos"
+	quest.237F3FFDE1DC4BD3.quest_subtitle: "¡Obtén Baya Enigma mediante Mutación de Bayas!"
+	quest.23903D381303B616.quest_subtitle: "¡Usa ciertas Bayas, captúralo con una Friend Ball y camina para maximizar la amistad de Greninja!"
+	quest.23903D381303B616.title: "Aumenta la Amistad de Greninja"
+	quest.23C6FEC855031A99.quest_desc: [""]
+	quest.23C6FEC855031A99.quest_subtitle: "¡Obtén Fragmento Tera Hielo derrotando a un Pokémon de tipo Hielo!"
+	quest.240D0D361DCFDC51.quest_desc: [
+		"Has recolectado las 8 Medallas de &#FF2EAASinnoh&r — ¡es hora del Alto Mando!"
+		""
+		"Ve a la Liga de Sinnoh (Oasis del Desierto) para comenzar tu desafío. ¡Derrota a los 4 miembros para ganar el derecho de enfrentar al Campeón de Sinnoh!"
+		""
+		"&#FF2EAAMapas de Gimnasios y Liga&r :"
+		"[ { \"text\": \"¡Haz Clic Aquí!\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"0D47E527E6F73D28\" } } ]"
+	]
+	quest.240D0D361DCFDC51.quest_subtitle: "¡Encuentra la Liga Pokémon de Sinnoh!"
+	quest.240D0D361DCFDC51.title: "Alto Mando de Sinnoh"
+	quest.2424867704D491EC.quest_subtitle: "¡Encuentra la Aguja de la Corona en la Taiga Nevada!"
+	quest.2424867704D491EC.title: "Aguja de la Corona"
+	quest.243BF5E241A0A0E9.quest_desc: ["¡Craftea un Radar de Zapdos, luego combínalo con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un mapa de la ubicación de la Torre de Zapdos!"]
+	quest.243BF5E241A0A0E9.quest_subtitle: "¡Craftea un Radar de Zapdos!"
+	quest.243BF5E241A0A0E9.title: "Radar de Zapdos"
+	quest.24608003F59BFAAD.quest_desc: ["¡Craftea un Radar de la Torre Quemada, luego combínalo con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener el Mapa de la Torre Quemada!"]
+	quest.24608003F59BFAAD.quest_subtitle: "¡Craftea un Radar de la Torre Quemada!"
+	quest.247178E01879A603.quest_desc: [
+		"1. Equipa el Orbe Tera usando Click Derecho mientras lo sostienes en tu mano derecha."
+		""
+		"2. Solo puedes Teracristalizar en batalla: ¡Haz clic en el botón de Teracristalización, luego elige cualquier movimiento!"
+	]
+	quest.247178E01879A603.quest_subtitle: "¡Teracristaliza a un Pokémon!"
+	quest.247178E01879A603.title: "Teracristalizar"
+	quest.2499570694EF60AF.quest_subtitle: "¡Encuentra cualquiera de estas Bayas y úsalas para la Mutación de Bayas!"
+	quest.2499570694EF60AF.title: "Padres de la Baya Enigma"
+	quest.24B57B2D00FAEBD0.quest_subtitle: "¡Obtén Baya Hondew mediante Mutación de Bayas!"
+	quest.24D62E8C78821D15.quest_desc: [
+		"¡Derrota a Ferruccio en batalla para obtener la Medalla &#85672AM&r&#9D9D9Di&r&#85672An&r&#9D9D9De&r!"
+		""
+		"¡Los Pokémon &#565D70Steel-type&r de Ferruccio son tan inflexibles como el metal. ¡Golpea con estrategia y muestra tu resiliencia!"
+	]
+	quest.24D62E8C78821D15.quest_subtitle: "¡Derrota a Ferruccio en batalla!"
+	quest.24D62E8C78821D15.title: "Medalla &#85672AM&r&#9D9D9Di&r&#85672An&r&#9D9D9De&r (Ferruccio)"
+	quest.24EC4F676DEC3112.quest_desc: ["Haz Click Derecho en Kubfu con el Pergamino de las Aguas."]
+	quest.24EC4F676DEC3112.quest_subtitle: "¡Encuentra el Pergamino de las Aguas en unas Ruinas Oceánicas Cálidas usando un cepillo en Arena o Grava Sospechosa!"
+	quest.250F71452B2E90A1.quest_desc: ["Al añadir un Buscador de Batallas durante la creación del mapa, puedes extender el rango de búsqueda de estructuras y asegurarte de que el mapa creado apunte a una estructura que nunca antes haya sido mapeada."]
+	quest.250F71452B2E90A1.quest_subtitle: "¡Craftea un Buscador de Batallas!"
+	quest.251BFE853F54C109.quest_subtitle: "¡Aparición Ultra-Rara en biomas de Sabana, Meseta de Sabana!"
+	quest.251BFE853F54C109.title: "Okidogi"
+	quest.253CEEA6CD8AF135.quest_subtitle: "¡Recolecta Hojas de Menta de plantas de Menta que se encuentran en la naturaleza!"
+	quest.25A0273D06F317A4.quest_desc: [
+		"1. Haz Click Derecho en Lunala con el N Lunarizador para cargarlo."
+		""
+		"2. Haz Click Derecho en Necrozma con el N Lunarizador cargado para transformarlo en Necrozma Alas del Alba."
+		""
+		"(Puedes &ndeshacer&r la fusión usando Click Derecho en Necrozma Alas del Alba con el N Lunarizador)"
+	]
+	quest.25A0273D06F317A4.quest_subtitle: "¡Fusiona a Necrozma con Lunala para obtener a Necrozma Alas del Alba!"
+	quest.25A0273D06F317A4.title: "Fusión de Necrozma Alas del Alba"
+	quest.25A3CC04D92FCDCF.quest_subtitle: "¡Obtén Baya Magost mediante Mutación de Bayas!"
+	quest.2620FDF70D9DDDB1.quest_desc: [
+		"Colócalo en la ranura de objeto sostenido de Silvally para cambiar su tipo a &9Ghost&r."
+		""
+		"Una vez removido, volverá a ser de tipo Normal."
+	]
+	quest.2620FDF70D9DDDB1.quest_subtitle: "¡Botín aleatorio de Bóvedas de Prueba Ominosas, obtén Llaves de Prueba Ominosa derrotando al jefe de la torre del Team Rocket!"
+	quest.262421074DA89C77.quest_subtitle: "¡Planta Semillas de Vivichoke y cosecha Vivichoke!"
+	quest.263FA2DC0869870C.quest_desc: [""]
+	quest.263FA2DC0869870C.quest_subtitle: "¡Evoluciona a Kubfu en Urshifu Estilo Golpe Único usando el Pergamino de la Oscuridad!"
+	quest.263FA2DC0869870C.title: "Urshifu Estilo Golpe Único"
+	quest.264F1FEF03E9ACBC.quest_subtitle: "¡Aparición Ultra-Rara en bioma de Cuevas Lush cerca de un Brote de Amatista!"
+	quest.264F1FEF03E9ACBC.title: "Terapagos"
+	quest.265BF838C3D8E351.quest_desc: [
+		"Colócalo en la ranura de objeto sostenido de Arceus para cambiar su tipo a &bIce&r."
+		""
+		"Una vez removido, volverá a ser de tipo Normal."
+	]
+	quest.265BF838C3D8E351.quest_subtitle: "¡Se encuentra en Minas, Ciudades Antiguas, Cofres Aleatorios o Torres/Estructuras!"
+	quest.2682C0514501D6F3.quest_subtitle: "¡Craftea la Armadura Rocket!"
+	quest.2682C0514501D6F3.title: "Armadura Rocket"
+	quest.268606FA070169BD.title: "Evoluciona a Frogadier"
+	quest.26B69F36C306857A.quest_subtitle: "¡Recolecta Semillas de Menta cosechando plantas de Menta!"
+	quest.271867977D0D18B1.quest_desc: [
+		"Colócalo en la ranura de objeto sostenido de Silvally para cambiar su tipo a &0Dark&r."
+		""
+		"Una vez removido, volverá a ser de tipo Normal."
+	]
+	quest.271867977D0D18B1.quest_subtitle: "¡Botín aleatorio de Bóvedas de Prueba Ominosas, obtén Llaves de Prueba Ominosa derrotando al jefe de la torre del Team Rocket!"
+	quest.273FD269DFCF1BA2.quest_desc: [""]
+	quest.273FD269DFCF1BA2.quest_subtitle: "¡Revive a Omanyte usando &#93642DHelix Fossil&r en la Máquina de Restauración!"
+	quest.273FD269DFCF1BA2.title: "Revive a Omanyte"
+	quest.277EA1CF5BC5C012.quest_subtitle: "¡Derrota a Lyris en el Pilar Celestial para obtener la Gema Aether!"
+	quest.27872BA4AB3614A9.quest_subtitle: "¡Aparición Rara en todos los biomas del Overworld o Playa cerca de un Bloque de Hierro!"
+	quest.27872BA4AB3614A9.title: "Meltan"
+	quest.27901C6B55463F9F.quest_subtitle: "¡Obtén Baya Wiki mediante Mutación de Bayas!"
+	quest.2791B6E3D2370A22.quest_desc: ["¡Craftea una Cinta de Hielo, luego combínala con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un Mapa de la Ubicación del Gimnasio de Bianca!"]
+	quest.2791B6E3D2370A22.quest_subtitle: "¡Craftea una Cinta de Hielo!"
+	quest.27A08743FA9FC83C.quest_subtitle: "¡Aparición Ultra-Rara en bioma de Bosque Ventoso!"
+	quest.27A08743FA9FC83C.title: "Cobalion"
+	quest.2816FB2751FADB21.quest_desc: [
+		"¡Derrota a Gardenia en batalla para obtener la Medalla &2F&ro&2r&re&2s&rt!"
+		""
+		"¡Los Pokémon &#386A48Grass-type&r de Gardenia están arraigados en el poder de la naturaleza. ¡Supera sus tácticas con ingenio y crece más fuerte con cada movimiento!"
+	]
+	quest.2816FB2751FADB21.quest_subtitle: "¡Derrota a Gardenia en batalla!"
+	quest.2816FB2751FADB21.title: "Medalla &2F&ro&2r&re&2s&rt (Gardenia)"
+	quest.283B4243B6B3A6A6.quest_desc: ["¡Craftea un Radar de Articuno, luego combínalo con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un mapa de la ubicación de la Torre de Articuno!"]
+	quest.283B4243B6B3A6A6.quest_subtitle: "¡Craftea un Radar de Articuno!"
+	quest.285042710E3529BB.quest_subtitle: "¡Haz una Máquina de Restauración usando un Monitor de Datos, un Analizador de Fósiles y un Tanque de Restauración!"
+	quest.285042710E3529BB.title: "Máquina de Restauración"
+	quest.286112A95927CD9B.quest_desc: ["¡Craftea una Llave de Ash, luego combínala con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un Mapa de la Ubicación de la Casa de Ash!"]
+	quest.286112A95927CD9B.quest_subtitle: "¡Craftea una Llave de Ash!"
+	quest.28AC8F93C0222129.quest_desc: ["¡Craftea un Radar de Kyogre, luego combínalo con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un mapa de la ubicación del Templo del Mar!"]
+	quest.28AC8F93C0222129.quest_subtitle: "¡Craftea un Radar de Kyogre!"
+	quest.28C4C6BEB823747E.quest_desc: [
+		"¡Derrota a Lorelei en batalla para avanzar en el Alto Mando de Kanto!"
+		""
+		"Calma, concentrada y más fría que el &bIce&r mismo. El frío de Lorelei prueba no solo tu fuerza, sino tu resistencia. ¡Derrite su resolución congelada y muestra que el calor del espíritu puede romper cualquier escarcha!"
+	]
+	quest.28C4C6BEB823747E.quest_subtitle: "¡Derrota a Lorelei en batalla!"
+	quest.28C4C6BEB823747E.title: "Primer Miembro del Alto Mando de Kanto"
+	quest.28DB92A970FE1FAF.quest_desc: [
+		"Haz Click Derecho en Tornadus, Thundurus o Landorus para cambiar entre sus Formas Encarnadas y Telúricas."
+		""
+		"Hacer Click Derecho nuevamente los cambiará de vuelta."
+	]
+	quest.28DB92A970FE1FAF.quest_subtitle: "¡Encuentra el Cristal Revelador en una Pirámide del Desierto usando un cepillo en Arena o Grava Sospechosa!"
+	quest.2906F0F05F902938.quest_desc: ["Haz Click Derecho en Oricorio con Néctar Amarillo para cambiar su forma al Estilo Baile."]
+	quest.2906F0F05F902938.quest_subtitle: "¡Craftea Néctar Rojo!"
+	quest.2977241474116251.quest_desc: [
+		"¡Derrota al Teniente Surge en batalla para obtener la medalla &#FFC84EThu&r&#FF6142nder&r!"
+		""
+		"El Teniente Surge canaliza &#FFD861Lightning&r como un arma. ¡Mantén tus pies en tierra firme y muestra que el verdadero poder no siempre proviene del voltaje solo!"
+	]
+	quest.2977241474116251.quest_subtitle: "¡Derrota al Teniente Surge en batalla!"
+	quest.2977241474116251.title: "Medalla &#FFC84EThu&r&#FF6142nder&r (Teniente Surge)"
+	quest.2A13BBA8B0CB64C7.quest_desc: [
+		"¡Derrota a Bruno en batalla para avanzar en el Alto Mando de Kanto!"
+		""
+		"El poder no es nada sin disciplina. La fuerza &#FF050AFighting&r de Bruno sacude la tierra, pero solo aquellos con equilibrio en mente y cuerpo pueden resistir su poder. ¡Mantente firme y golpea con precisión!"
+	]
+	quest.2A13BBA8B0CB64C7.quest_subtitle: "¡Derrota a Bruno en batalla!"
+	quest.2A13BBA8B0CB64C7.title: "Segundo Miembro del Alto Mando de Kanto"
+	quest.2A3C737A6FADD814.quest_desc: [
+		"¡Derrota a Clair en batalla para obtener la Medalla &4R&r&#010E40ising&r!"
+		""
+		"Sandra comanda &#0337FFDragon-types&r con orgullo y ferocidad incomparables. ¡Enfrenta su poder ancestral de frente y muestra que tienes el corazón de un verdadero Maestro Dragón!"
+	]
+	quest.2A3C737A6FADD814.quest_subtitle: "¡Derrota a Sandra en batalla!"
+	quest.2A3C737A6FADD814.title: "Medalla &4R&r&#010E40ising&r (Sandra)"
+	quest.2AB22FBCCBE616CF.quest_desc: [
+		"Colócalo en la ranura de objeto sostenido de Silvally para cambiar su tipo a &4Fighting&r."
+		""
+		"Una vez removido, volverá a ser de tipo Normal."
+	]
+	quest.2AB22FBCCBE616CF.quest_subtitle: "¡Botín aleatorio de Bóvedas de Prueba Ominosas, obtén Llaves de Prueba Ominosa derrotando al jefe de la torre del Team Rocket!"
+	quest.2ACF5CDFD9CBEFB9.quest_desc: [""]
+	quest.2ACF5CDFD9CBEFB9.quest_subtitle: "¡Craftea el Ancla de Archie!"
+	quest.2ACF5CDFD9CBEFB9.title: "Ancla de Archie"
+	quest.2AE6E5549700EC75.quest_subtitle: "¡Aparición Ultra-Rara en bioma de Badlands cuando el clima está despejado!"
+	quest.2AE6E5549700EC75.title: "Landorus"
+	quest.2AF4D27B114E23C8.quest_desc: ["Colócalo en la ranura de objeto sostenido de Genesect para cambiar su Destello Tecno a tipo &#4E9FFFWater&r."]
+	quest.2AF4D27B114E23C8.quest_subtitle: "¡Craftea el Douse Drive!"
+	quest.2B5A28ED76680107.quest_subtitle: "¡Recolecta Hojas de Menta de plantas de Menta que se encuentran en la naturaleza!"
+	quest.2BE64797938C8D59.quest_subtitle: "¡Aparición Poco Común en todos los biomas del Overworld!"
+	quest.2BE64797938C8D59.title: "Captura un Oricorio"
+	quest.2BF6DD924F845A8E.quest_desc: [
+		"¡Derrota a Bianca en batalla para obtener la Medalla I&bc&ri&bc&rl&be&r!"
+		""
+		"¡Los Pokémon &bIce-type&r de Bianca enfrían el campo de batalla con precisión. ¡Calienta tu estrategia y rompe el hielo!"
+	]
+	quest.2BF6DD924F845A8E.quest_subtitle: "¡Derrota a Bianca en batalla!"
+	quest.2BF6DD924F845A8E.title: "Medalla I&bc&ri&bc&rl&be&r (Bianca)"
+	quest.2C65BDD42AD0C2B6.quest_subtitle: "¡Aparición Ultra-Rara en bioma de Arboleda de Cerezos!"
+	quest.2C65BDD42AD0C2B6.title: "Kubfu"
+	quest.2CA4B6D2F3014C50.quest_desc: [""]
+	quest.2CA4B6D2F3014C50.quest_subtitle: "¡Recolecta todas las &#CAFF63Plantas&r de Cobblemon!"
+	quest.2CA4B6D2F3014C50.title: "¡Hay que Plantarlas a Todas!"
+	quest.2CCCECBF03448AD1.quest_desc: ["¡Craftea una Mancuerna Pesada, luego combínala con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un Mapa de la Ubicación del Gimnasio de Furio!"]
+	quest.2CCCECBF03448AD1.quest_subtitle: "¡Craftea una Mancuerna Pesada!"
+	quest.2CD572C995D20DFC.quest_subtitle: "¡Obtén Baya Rowap mediante Mutación de Bayas!"
+	quest.2D3BF583B8B93EDA.quest_subtitle: "¡Encuentra la Torre de Moltres en el bioma de Tierras Baldías del Nether en Kanto!"
+	quest.2D3BF583B8B93EDA.title: "Torre de Moltres"
+	quest.2D52E8CCBB38730C.quest_subtitle: "¡Craftea un Cubo de Zygarde!"
+	quest.2D547F08DB303F02.quest_subtitle: "¡Invoca y captura al Legendario Regirock!"
+	quest.2D547F08DB303F02.title: "Regirock"
+	quest.2D5997E5AEE170C5.quest_subtitle: "¡Encuentra un Megasitio entre los niveles Y de -5 a -19!"
+	quest.2D5997E5AEE170C5.title: "Megasitio"
+	quest.2D8B2A8806CCDB1F.quest_subtitle: "¡Usa el Catálogo en tu Rotom para transformarlo en cualquier forma!"
+	quest.2D8B2A8806CCDB1F.title: "Usa el Catálogo"
+	quest.2D8E89E7C2432F4D.quest_subtitle: "¡Aparición Ultra-Rara en biomas de Campos de Champiñones, Islas del Espejismo Invernal!"
+	quest.2D8E89E7C2432F4D.title: "Victini"
+	quest.2DAD8D2916082EB6.quest_desc: ["¡x3 de probabilidad de aparecer durante la lluvia!"]
+	quest.2DAD8D2916082EB6.quest_subtitle: "¡Captura a Suicune Shiny cerca de la Torre Quemada!"
+	quest.2DAD8D2916082EB6.title: "&zShiny&r Suicune"
+	quest.2DB5AD09C2F41A96.quest_desc: ["¡x3 de probabilidad de aparecer durante la lluvia!"]
+	quest.2DB5AD09C2F41A96.quest_subtitle: "¡Captura a Suicune cerca de la Torre Quemada!"
+	quest.2DB5AD09C2F41A96.title: "Suicune"
+	quest.2DCB40C7A6DD0273.quest_subtitle: "¡Aparición Rara en biomas de Badlands, Desierto, Sabana, Prado, Arboleda, Laderas Nevadas, Picos Escarpados, Picos Helados, Picos Pedregosos!"
+	quest.2DCB40C7A6DD0273.title: "Iron Treads"
+	quest.2DE259C0F3243EB7.quest_desc: [
+		"¡Derrota a Tell y Pat en batalla para obtener la Medalla &#FF85F6M&r&#8F316Bin&r&#FDFF67d&r!"
+		""
+		"¡Los poderes &#8F316BPsychic&r del dúo desafían tanto la mente como la estrategia. ¡Supera su astucia para demostrar tu fuerza mental!"
+	]
+	quest.2DE259C0F3243EB7.quest_subtitle: "¡Derrota a Tell y Pat en batalla!"
+	quest.2DE259C0F3243EB7.title: "Medalla &#FF85F6M&r&#8F316Bin&r&#FDFF67d&r (Tell y Pat)"
+	quest.2E00F71F43D7D6B8.quest_subtitle: "¡Obtén Baya Salac mediante Mutación de Bayas!"
+	quest.2ECD210FE1AE199A.quest_subtitle: "¡Encuentra cualquiera de estas Bayas y úsalas para la Mutación de Bayas!"
+	quest.2ECD210FE1AE199A.title: "Padres de la Baya Leppa"
+	quest.2ECDCAFC38B1B39D.quest_desc: [""]
+	quest.2ECDCAFC38B1B39D.quest_subtitle: "¡Craftea el Brazal Mega de Brendan!"
+	quest.2ECDCAFC38B1B39D.title: "Brazal Mega de Brendan"
+	quest.2ED47CB2DE44934C.quest_subtitle: "¡Aparición Ultra-Rara en biomas de Sabana, Meseta de Sabana, Jungla!"
+	quest.2ED47CB2DE44934C.title: "Tapu Koko"
+	quest.2F2D46FF0813472E.quest_desc: [""]
+	quest.2F2D46FF0813472E.quest_subtitle: "¡Craftea una Banda Dinamax y presiona Click Derecho para equiparla!"
+	quest.2F2D46FF0813472E.title: "Banda Dinamax"
+	quest.2F839A37AE569CB0.quest_subtitle: "¡Aparición Ultra-Rara en biomas de Río Helado, Picos Escarpados, Playa Nevada, Llanuras Nevadas!"
+	quest.2F839A37AE569CB0.title: "Chien-Pao"
+	quest.2FECCE4B4398F959.quest_desc: [""]
+	quest.2FECCE4B4398F959.quest_subtitle: "¡Derrota a Atena dentro de la Torre del Team Rocket para obtener el Catalizador de Clonación!"
+	quest.2FECCE4B4398F959.title: "Catalizador de Clonación"
+	quest.302EE1407782DA2D.quest_subtitle: "¡Aparición Ultra-Rara en biomas de Prado, Arboleda, Laderas Nevadas, Picos Escarpados, Picos Helados, Picos Pedregosos cuando está lloviendo!"
+	quest.302EE1407782DA2D.title: "Walking Wake"
+	quest.303B99B8CF539610.quest_subtitle: "¡Encuentra cualquiera de estas Bayas y úsalas para la Mutación de Bayas!"
+	quest.303B99B8CF539610.title: "Padres de la Baya Sitrus"
+	quest.30701FA179E7A9B8.quest_subtitle: "¡Aparición Rara en biomas de Badlands, Desierto, Sabana!"
+	quest.30701FA179E7A9B8.title: "Sandy Shocks"
+	quest.30968294F1D8DC44.quest_desc: [""]
+	quest.30968294F1D8DC44.quest_subtitle: "¡Craftea un PokéNav Dorado!"
+	quest.30968294F1D8DC44.title: "PokéNav Dorado"
+	quest.30A8BC03A77783FB.quest_subtitle: "¡Obtén Baya Kee mediante Mutación de Bayas!"
+	quest.30C47CEC596E11F7.quest_subtitle: "¡Recolecta Hojas de Menta de plantas de Menta que se encuentran en la naturaleza!"
+	quest.30EC943C398AD3D4.quest_subtitle: "¡Recolecta estos objetos para craftear un PokéNav!"
+	quest.30EC943C398AD3D4.title: "Objetos para Craftear PokéNav"
+	quest.30F6A0BB697E49FD.quest_desc: [
+		"&#66994B1.&r Pon el número requerido de Células y Núcleos de Zygarde en el Cubo de Zygarde."
+		""
+		"&#66994B2.&r Haz Click Derecho en la Unidad de Reensamblaje mientras sostienes el Cubo de Zygarde."
+		""
+		"&#66994B3.&r Tiempo de ensamblaje:"
+		""
+		"   - Forma 10%: 2 minutos."
+		""
+		"   - Forma 50%: 5 minutos."
+		""
+		"   - Forma Completa: 10 minutos."
+		""
+		"&#66994B4.&r Cuando la pantalla se vuelva verde, haz Click Derejo en la Unidad de Reensamblaje con cualquier Poké Ball para obtener a Zygarde."
+		""
+		"&#66994B5.&r La Forma Completa solo se activa en batalla cuando los PS de Zygarde bajan al 50% o menos."
+	]
+	quest.30F6A0BB697E49FD.title: "Zygarde"
+	quest.30F9E05BD7CB7F1B.quest_desc: [
+		"¡Derrota a Fannie en batalla para obtener la Medalla &#B57FFFR&r&#979797eli&r&#B57FFFc&r!"
+		""
+		"¡Los Pokémon &9Ghost-type&r de Fannie acechan el campo de batalla con astucia. ¡Enfrenta las sombras y demuestra tu coraje!"
+	]
+	quest.30F9E05BD7CB7F1B.quest_subtitle: "¡Derrota a Fannie en batalla!"
+	quest.30F9E05BD7CB7F1B.title: "Medalla &#B57FFFR&r&#979797eli&r&#B57FFFc&r (Fannie)"
+	quest.3137EBD2241E3768.quest_subtitle: "¡Craftea la Piedra de Alma Sombría para convertir a Lugia en su Forma Sombría!"
+	quest.319866CDE3C64773.quest_desc: [""]
+	quest.319866CDE3C64773.quest_subtitle: "¡Revive a Mewtwo usando ADN Antiguo y el Catalizador de Clonación en la Máquina de Fósiles!"
+	quest.319866CDE3C64773.title: "Mewtwo"
+	quest.31ACB00AA6935B90.quest_subtitle: "¡Invoca y captura al Legendario Groudon!"
+	quest.31ACB00AA6935B90.title: "Groudon"
+	quest.31FDA9EA436CB998.quest_subtitle: "¡Aparición Ultra-Rara en The End!"
+	quest.31FDA9EA436CB998.title: "Arceus"
+	quest.32EB64ED2BE6760A.quest_desc: [""]
+	quest.32EB64ED2BE6760A.quest_subtitle: "¡Obtén Fragmento Tera Psíquico derrotando a un Pokémon de tipo Psíquico!"
+	quest.32FB5CC9A6106BF0.quest_subtitle: "¡Encuentra la Cueva de los Deseos en el bioma de Meseta Floreciente en Hoenn!"
+	quest.32FB5CC9A6106BF0.title: "Cueva de los Deseos"
+	quest.333F585F874B36D2.quest_desc: [""]
+	quest.333F585F874B36D2.quest_subtitle: "¡Encuentra Baya Babiri en biomas de Bambú, Montaña o Taiga!"
+	quest.33414DA21AA2E0C6.quest_subtitle: "¡Aparición Ultra-Rara en bioma de Bosque Oscuro!"
+	quest.33414DA21AA2E0C6.title: "Ting-Lu"
+	quest.3342C958DD79F9DC.quest_subtitle: "¡Obtén Baya Apicot mediante Mutación de Bayas!"
+	quest.334459244F006053.quest_desc: ["¡x3 de probabilidad de aparecer durante una tormenta eléctrica!"]
+	quest.334459244F006053.quest_subtitle: "¡Captura a Raikou Shiny cerca de la Torre Quemada!"
+	quest.334459244F006053.title: "&zShiny&r Raikou"
+	quest.335402653A555691.quest_desc: [
+		"1. Haz Click Derecho en Reshiram con las Empalmadoras de ADN para cargarlas."
+		""
+		"2. Haz Click Derecho en Kyurem con las Empalmadoras cargadas para transformarlo en Kyurem Blanco."
+		""
+		"(Puedes &ndeshacer&r la fusión usando Click Derecho en Kyurem Blanco con las Empalmadoras de ADN)"
+	]
+	quest.335402653A555691.quest_subtitle: "¡Fusiona a Kyurem con Reshiram para obtener a Kyurem Blanco!"
+	quest.335402653A555691.title: "Fusión de Kyurem Blanco"
+	quest.338CAF0A4F898F95.quest_subtitle: "¡Haz Miel Máxima para preparar Sopa Máxima Dulce!"
+	quest.338CAF0A4F898F95.title: "Miel Máxima"
+	quest.3393A14A85A1E4A0.quest_subtitle: "¡Aparición Ultra-Rara en biomas de Badlands y todos los biomas de Bosque!"
+	quest.3393A14A85A1E4A0.title: "Zeraora"
+	quest.339A8CC6D311E474.quest_subtitle: "¡Aparición Rara en biomas de Picos Helados, Picos de Hielo, Llanuras Nevadas, Río Helado, Picos Escarpados, Playa Nevada, Laderas Nevadas!"
+	quest.339A8CC6D311E474.title: "Iron Bundle"
+	quest.33EDF5C423E850DA.quest_subtitle: "¡Aparición Ultra-Rara en biomas de Bosque Oscuro y The End por la noche!"
+	quest.33EDF5C423E850DA.title: "Lunala"
+	quest.33EEC20142FBF5E8.quest_desc: [
+		"¡Derrota a Rudi en batalla para obtener la Medalla &#46ABFFKnuc&r&#FF8E55kl&r&#FFD156e&r!"
+		""
+		"¡Los Pokémon &#FF050AFighting-type&r de Rudi golpean fuerte y rápido. ¡Usa tu ingenio para superarlo y reclamar la victoria!"
+	]
+	quest.33EEC20142FBF5E8.quest_subtitle: "¡Derrota a Rudi en batalla!"
+	quest.33EEC20142FBF5E8.title: "Medalla &#46ABFFKnuc&r&#FF8E55kl&r&#FFD156e&r (Rudi)"
+	quest.34144BB3D56283D4.quest_desc: [""]
+	quest.34144BB3D56283D4.quest_subtitle: "¡Encuentra Baya Kasib en biomas de Dripstone, Lush, Espeluznantes, Pantano o Taiga!"
+	quest.34830EF8CA75A8B8.quest_subtitle: "¡Aparición Ultra-Rara en biomas de Colinas Ventosas, Sabana Ventosa durante una Tormenta Eléctrica!"
+	quest.34830EF8CA75A8B8.title: "Thundurus"
+	quest.348DCA4DE302CEF8.quest_desc: ["Se usa para craftear mapas de Estructuras Legendarias."]
+	quest.348DCA4DE302CEF8.quest_subtitle: "¡Craftea un Poké Radar!"
+	quest.34ED97CB94A2C48E.quest_desc: ["¡Presiona C (o la tecla que hayas configurado para \"Mostrar Resumen\") para elegir a tu primer &#1772FFP&r&#FFC534o&r&#FFC534k&r&#FFC534é&r&#FFC534m&r&#FFC534o&r&#1772FFn&r!"]
+	quest.34ED97CB94A2C48E.quest_subtitle: "¡Elige a tu primer Pokémon!"
+	quest.34ED97CB94A2C48E.title: "Elige un Inicial"
+	quest.34FF76951665936A.quest_desc: ["¡Craftea una Aleta Dracónica, luego combínala con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un Mapa de la Ubicación de la Liga de Sinnoh!"]
+	quest.34FF76951665936A.quest_subtitle: "¡Craftea una Aleta Dracónica!"
+	quest.35693050C289BDBB.quest_subtitle: "¡Aparición Ultra-Rara en biomas de Picos Pedregosos, Picos Escarpados, Picos Helados, Laderas Nevadas cuando está lloviendo durante el día!"
+	quest.35693050C289BDBB.title: "Palkia"
+	quest.35861957E0DB31E6.quest_desc: ["¡El Catalizador de Clonación Radiante se puede encontrar en la variante rara de la Torre Rocket con el Globo Meowth!"]
+	quest.35861957E0DB31E6.quest_subtitle: "¡Revive a Mewtwo Shiny usando ADN Antiguo Radiante y el Catalizador de Clonación en la Máquina de Fósiles!"
+	quest.35861957E0DB31E6.title: "&zShiny&r Mewtwo"
+	quest.35D7BD22E3177EB9.quest_desc: [""]
+	quest.35D7BD22E3177EB9.quest_subtitle: "¡Recolecta todos los &2Objetos de Evolución&r para obtener una Master Ball!"
+	quest.35D7BD22E3177EB9.title: "¡Hay que Evolucionarlos a Todos!"
+	quest.3638994A7F17AFED.quest_desc: [
+		"¡Derrota a Adriano en batalla para obtener la Medalla &#0560FFR&r&#66A9FFain&r!"
+		""
+		"¡Los Pokémon &#66A9FFWater-type&r de Adriano fluyen con fuerza y precisión. ¡Navega las mareas de la batalla para asegurar tu victoria!"
+	]
+	quest.3638994A7F17AFED.quest_subtitle: "¡Derrota a Adriano en batalla!"
+	quest.3638994A7F17AFED.title: "Medalla &#0560FFR&r&#66A9FFain&r (Adriano)"
+	quest.3686738AFEA5C4D8.quest_subtitle: "¡Encuentra las Ruinas de Luna Henge!"
+	quest.3686738AFEA5C4D8.title: "Ruinas de Luna Henge"
+	quest.36A0DF7E5E26BF36.quest_subtitle: "¡Derrota a Ivan del Team Aqua en el Pilar Celestial para obtener la Gema Primordial!"
+	quest.36B24DE8AA40DC42.quest_subtitle: "¡Aparición Ultra-Rara en biomas de Sabana, Meseta de Sabana, The End durante el día!"
+	quest.36B24DE8AA40DC42.title: "Solgaleo"
+	quest.36EFDB701FDBBDA8.quest_desc: [""]
+	quest.36EFDB701FDBBDA8.quest_subtitle: "¡Rompe un Cristal Mega para obtener una Piedra Mega en bruto!"
+	quest.36EFDB701FDBBDA8.title: "Piedra Mega"
+	quest.370185762ECC6693.quest_subtitle: "¡Derrota a Max del Team Magma en el Pilar Celestial para obtener la Gema Desolada!"
+	quest.3702E45E52CAC978.quest_subtitle: "¡Obtén Baya Leppa mediante Mutación de Bayas!"
+	quest.371AC9855026DC52.quest_desc: [
+		"¡Derrota a Walter en batalla para obtener la Medalla &#5EFFD1Dyn&r&#FFDE43amo&r!"
+		""
+		"¡Los Pokémon &#FFD861Electric-type&r de Walter golpean con velocidad impactante. ¡Mantente alerta y golpea en el momento adecuado!"
+	]
+	quest.371AC9855026DC52.quest_subtitle: "¡Derrota a Walter en batalla!"
+	quest.371AC9855026DC52.title: "Medalla &#5EFFD1Dyn&r&#FFDE43amo&r (Walter)"
+	quest.372621CC96F62BC8.quest_desc: ["Haz Click Derecho en Hoopa con la Botella Prisión para cambiar entre sus formas Confinada y Desatada."]
+	quest.372621CC96F62BC8.quest_subtitle: "¡Encuentra la Botella Prisión en una Pirámide del Desierto usando un cepillo en Arena o Grava Sospechosa!"
+	quest.372E0C9F6FA9F616.quest_desc: ["¡Se usa para almacenar, sacar y organizar tus Pokémon cuando tu equipo está lleno!"]
+	quest.372E0C9F6FA9F616.quest_subtitle: "¡Craftea una PC!"
+	quest.372E0C9F6FA9F616.title: "PC"
+	quest.372FB6769B427C4F.quest_subtitle: "¡Encuentra la Orbe Roja escondida dentro del Volcán para liberar a Groudon Primigenio!"
+	quest.3735B0EF06CACBA5.quest_subtitle: "¡Evoluciona a Eevee usando una Piedra Fuego!"
+	quest.3735B0EF06CACBA5.title: "Flareon"
+	quest.37C314264039C307.quest_desc: [
+		"¡Derrota a Bruno en batalla para avanzar en el Alto Mando de Johto!"
+		""
+		"La fuerza de Bruno está forjada en una disciplina implacable. ¡Enfrenta a sus &#FF050AFighting-types&r de frente y demuestra que la determinación puede golpear más fuerte que cualquier puño!"
+	]
+	quest.37C314264039C307.quest_subtitle: "¡Derrota a Bruno en batalla!"
+	quest.37C314264039C307.title: "Tercer Miembro del Alto Mando de Johto"
+	quest.382C44153E94B2B3.quest_desc: [""]
+	quest.382C44153E94B2B3.quest_subtitle: "¡Revive a Tyrunt usando &#AFB8FFJaw Fossil&r en la Máquina de Restauración!"
+	quest.382C44153E94B2B3.title: "Revive a Tyrunt"
+	quest.3892A3835F8A5B21.quest_subtitle: "¡Obtén Baya Watmel mediante Mutación de Bayas!"
+	quest.38A5DC525C3E058B.quest_subtitle: "¡Encuentra un Megaroide entre los niveles Y de -20 a -32!"
+	quest.38A5DC525C3E058B.title: "Megaroide"
+	quest.38EA125092BA648A.quest_subtitle: "¡Busca la Matriz Sintética en la Torre de Radio!"
+	quest.38EA125092BA648A.title: "Matriz Sintética"
+	quest.3914EBF6677C4087.quest_desc: [
+		"¡Derrota a Agatha en batalla para avanzar en el Alto Mando de Kanto!"
+		""
+		"Agatha comanda sombras más antiguas que el tiempo. ¡Enfrenta sus pruebas &9Ghostly&r y demuestra que el coraje es la única luz que nunca se desvanece en la oscuridad!"
+	]
+	quest.3914EBF6677C4087.quest_subtitle: "¡Derrota a Agatha en batalla!"
+	quest.3914EBF6677C4087.title: "Tercer Miembro del Alto Mando de Kanto"
+	quest.39541AEF900E4E67.quest_desc: ["Colócalo en la ranura de objeto sostenido de Genesect para cambiar su Destello Tecno a tipo &bIce&r."]
+	quest.39541AEF900E4E67.quest_subtitle: "¡Craftea el Chill Drive!"
+	quest.3988D3D04D4D8C1C.quest_subtitle: "¡Craftea Empalmadoras de ADN para fusionar a Kyurem con Zekrom o Reshiram!"
+	quest.3988D3D04D4D8C1C.title: "Empalmadoras de ADN"
+	quest.3990C767657CBBB2.quest_subtitle: "¡Aparición Ultra-Rara en todos los biomas de Bosque!"
+	quest.3990C767657CBBB2.title: "Zamazenta"
+	quest.399FE206D33FF43C.quest_subtitle: "¡Aparición Ultra-Rara en todos los biomas de Taiga!"
+	quest.399FE206D33FF43C.title: "Magearna"
+	quest.39B1CF061B735BA7.quest_desc: [
+		"¡Derrota a Jasmine en batalla para obtener la Medalla M&#7FA6FFinera&rl!"
+		""
+		"¡Los &#565D70Steel-types&r de Jasmine brillan con fuerza silenciosa y defensa inquebrantable. ¡Rompe su resolución de hierro con coraje y muestra que incluso el metal puede doblarse ante un verdadero corazón!"
+	]
+	quest.39B1CF061B735BA7.quest_subtitle: "¡Derrota a Jasmine en batalla!"
+	quest.39B1CF061B735BA7.title: "Medalla M&#7FA6FFinera&rl (Jasmine)"
+	quest.39C0487D95E8D001.quest_desc: ["¡Craftea una Pala de Acero, luego combínala con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un Mapa de la Ubicación del Gimnasio de Ferruccio!"]
+	quest.39C0487D95E8D001.quest_subtitle: "¡Craftea una Pala de Acero!"
+	quest.39CA3E8FE27D5EB3.quest_subtitle: "¡Aparición Rara en bioma del Desierto por la noche!"
+	quest.39CA3E8FE27D5EB3.title: "Iron Hands"
+	quest.3A3EF6A3704F2057.quest_desc: [""]
+	quest.3A3EF6A3704F2057.quest_subtitle: "¡Usa 50 Fragmentos Tera para cambiar el Tipo Tera de un Pokémon!"
+	quest.3A3EF6A3704F2057.title: "Cambiar Tipo Tera"
+	quest.3A53AFD2DDCA465C.quest_subtitle: "¡Obtén Baya Petaya mediante Mutación de Bayas!"
+	quest.3A5DDBE47841AD25.quest_desc: [""]
+	quest.3A5DDBE47841AD25.quest_subtitle: "¡Encuentra Champiñón Máximo en Cuevas Lush!"
+	quest.3A5DDBE47841AD25.title: "Champiñón Máximo"
+	quest.3AABAE3F1725ED6A.quest_desc: [""]
+	quest.3AABAE3F1725ED6A.quest_subtitle: "¡Obtén Fragmento Tera Lucha derrotando a un Pokémon de tipo Lucha!"
+	quest.3AD8315E4A9E02DA.quest_subtitle: "¡Invoca y captura al Legendario Articuno Shiny!"
+	quest.3AD8315E4A9E02DA.title: "&zShiny&r Articuno"
+	quest.3ADC0E6772867AE0.quest_desc: [
+		"¡Derrota a Ester en batalla para avanzar en el Alto Mando de Hoenn!"
+		""
+		"¡Los Pokémon &9Ghost&r de Ester son esquivos y engañosos. ¡Mantente concentrado y anticipa sus movimientos para reclamar la victoria!"
+	]
+	quest.3ADC0E6772867AE0.quest_subtitle: "¡Derrota a Ester en batalla!"
+	quest.3ADC0E6772867AE0.title: "Segundo Miembro del Alto Mando de Hoenn"
+	quest.3B2DBFFAFC4D3E0C.quest_subtitle: "¡Planta Semillas de Frijol y cosecha Frijoles!"
+	quest.3B9D8B88C5831C97.quest_desc: ["¡Craftea un Anillo de Jefe, luego combínalo con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un Mapa de la Ubicación del Gimnasio de Giovanni!"]
+	quest.3B9D8B88C5831C97.quest_subtitle: "¡Craftea un Anillo de Jefe!"
+	quest.3BDDD63911C262AB.quest_desc: ["Colócalo en la ranura de objeto sostenido de Genesect para cambiar su Destello Tecno a tipo &cFire&r."]
+	quest.3BDDD63911C262AB.quest_subtitle: "¡Craftea el Burn Drive!"
+	quest.3BDFE1B5955FCF42.quest_subtitle: "¡Obtén el Chip Localizador como recompensa de las Bóvedas Ominosas en las Cámaras de Prueba o en Cofres de Botín en Ciudades del End o Bastiones del Nether!"
+	quest.3C38E3482344D27A.quest_desc: [""]
+	quest.3C38E3482344D27A.quest_subtitle: "¡Revive a Aerodactyl usando &#FF8920Old Amber&r en la Máquina de Restauración!"
+	quest.3C38E3482344D27A.title: "Revive a Aerodactyl"
+	quest.3C5CFFEFA814D04D.quest_desc: [""]
+	quest.3C5CFFEFA814D04D.quest_subtitle: "¡Revive a Dracozolt usando &6Fosslized Bird&r y &#A0FF4AFosslized Drake&r en la Máquina de Restauración!"
+	quest.3C5CFFEFA814D04D.title: "Revive a Dracozolt"
+	quest.3CBC785359409B0B.quest_desc: [
+		"Colócalo en la ranura de objeto sostenido de Arceus para cambiar su tipo a &#565D70Steel&r."
+		""
+		"Una vez removido, volverá a ser de tipo Normal."
+	]
+	quest.3CBC785359409B0B.quest_subtitle: "¡Se encuentra en Minas, Ciudades Antiguas, Cofres Aleatorios o Torres/Estructuras!"
+	quest.3D12FE3FB19938AE.quest_subtitle: "¡Haz un Cebo Personalizado en una Olla de Fogata!"
+	quest.3D12FE3FB19938AE.title: "Cebo Personalizado"
+	quest.3D18C1AE2B0B18DF.quest_subtitle: "¡Encuentra el Templo del Mar en el bioma de Océano Frío Profundo en Hoenn!"
+	quest.3D18C1AE2B0B18DF.title: "Templo del Mar"
+	quest.3D1F9AC747146ACD.quest_desc: [""]
+	quest.3D1F9AC747146ACD.quest_subtitle: "¡Revive a Kabuto usando &#FF9F4ADome Fossil&r en la Máquina de Restauración!"
+	quest.3D1F9AC747146ACD.title: "Revive a Kabuto"
+	quest.3D2093FE7CC91D7F.quest_desc: [""]
+	quest.3D2093FE7CC91D7F.quest_subtitle: "¡Encuentra Baya Chesto en biomas de Bosque!"
+	quest.3D7A81D94BF8F839.quest_subtitle: "¡Invoca y captura a Jirachi!"
+	quest.3D7A81D94BF8F839.title: "Jirachi"
+	quest.3E2361944AE27CD8.quest_subtitle: "¡Aparición Rara en biomas de Sabana, Meseta de Sabana, Badlands, Desierto!"
+	quest.3E2361944AE27CD8.title: "Great Tusk"
+	quest.3E6E1E380560209B.quest_desc: [""]
+	quest.3E6E1E380560209B.quest_subtitle: "¡Revive a Lileep usando &#DFFF57Root Fossil&r en la Máquina de Restauración!"
+	quest.3E6E1E380560209B.title: "Revive a Lileep"
+	quest.3E87F3E2327574AA.quest_desc: [""]
+	quest.3E87F3E2327574AA.quest_subtitle: "¡Encuentra Baya Occa en biomas de Jungla, Arenosos, Térmicos o Volcánicos!"
+	quest.3E8F71EBCC332087.quest_desc: [""]
+	quest.3E8F71EBCC332087.quest_subtitle: "¡Recolecta todas las &#FF050FPoké&r Balls para obtener una Master Ball!"
+	quest.3E8F71EBCC332087.title: "¡Tienes Pelotas, Chico!"
+	quest.3E919DDD395ECAD3.quest_subtitle: "¡Encuentra la Torre de Zapdos en el bioma de Costa Pedregosa en Kanto!"
+	quest.3E919DDD395ECAD3.title: "Torre de Zapdos"
+	quest.3EA045F31152B159.quest_desc: [
+		"¡Derrota a Pedro en batalla para obtener la Medalla &#583011C&ro&#583011a&rl!"
+		""
+		"¡Los Pokémon &#FFC8A9Rock-type&r de Pedro son tan sólidos como los picos mismos. ¡Rompe sus defensas con estrategia y demuestra tu fuerza!"
+	]
+	quest.3EA045F31152B159.quest_subtitle: "¡Derrota a Pedro en batalla!"
+	quest.3EA045F31152B159.title: "Medalla &#583011C&ro&#583011a&rl (Pedro)"
+	quest.3EA22637BA8D419F.quest_subtitle: "¡Obtén Baya Durin mediante Mutación de Bayas!"
+	quest.3ECCCDF9B5D6E550.quest_subtitle: "¡Aparición Ultra-Rara en The End!"
+	quest.3ECCCDF9B5D6E550.title: "Cosmog"
+	quest.3ED45E727496B99E.quest_subtitle: "¡Llega al End y una sorpresa te esperará cerca del portal!"
+	quest.3F1738FC061C4D93.title: "Evoluciona a Greninja"
+	quest.3F3D6090AC478ADF.quest_desc: [""]
+	quest.3F3D6090AC478ADF.quest_subtitle: "¡Encuentra Baya Rindo en biomas de Jungla, Templados o Lush!"
+	quest.3F8751801E83C84F.quest_desc: [
+		"Colócalo en la ranura de objeto sostenido de Arceus para cambiar su tipo a &#8F316BPsychic&r."
+		""
+		"Una vez removido, volverá a ser de tipo Normal."
+	]
+	quest.3F8751801E83C84F.quest_subtitle: "¡Se encuentra en Minas, Ciudades Antiguas, Cofres Aleatorios o Torres/Estructuras!"
+	quest.3F8ED7008A06D835.quest_subtitle: "¡Craftea un Cepillo para comenzar a buscar Fósiles!"
+	quest.3FC42A252443B85B.quest_subtitle: "¡Invoca y captura al Legendario Rayquaza Shiny!"
+	quest.3FC42A252443B85B.title: "Shiny Rayquaza"
+	quest.3FECD45A6A5760AC.quest_subtitle: "¡Recolecta 50 Fragmentos Tera de cualquier tipo!"
+	quest.3FECD45A6A5760Ac.title: "50 Fragmentos Tera"
+	quest.40A113596F2AF8A9.quest_desc: [
+		"Colócalo en la ranura de objeto sostenido de Arceus para cambiar su tipo a &4Fighting&r."
+		""
+		"Una vez removido, volverá a ser de tipo Normal."
+	]
+	quest.40A113596F2AF8A9.quest_subtitle: "¡Se encuentra en Minas, Ciudades Antiguas, Cofres Aleatorios o Torres/Estructuras!"
+	quest.41101779BA40981A.quest_subtitle: "¡Recolecta Hojas de Menta de plantas de Menta que se encuentran en la naturaleza!"
+	quest.412EC842AB9BEB38.quest_subtitle: "¡Aparición Rara en bioma de Bosque Oscuro por la noche!"
+	quest.412EC842AB9BEB38.title: "Iron Boulder"
+	quest.4160EE7C1D79584B.quest_subtitle: "¡Encuentra el Cementerio de la Corona en el Taiga de Pinos Antiguos!"
+	quest.4160EE7C1D79584B.title: "Cementerio de la Corona"
+	quest.41655B1667C9F2DD.quest_subtitle: "¡Obtén Baya Figy mediante Mutación de Bayas!"
+	quest.41E636911F1E38A9.quest_desc: ["¡Craftea un Radar de Jinete Glacial Calyrex, luego combínalo con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un mapa de la ubicación de la Aguja de la Corona!"]
+	quest.41E636911F1E38A9.quest_subtitle: "¡Craftea un Radar de Jinete Glacial Calyrex!"
+	quest.422AB5AF7E0973A9.quest_desc: ["¡Craftea un Radar del Dúo Eón, luego combínalo con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un mapa de la ubicación del Jardín Secreto!"]
+	quest.422AB5AF7E0973A9.quest_subtitle: "¡Craftea un Radar del Dúo Eón!"
+	quest.4248FFB81408706C.quest_desc: [
+		"¡Felicidades por vencer al Campeón de Kanto!"
+		""
+		"Tu próximo desafío son los Gimnasios de Johto. Derrota a los 8 Líderes y recolecta sus Medallas."
+		""
+		"Por favor, reinicia tu mundo después de vencer a Azul para que comiencen a generarse los Gimnasios de &#106CFFJohto&r."
+		"(¡Lo siento, así funciona el modpack!)"
+		""
+		"&#106CFFMapas de Gimnasios y Liga&r :"
+		"[ { \"text\": \"¡Haz Clic Aquí!\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"5DA3EBD97480D3C4\" } } ]"
+	]
+	quest.4248FFB81408706C.quest_subtitle: "¡Encuentra el primer Gimnasio de Johto y comienza a recolectar Medallas!"
+	quest.4248FFB81408706C.title: "Gimnasios de Johto"
+	quest.42554D80C823C7FE.quest_desc: [
+		"1. Haz Click Derecho en tu Greninja mientras sostienes la Gorra de Ash."
+		""
+		"2. En batalla: ¡Greninja se transformará después de derrotar a un Pokémon!"
+	]
+	quest.42554D80C823C7FE.quest_subtitle: "¡Obtén a Greninja Ash!"
+	quest.42554D80C823C7FE.title: "Greninja Ash"
+	quest.428065F9206DA3E9.title: "¡Intercambia 100 Monedas por 100 PokéDólares!"
+	quest.429743D39B484A9D.quest_subtitle: "¡Aparición Ultra-Rara en todos los biomas de Océano!"
+	quest.429743D39B484A9D.title: "Manaphy"
+	quest.42D1FF7788C331F6.quest_desc: [""]
+	quest.42D1FF7788C331F6.quest_subtitle: "¡Revive a Tirtouga usando &#8385FFCover Fossil&r en la Máquina de Restauración!"
+	quest.42D1FF7788C331F6.title: "Revive a Tirtouga"
+	quest.42DBF92696D438AE.quest_desc: [
+		"Colócalo en la ranura de objeto sostenido de Arceus para cambiar su tipo a &#FFC961Electric&r."
+		""
+		"Una vez removido, volverá a ser de tipo Normal."
+	]
+	quest.42DBF92696D438AE.quest_subtitle: "¡Se encuentra en Minas, Ciudades Antiguas, Cofres Aleatorios o Torres/Estructuras!"
+	quest.42F08207FC9BA20F.quest_subtitle: "¡Excava todos los Cristales de Magma escondidos dentro del Volcán y craftea un Núcleo Terrestre para invocar a Groudon!"
+	quest.42F2A7BB476EB34E.quest_desc: [
+		"¡Derrota a Aaron en batalla para avanzar en el Alto Mando de Sinnoh!"
+		""
+		"¡Los Pokémon &#719D4BBug&r de Aaron golpean rápido y abruman con presión implacable. ¡Enfrenta su enjambre con concentración y supera su desafío!"
+	]
+	quest.42F2A7BB476EB34E.quest_subtitle: "¡Derrota a Aaron en batalla!"
+	quest.42F2A7BB476EB34E.title: "Primer Miembro del Alto Mando de Sinnoh"
+	quest.42F5F26E94AF2E70.title: "¡Intercambia 10 Monedas por 100 PokéDólares!"
+	quest.430BED5C1DBABF11.quest_desc: [
+		"¡Derrota a Lance en batalla para reclamar el título de \"&#034DFFMaestro de&r&#FFC260 las&r &#034DFFDos Regiones&r\"!"
+		""
+		"¡Lance comanda los cielos con el poder de los &#0337FFDragons&r y el alma de un héroe. ¡Enfrenta su poder elevado sin miedo y conviértete en la nueva leyenda de Johto!"
+		""
+		"&#106CFFMapas de Gimnasios y Liga&r :"
+		"[ { \"text\": \"¡Haz Clic Aquí!\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"5DA3EBD97480D3C4\" } } ]"
+	]
+	quest.430BED5C1DBABF11.quest_subtitle: "¡Derrota a Lance en batalla!"
+	quest.430BED5C1DBABF11.title: "&#034DFFCamp&r&#FFC260eón&r &#034DFFLance&r"
+	quest.433BB294AA1FF468.quest_desc: [
+		"Colócalo en la ranura de objeto sostenido de Silvally para cambiar su tipo a &#B25AFFPoison&r."
+		""
+		"Una vez removido, volverá a ser de tipo Normal."
+	]
+	quest.433BB294AA1FF468.quest_subtitle: "¡Botín aleatorio de Bóvedas de Prueba Ominosas, obtén Llaves de Prueba Ominosa derrotando al jefe de la torre del Team Rocket!"
+	quest.4341B175E0DE3908.title: "¡Compra una Master Ball!"
+	quest.43505B1CAEBCDC82.quest_desc: [
+		"Colócalo en la ranura de objeto sostenido de Silvally para cambiar su tipo a &#3BA545Grass&r."
+		""
+		"Una vez removido, volverá a ser de tipo Normal."
+	]
+	quest.43505B1CAEBCDC82.quest_subtitle: "¡Botín aleatorio de Bóvedas de Prueba Ominosas, obtén Llaves de Prueba Ominosa derrotando al jefe de la torre del Team Rocket!"
+	quest.439031E526E3FF10.quest_desc: [""]
+	quest.439031E526E3FF10.quest_subtitle: "¡Encuentra Baya Persim en cualquier Bioma!"
+	quest.43CD16A376EBA017.quest_desc: [
+		"¡Derrota a Pino en batalla para avanzar en el Alto Mando de Johto!"
+		""
+		"¡Los &#8F316BPsychic-types&r de Pino retuercen la realidad y la percepción por igual. ¡Mantén tu mente clara, ve a través de sus ilusiones y demuestra que el verdadero poder proviene de una concentración inquebrantable!"
+	]
+	quest.43CD16A376EBA017.quest_subtitle: "¡Derrota a Pino en batalla!"
+	quest.43CD16A376EBA017.title: "Primer Miembro del Alto Mando de Johto"
+	quest.43ED5448C5EE38D9.quest_desc: ["¡Craftea una Tarjeta de Tienda, luego combínala con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un Mapa de la Ubicación del Almacén Departamental!"]
+	quest.43ED5448C5EE38D9.quest_subtitle: "¡Craftea una Tarjeta de Tienda!"
+	quest.4415A9D186D4FDEB.quest_desc: [
+		"- La Forma 10% necesita 9 Células de Zygarde."
+		""
+		"- La Forma 50% necesita 49 Células de Zygarde."
+		""
+		"- La Forma Completa necesita 95 Células de Zygarde."
+	]
+	quest.4415A9D186D4FDEB.quest_subtitle: "¡Encuentra Células de Zygarde en el Bosque de los Deseos, Sitio Arqueológico en cofres!"
+	quest.44736382F275CD3C.quest_subtitle: "¡Encuentra las Ruinas de Luna Henge!"
+	quest.44736382F275CD3C.title: "Ruinas de Sol Henge"
+	quest.44756E38D55AFF0B.quest_desc: [""]
+	quest.44756E38D55AFF0B.quest_subtitle: "¡Aparición Ultra-Rara en biomas de Jungla, todos los biomas de Río excepto Río Helado, Pantano, Manglar Pantanoso. ¡También pescando o sumergido!"
+	quest.44756E38D55AFF0B.title: "Froakie"
+	quest.44AF0215FB0C67B4.quest_desc: [
+		"Colócalo en la ranura de objeto sostenido de Palkia para cambiar a Palkia a su Forma Origen."
+		""
+		"Una vez removido, volverá a su forma normal."
+	]
+	quest.44AF0215FB0C67B4.quest_subtitle: "¡Encuentra el Cristal Revelador en unas Ruinas Oceánicas Cálidas usando un cepillo en Arena o Grava Sospechosa!"
+	quest.44FD24EC72184047.quest_desc: [""]
+	quest.44FD24EC72184047.quest_subtitle: "¡Craftea los Guantes de Korrian!"
+	quest.44FD24EC72184047.title: "Guantes de Korrian"
+	quest.45520BABAFFF5E83.quest_desc: [
+		"¡Derrota a Misty en batalla para obtener la medalla &#6197FFCascade&r!"
+		""
+		"Misty comanda las mareas con calma y precisión. ¡Adáptate como el &#66A9FFWater — Fluye&r alrededor de sus defensas y golpea cuando la corriente esté a tu favor!"
+	]
+	quest.45520BABAFFF5E83.quest_subtitle: "¡Derrota a Misty en batalla!"
+	quest.45520BABAFFF5E83.title: "Medalla &#6197FFCascade&r (Misty)"
+	quest.458240AFB97A8A45.quest_subtitle: "¡Craftea una Plantilla de Herrería de MT!"
+	quest.458240AFB97A8A45.title: "Plantilla de Herrería de MT"
+	quest.45834ACBBC0E0FD9.quest_subtitle: "¡Recolecta Semillas de Menta cosechando plantas de Menta!"
+	quest.45B2CEABBB6F843C.quest_subtitle: "¡Aparición Rara en biomas de Prado, Arboleda, Laderas Nevadas, Picos Escarpados, Picos Helados, Picos Pedregosos por la noche!"
+	quest.45B2CEABBB6F843C.title: "Iron Jugulis"
+	quest.461EF03301508A00.quest_subtitle: "¡Obtén Baya Eggant mediante Mutación de Bayas!"
+	quest.463E582C12C27986.quest_desc: ["Cerca de: Bloque de Redstone, Repeater, Antorcha de Redstone, Detector de Luz Diurna, Comparador, Mineral de Redstone, Lámpara de Redstone, Pararrayos, PC, Monitor, Máquina de Curación, Tanque de Restauración, Analizador de Fósiles."]
+	quest.463E582C12C27986.quest_subtitle: "¡Aparición Común en todos los biomas del Overworld!"
+	quest.463E582C12C27986.title: "Rotom"
+	quest.464EDB98C6B02B41.quest_desc: [""]
+	quest.464EDB98C6B02B41.quest_subtitle: "¡Encuentra el Templo del Origen (Templo de Mew) en el bioma de Jungla en Kanto!"
+	quest.464EDB98C6B02B41.title: "Templo del Origen"
+	quest.468A24666355269F.quest_subtitle: "¡Obtén Baya Pamtre mediante Mutación de Bayas!"
+	quest.46AF61850A606112.quest_subtitle: "¡Aparición Poco Común en todos los biomas del Overworld excepto biomas de Océano!"
+	quest.46AF61850A606112.title: "Eevee"
+	quest.470121EB4578767A.quest_desc: ["¡El Mineral de Roca se encuentra en biomas de Badlands, Wooded Badlands o Eroded Badlands entre las alturas 0 y 64!"]
+	quest.470121EB4578767A.quest_subtitle: "¡Mineraliza Reliquia Guijarro del Mineral de Roca!"
+	quest.475FBD9533C051A1.quest_subtitle: "¡Encuentra cualquiera de estas Bayas y úsalas para la Mutación de Bayas!"
+	quest.475FBD9533C051A1.title: "¡Padres de la Baya Eggant!"
+	quest.47919B89016A46AE.quest_subtitle: "¡Recolecta Semillas de Menta cosechando plantas de Menta!"
+	quest.4794402E0455A8F5.quest_desc: [""]
+	quest.4794402E0455A8F5.quest_subtitle: "¡Obtén Fragmento Tera Normal derrotando a un Pokémon de tipo Normal!"
+	quest.47F40A14BF09BD12.quest_subtitle: "¡Invoca y captura al Legendario Lugia!"
+	quest.47F40A14BF09BD12.title: "Lugia"
+	quest.4846731695C684D6.quest_subtitle: "¡Aparición Ultra-Rara en bioma de Deltas de Basalto!"
+	quest.4846731695C684D6.title: "Chi-Yu"
+	quest.4858F655261CE9C9.quest_subtitle: "¡Aparición Ultra-Rara en todos los biomas de Bosque!"
+	quest.4858F655261CE9C9.title: "Zacian"
+	quest.4874494DF630F862.quest_desc: [
+		"1. Haz Click Derecho en Spectrier con las Riendas de la Unidad para cargarlas."
+		""
+		"2. Haz Click Derecho en Calyrex con las Riendas cargadas para transformarlo en Jinete Sombrío Calyrex."
+		""
+		"(Puedes &ndeshacer&r la fusión usando Click Derecho en Jinete Sombrío Calyrex con las Riendas de la Unidad)"
+	]
+	quest.4874494DF630F862.quest_subtitle: "¡Fusiona a Calyrex con Spectrier para obtener a Jinete Sombrío Calyrex!"
+	quest.4874494DF630F862.title: "Fusión de Jinete Sombrío Calyrex"
+	quest.48754C845085257D.quest_desc: [""]
+	quest.48754C845085257D.quest_subtitle: "¡Rompe Mineral de Piedra Angular para obtener una Piedra Angular!"
+	quest.48754C845085257D.title: "Piedra Angular"
+	quest.4876B97D80390646.quest_desc: ["¡Craftea un Radar de Jinete Sombrío Calyrex, luego combínalo con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un mapa de la ubicación del Cementerio de la Corona!"]
+	quest.4876B97D80390646.quest_subtitle: "¡Craftea un Radar de Jinete Sombrío Calyrex!"
+	quest.488F1229085CD951.quest_desc: [
+		"Colócalo en la ranura de objeto sostenido de Ogerpon para cambiar a Ogerpon a su Forma Manantial."
+		""
+		"Una vez removido, volverá a su forma normal."
+	]
+	quest.488F1229085CD951.quest_subtitle: "¡Encuentra la Máscara Manantial en la Torre Gimmi Helada usando un cepillo en Arena o Grava Sospechosa!"
+	quest.48B2DFD9162C3F5C.quest_subtitle: "¡Invoca y captura al Legendario Latias Shiny!"
+	quest.48B2DFD9162C3F5C.title: "&zShiny&r Latias"
+	quest.491447D80DE3F5A7.quest_desc: [
+		"- La Forma 10% necesita 1 Núcleo de Zygarde."
+		""
+		"- La Forma 50% necesita 1 Núcleo de Zygarde."
+		""
+		"- La Forma Completa necesita 5 Núcleos de Zygarde."
+	]
+	quest.491447D80DE3F5A7.quest_subtitle: "¡Encuentra Núcleos de Zygarde en las Ruinas del Calabozo Musgoso, Ruinas del Arco Desmoronado usando un cepillo en Arena o Grava Sospechosa!"
+	quest.49B0732D27567A51.quest_desc: [""]
+	quest.49B0732D27567A51.quest_subtitle: "¡Encuentra Baya Chople en biomas de Montaña, Bambú o Taiga!"
+	quest.4A4AD38C0AACA676.quest_desc: [""]
+	quest.4A4AD38C0AACA676.quest_subtitle: "¡Revive a Dracovish usando &#A0FF4AFosslized Drake&r y &#3AA5FFFosslized Fish&r en la Máquina de Restauración!"
+	quest.4A4AD38C0AACA676.title: "Revive a Dracovish"
+	quest.4A545C169A6AC333.quest_subtitle: "¡Invoca y captura al Legendario Groudon Shiny!"
+	quest.4A545C169A6AC333.title: "&zShiny&r Groudon"
+	quest.4A75D2279DAFF7EF.quest_desc: [""]
+	quest.4A75D2279DAFF7EF.quest_subtitle: "¡Encuentra Baya Wepear en biomas de Llanuras!"
+	quest.4AA3DF8563E733D1.quest_subtitle: "¡Obtén el Ala Arcoíris derrotando al Sabio Anciano en la Torre Quemada para invocar a Ho-Oh!"
+	quest.4ACB92DE9BA0BF8B.quest_desc: ["¡Craftea una Caña de Agua, luego combínala con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un Mapa de la Ubicación del Gimnasio de Adriano!"]
+	quest.4ACB92DE9BA0BF8B.quest_subtitle: "¡Craftea una Caña de Agua!"
+	quest.4AD1F4687AFB7236.quest_subtitle: "¡Aparición Ultra-Rara en todos los biomas de Río, biomas de Jungla!"
+	quest.4AD1F4687AFB7236.title: "Tapu Bulu"
+	quest.4AE01A2E82B1DA29.quest_desc: ["¡Craftea un Tomo de Roca, luego combínalo con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un Mapa de la Ubicación del Gimnasio de Petra!"]
+	quest.4AE01A2E82B1DA29.quest_subtitle: "¡Craftea un Tomo de Roca!"
+	quest.4B065CE217D80FA3.quest_subtitle: "¡Aparición Ultra-Rara en bioma de Playa!"
+	quest.4B065CE217D80FA3.title: "Koraidon"
+	quest.4B306C1AD156A0F1.quest_desc: [""]
+	quest.4B306C1AD156A0F1.quest_subtitle: "¡Craftea cualquier Mesa de Cartografía regional!"
+	quest.4B306C1AD156A0F1.title: "Mesas de Cartografía del Overworld"
+	quest.4B46D4DCDE85A946.quest_subtitle: "¡Encuentra Granos Sustanciosos en biomas de Pantano creciendo en el agua!"
+	quest.4B61EF60B5526554.quest_desc: [""]
+	quest.4B61EF60B5526554.quest_subtitle: "¡Obtén Fragmento Tera Bicho derrotando a un Pokémon de tipo Bicho!"
+	quest.4B84DE7B507CFC4C.quest_subtitle: "¡Aparición Ultra-Rara bajo el Árbol Dyna durante la noche!"
+	quest.4B84DE7B507CFC4C.title: "Articuno de Galar"
+	quest.4B85674247ECBD95.quest_subtitle: "¡Aparición Ultra-Rara en biomas de Sabana, Meseta de Sabana!"
+	quest.4B85674247ECBD95.title: "Terrakion"
+	quest.4B9985FE32E37675.quest_subtitle: "¡Craftea las Riendas de la Unidad para fusionar a Calyrex con Spectrier o Glastrier!"
+	quest.4B9985FE32E37675.title: "Riendas de la Unidad"
+	quest.4BA05B905DCF0450.quest_desc: [
+		"¡Derrota a Drake en batalla para llegar al Campeón de Hoenn!"
+		""
+		"¡Los Pokémon &#0337FFDragon&r de Drake son poderosos y feroces. ¡Solo una planificación cuidadosa y tácticas fuertes pueden derrotarlos!"
+	]
+	quest.4BA05B905DCF0450.quest_subtitle: "¡Derrota a Drake en batalla!"
+	quest.4BA05B905DCF0450.title: "Cuarto Miembro del Alto Mando de Hoenn"
+	quest.4BCD0D4DE8D80C71.quest_subtitle: "¡Usar Tijeras en un Slowpoke hará que suelte una Cola Sabrosa, cortando su cola en el proceso!"
+	quest.4C2DFB9312C60300.quest_desc: [
+		"¡Derrota a Chiara en batalla para obtener la Medalla P&#FFCC5Dlai&rn!"
+		""
+		"¡No te dejes engañar por su encanto — los &#A3A1A5Normal-types&r de Chiara tienen un golpe emocional! ¡Mantén la calma, supera las lágrimas y demuestra que la verdadera fuerza proviene de la compostura!"
+	]
+	quest.4C2DFB9312C60300.quest_subtitle: "¡Derrota a Chiara en batalla!"
+	quest.4C2DFB9312C60300.title: "Medalla P&#FFCC5Dlai&rn (Chiara)"
+	quest.4C4C4003E821CDBB.quest_subtitle: "¡Obtén Baya Pomeg mediante Mutación de Bayas!"
+	quest.4C9C15098404C778.quest_desc: ["¡Craftea una Medicina Secreta, luego combínala con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un Mapa de la Ubicación del Gimnasio de Jasmine!"]
+	quest.4C9C15098404C778.quest_subtitle: "¡Craftea una Medicina Secreta!"
+	quest.4D1460A49AC68F57.quest_subtitle: "¡Obtén Baya Grepa mediante Mutación de Bayas!"
+	quest.4D7D49B848BC8A1D.quest_subtitle: "¡Craftea un Núcleo Oceánico para invocar a Kyogre!"
+	quest.4E39214A94701EEF.quest_subtitle: "¡Recolecta Bayas Apricorn y Brotes de Apricorn de los árboles Apricorn que se encuentran en la naturaleza!"
+	quest.4EB0F4E451270A2A.quest_subtitle: "¡Craftea un Omni Anillo para poder usar cualquier Gimmick de Enfrentamiento Mega!"
+	quest.4EB0F4E451270A2A.title: "Omni Anillo"
+	quest.4EE8ADFEC5D4036F.quest_desc: ["¡Craftea un Radar de Registeel, luego combínalo con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un mapa de la ubicación del Templo de Registeel!"]
+	quest.4EE8ADFEC5D4036F.quest_subtitle: "¡Craftea un Radar de Registeel!"
+	quest.4F1069C7BBDD436D.quest_subtitle: "¡Obtén Baya Aguav mediante Mutación de Bayas!"
+	quest.4F8B993E55749CC1.quest_desc: [""]
+	quest.4F8B993E55749CC1.quest_subtitle: "¡Usa cualquier Pokéball para capturar a tu primer Pokémon!"
+	quest.4F8B993E55749CC1.title: "Tu Primera Captura"
+	quest.4F906D5B0C3695B4.quest_subtitle: "¡Aparición Ultra-Rara en todos los biomas de Bosque!"
+	quest.4F906D5B0C3695B4.title: "Enamorus"
+	quest.4FBDE77BB66E5380.quest_desc: ["¡Craftea un Conector Eléctrico, luego combínalo con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un Mapa de la Ubicación del Gimnasio de Walter!"]
+	quest.4FBDE77BB66E5380.quest_subtitle: "¡Craftea un Conector Eléctrico!"
+	quest.4FDD467AF4AC2154.title: "¡Intercambia 3 Diamantes por 1 Moneda!"
+	quest.500DF1D5DE83C619.quest_desc: ["¡Craftea un Radar de Mega Rayquaza, luego combínalo con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un mapa de la ubicación del Pilar Celestial!"]
+	quest.500DF1D5DE83C619.quest_subtitle: "¡Craftea un Radar de Mega Rayquaza!"
+	quest.503020CFA1A31E9E.title: "Coloca una Olla en una Fogata"
+	quest.5054736C2E99076C.quest_subtitle: "¡Aparición Ultra-Rara en biomas de Valle de Cerezos, Arboleda de Cerezos!"
+	quest.5054736C2E99076C.title: "Keldeo"
+	quest.5061B77A641D8C96.quest_desc: ["¡Craftea un Veneno Ninja, luego combínalo con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un Mapa de la Ubicación del Gimnasio de Koga!"]
+	quest.5061B77A641D8C96.quest_subtitle: "¡Craftea un Veneno Ninja!"
+	quest.508536B54BEC5056.quest_desc: [""]
+	quest.508536B54BEC5056.quest_subtitle: "¡Encuentra Baya Wacan en biomas de Pradera, Colinas o del Cielo!"
+	quest.512024848E5EF49B.quest_desc: [
+		"Colócalo en la ranura de objeto sostenido de Arceus para cambiar su tipo a &#FF783AFire&r."
+		""
+		"Una vez removido, volverá a ser de tipo Normal."
+	]
+	quest.512024848E5EF49B.quest_subtitle: "¡Se encuentra en Minas, Ciudades Antiguas, Cofres Aleatorios o Torres/Estructuras!"
+	quest.5171CAB9596EF011.quest_subtitle: "¡Usa un cepillo en Arena Sospechosa en un Sitio Arqueológico para obtener Piedra Centelleante de Luz!"
+	quest.5174FDDF82ED5C9A.quest_subtitle: "¡Aparición Ultra-Rara bajo el Árbol Dyna durante una tormenta eléctrica!"
+	quest.5174FDDF82ED5C9A.title: "Zapdos de Galar"
+	quest.51A1DA8EEAC5BAC4.quest_desc: ["¡Craftea una Medalla de Teniente, luego combínala con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un Mapa de la Ubicación del Gimnasio del Teniente Surge!"]
+	quest.51A1DA8EEAC5BAC4.quest_subtitle: "¡Craftea una Medalla de Teniente!"
+	quest.51AB823889B9CDAF.quest_desc: [
+		"Colócalo en la ranura de objeto sostenido de Arceus para cambiar su tipo a &#0337FFDragon&r."
+		""
+		"Una vez removido, volverá a ser de tipo Normal."
+	]
+	quest.51AB823889B9CDAF.quest_subtitle: "¡Se encuentra en Minas, Ciudades Antiguas, Cofres Aleatorios o Torres/Estructuras!"
+	quest.51BF615744006CFC.quest_desc: [""]
+	quest.51BF615744006CFC.quest_subtitle: "¡Recolecta todas las &#034DFFBayas&r para obtener una Master Ball!"
+	quest.51BF615744006CFC.title: "¡Hay que Recolectarlas a Todas!"
+	quest.51F1EC954C60D8AD.quest_subtitle: "¡Aparición Ultra-Rara en biomas de Arboleda de Cerezos, Bosque de Flores, Prado, Llanuras de Girasoles, Playa!"
+	quest.51F1EC954C60D8AD.title: "Tapu Lele"
+	quest.5211E76EA3B1D523.quest_desc: [""]
+	quest.5211E76EA3B1D523.quest_subtitle: "¡Encuentra la Torre Gimmi Lush!"
+	quest.5211E76EA3B1D523.title: "Torre Gimmi Lush"
+	quest.521B1FFE6E6B38F2.quest_subtitle: "¡Encuentra el Templo de Regice en el bioma de Badlands Nevados en Hoenn!"
+	quest.521B1FFE6E6B38F2.title: "Templo de Regice"
+	quest.524CE7E6765F6FD5.quest_subtitle: "¡Aparición Ultra-Rara en biomas de Prado, Picos Pedregosos, Laderas Pedregosas, Picos Escarpados, Arboleda, Picos Helados, cuando el clima está despejado!"
+	quest.524CE7E6765F6FD5.title: "Reshiram"
+	quest.527816EE61F8BA7D.quest_subtitle: "¡Obtén Baya Touga mediante Mutación de Bayas!"
+	quest.527D8DB71E449C50.quest_desc: [
+		"Colócalo en la ranura de objeto sostenido de Arceus para cambiar su tipo a &#83BFFFFlying&r."
+		""
+		"Una vez removido, volverá a ser de tipo Normal."
+	]
+	quest.527D8DB71E449C50.quest_subtitle: "¡Se encuentra en Minas, Ciudades Antiguas, Cofres Aleatorios o Torres/Estructuras!"
+	quest.52ACAF22D08CCD11.quest_desc: ["¡Craftea una Bufanda Espiritual, luego combínala con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un Mapa de la Ubicación del Gimnasio de Angelo!"]
+	quest.52ACAF22D08CCD11.quest_subtitle: "¡Craftea una Bufanda Espiritual!"
+	quest.52E771715C3A8FA4.quest_desc: [
+		"¡Derrota a Norman en batalla para obtener la Medalla &#AEA7FFB&r&#A3A1A5alanc&r&#AEA7FFe&r!"
+		""
+		"¡Los Pokémon &#A3A1A5Normal-types&r de Norman son versátiles e impredecibles. ¡Adapta tus tácticas para superar su equilibrio de poder!"
+	]
+	quest.52E771715C3A8FA4.quest_subtitle: "¡Derrota a Norman en batalla!"
+	quest.52E771715C3A8FA4.title: "Medalla &#AEA7FFB&r&#A3A1A5alanc&r&#AEA7FFe&r (Norman)"
+	quest.52F69985DDF53CB2.quest_subtitle: "¡Aparición Rara en biomas de Jungla, Bosque Carmesí!"
+	quest.52F69985DDF53CB2.title: "Slither Wing"
+	quest.53187A1CDF392AA2.quest_desc: [""]
+	quest.53187A1CDF392AA2.quest_subtitle: "¡Encuentra Baya Aspear en biomas de Montaña!"
+	quest.5338C9265D8C54AB.quest_subtitle: "¡Obtén Baya Ganlon mediante Mutación de Bayas!"
+	quest.534FBD7084B569D1.quest_desc: [
+		"¡Derrota a Luciano en batalla para llegar al Campeón de Sinnoh!"
+		""
+		"¡Los Pokémon &#8F316BPsychic&r de Luciano ponen a prueba tanto la mente como la determinación. ¡Mantente alerta, lee sus movimientos y supera su dominio mental!"
+	]
+	quest.534FBD7084B569D1.quest_subtitle: "¡Derrota a Luciano en batalla!"
+	quest.534FBD7084B569D1.title: "Cuarto Miembro del Alto Mando de Sinnoh"
+	quest.5374EB577D364121.quest_desc: ["¡Craftea un Radar de Ho-Oh, luego combínalo con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un mapa de la ubicación de la Torre Campana de Ho-Oh!"]
+	quest.5374EB577D364121.quest_subtitle: "¡Craftea un Radar de Ho-Oh!"
+	quest.538A9B0BC6CAEA6D.quest_desc: [
+		"Colócalo en la ranura de objeto sostenido de Zacian para cambiar a Zacian a su forma Espada Coronada."
+		""
+		"Una vez removido, volverá a su forma normal."
+	]
+	quest.538A9B0BC6CAEA6D.quest_subtitle: "¡Encuentra la Espada Oxidada en unas Ruinas de Luna Henge usando un cepillo en Arena o Grava Sospechosa!"
+	quest.53BC6608F831BD71.quest_subtitle: "¡Aparición Rara en todos los biomas de Llanuras cerca de un Pararrayos!"
+	quest.53BC6608F831BD71.title: "Iron Valiant"
+	quest.53E7928EE0B9B970.quest_subtitle: "¡Encuentra cualquiera de estas Bayas y úsalas para la Mutación de Bayas!"
+	quest.53E7928EE0B9B970.title: "Padres de la Baya Starf"
+	quest.53F245619B3B44F2.quest_desc: [
+		"1. Equipa uno de los Z-Rings haciendo clic derecho mientras lo sostienes en tu mano."
+		""
+		"2. Equipa la Ultranecrozium-Z en Necrozma Alas del Alba o Necrozma Melena Crepuscular."
+		""
+		"3. En batalla: haz clic en el botón del Movimiento Z para activar el Ultraestallido, luego elige cualquier movimiento."
+		""
+		"4. Fuera de batalla: mira a tu Pokémon, presiona Shift + Click Derecho y elige \"Ultra Burst\"."
+	]
+	quest.53F245619B3B44F2.quest_subtitle: "¡Obtén a Ultra Necrozma activando el Ultraestallido!"
+	quest.53F245619B3B44F2.title: "Luz que Quema el Cielo"
+	quest.53FADEC9E1C2ED2D.quest_subtitle: "¡Aparición Ultra-Rara en bioma de Bosque Oscuro!"
+	quest.53FADEC9E1C2ED2D.title: "Pecharunt"
+	quest.54612F2E44423D9F.quest_desc: [
+		"¡Derrota a Fosco en batalla para avanzar en el Alto Mando de Hoenn!"
+		""
+		"¡Los Pokémon &#0F1218Dark&r de Fosco atacan desde las sombras, probando tu estrategia y determinación. ¡Ilumina sus tácticas para superarlo!"
+	]
+	quest.54612F2E44423D9F.quest_subtitle: "¡Derrota a Fosco en batalla!"
+	quest.54612F2E44423D9F.title: "Primer Miembro del Alto Mando de Hoenn"
+	quest.54CAE124E890F3F7.quest_subtitle: "¡Craftea la Unidad de Siega para transformar a Rotom en su forma Siega!"
+	quest.54CAE124E890F3F7.title: "Unidad de Siega"
+	quest.54CAED172FD57906.quest_subtitle: "¡Craftea una Caña de Pescar!"
+	quest.54F4335AF6E44891.quest_desc: ["¡Craftea un Radar del Alba de Necrozma, luego combínalo con un Mapa Vacío en cualquier Mesa de Cartografía del &l&#F7FFC6End&r&r para obtener un mapa de la ubicación de la Torre del Alba!"]
+	quest.54F4335AF6E44891.quest_subtitle: "¡Craftea un Radar del Alba de Necrozma!"
+	quest.55003C6458ADE099.quest_desc: ["¡x3 de probabilidad de aparecer durante el día!"]
+	quest.55003C6458ADE099.quest_subtitle: "¡Captura a Entei cerca de la Torre Quemada!"
+	quest.55003C6458ADE099.title: "Entei"
+	quest.5551B93A4D34567E.quest_subtitle: "¡Encuentra la Torre Campana en el bioma de Bosque en Johto!"
+	quest.5551B93A4D34567E.title: "Torre Campana"
+	quest.556733907AEC013F.quest_subtitle: "¡Craftea un N Lunarizador para fusionar a Necrozma con Lunala!"
+	quest.556733907AEC013F.title: "N Lunarizador"
+	quest.55B4534197FA3343.quest_subtitle: "¡Planta Semillas de Frijol y cosecha Frijoles!"
+	quest.55CA6B69314C17AA.quest_subtitle: "¡Encuentra un Observatorio Abandonado en biomas de Jungla o Llanuras!"
+	quest.55CA6B69314C17AA.title: "Observatorio Abandonado"
+	quest.560AC5F538588BE3.quest_subtitle: "¡Invoca y captura al Legendario Latios Shiny!"
+	quest.560AC5F538588BE3.title: "&zShiny&r Latios"
+	quest.56765A55E1776820.quest_desc: ["¡Obtén ADN Antiguo derrotando a Giovanni o visitando el Templo del Origen!"]
+	quest.56765A55E1776820.quest_subtitle: "¡Obtén ADN Antiguo!"
+	quest.56BA323EBC322347.quest_desc: ["¡Se usa como parte de la receta de crafteo del PokéNav!"]
+	quest.56BA323EBC322347.quest_subtitle: "¡Encuentra un PokéNav Viejo!"
+	quest.56BA323EBC322347.title: "PokéNav Viejo"
+	quest.56BC185856A00906.quest_desc: [
+		"Colócalo en la ranura de objeto sostenido de Ogerpon para cambiar a Ogerpon a su Forma Piedra Angular."
+		""
+		"Una vez removido, volverá a su forma normal."
+	]
+	quest.56BC185856A00906.quest_subtitle: "¡Encuentra la Máscara Piedra Angular en la Torre Gimmi Lush usando un cepillo en Arena o Grava Sospechosa!"
+	quest.56FEB210F7B8086E.quest_desc: [
+		"Colócalo en la ranura de objeto sostenido de Arceus para cambiar su tipo a &#FFB7E2Fairy&r."
+		""
+		"Una vez removido, volverá a ser de tipo Normal."
+	]
+	quest.56FEB210F7B8086E.quest_subtitle: "¡Se encuentra en Minas, Ciudades Antiguas, Cofres Aleatorios o Torres/Estructuras!"
+	quest.57401DDE6A08A5CB.quest_subtitle: "¡Encuentra la Torre de Articuno en el bioma de Llanuras Nevadas en Kanto!"
+	quest.57401DDE6A08A5CB.title: "Torre de Articuno"
+	quest.57482A59E7B70BA5.quest_desc: [
+		"¡Derrota a Brock en batalla para obtener la medalla &#A1A1A1Boulder&r!"
+		""
+		"¡Brock se mantiene tan firme como las montañas mismas. ¡Rompe su defensa &#FFC8A9Rock-Hard&r y demuestra que incluso las paredes más duras pueden desmoronarse bajo tu fuerza!"
+	]
+	quest.57482A59E7B70BA5.quest_subtitle: "¡Derrota a Brock en batalla!"
+	quest.57482A59E7B70BA5.title: "Medalla &#A1A1A1Boulder&r (Brock)"
+	quest.57644F9D5D425090.quest_subtitle: "¡Invoca y captura al Legendario Articuno!"
+	quest.57644F9D5D425090.title: "Articuno"
+	quest.576EF42CB41E231A.quest_desc: ["¡Craftea un Látigo Hipnótico, luego combínalo con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un Mapa de la Ubicación del Gimnasio de Sabrina!"]
+	quest.576EF42CB41E231A.quest_subtitle: "¡Craftea un Látigo Hipnótico!"
+	quest.5789AC3E0FEC0716.quest_desc: [""]
+	quest.5789AC3E0FEC0716.quest_subtitle: "¡Encuentra Baya Shuca en biomas Áridos o de Pradera!"
+	quest.57A9EC6A63B26566.quest_desc: [
+		"¡Derrota a Rocco en batalla para reclamar el título de \"&6Maestro &4Ulti&r&0m&rate de &8Hoenn&r\"!"
+		""
+		"¡Los Pokémon &#565D70Steel&r de Rocco son fuertes e inflexibles. ¡Enfrenta su poderío blindado sin miedo y supéralo para demostrar tu verdadera habilidad!"
+		""
+		"&#82FF05Mapas de Gimnasios y Liga&r :"
+		"[ { \"text\": \"¡Haz Clic Aquí!\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"0A8C3CC12E167F8B\" } } ]"
+	]
+	quest.57A9EC6A63B26566.quest_subtitle: "¡Derrota a Rocco en batalla!"
+	quest.57A9EC6A63B26566.title: "Campeón Rocco"
+	quest.57EB44EA217D009F.quest_desc: [""]
+	quest.57EB44EA217D009F.quest_subtitle: "¡Encuentra la Torre Gimmi Helada!"
+	quest.57EB44EA217D009F.title: "Torre Gimmi Helada"
+	quest.57F6DBF0AB777133.quest_subtitle: "¡Aparición Ultra-Rara en todos los biomas de Bosque por la noche!"
+	quest.57F6DBF0AB777133.title: "Iron Leaves"
+	quest.582A86BC367CEF90.quest_desc: [""]
+	quest.582A86BC367CEF90.title: "Revive a Amaura"
+	quest.582A86BC367CEf90.quest_subtitle: "¡Revive a Amaura usando &#52AB93Sail Fossil&r en la Máquina de Restauración!"
+	quest.5837BFBA39A2912A.quest_desc: [
+		"Colócalo en la ranura de objeto sostenido de Arceus para cambiar su tipo a &#FFC8A9Rock&r."
+		""
+		"Una vez removido, volverá a ser de tipo Normal."
+	]
+	quest.5837BFBA39A2912A.quest_subtitle: "¡Se encuentra en Minas, Ciudades Antiguas, Cofres Aleatorios o Torres/Estructuras!"
+	quest.5888AE797F4529B7.quest_subtitle: "¡Aparición Ultra-Rara en Cuevas Lush!"
+	quest.5888AE797F4529B7.title: "Diancie"
+	quest.590FE492158D2A37.quest_desc: [
+		"¡Derrota a Fiammetta en batalla para obtener la Medalla &#FFC16AH&r&ceat&r!"
+		""
+		"¡Los Pokémon &#FF7749Fire-type&r de Fiammetta arden con intensidad. ¡Enfría tu estrategia y arrasa con su equipo!"
+	]
+	quest.590FE492158D2A37.quest_subtitle: "¡Derrota a Fiammetta en batalla!"
+	quest.590FE492158D2A37.title: "Medalla &#FFC16AH&r&ceat&r (Fiammetta)"
+	quest.5949CA954F1F4FD8.quest_desc: [""]
+	quest.5949CA954F1F4FD8.quest_subtitle: "¡Encuentra Baya Chilan en biomas Templados o de Pradera!"
+	quest.59938E5EE6D4EB45.quest_subtitle: "¡Recolecta Bayas Apricorn y Brotes de Apricorn de los árboles Apricorn que se encuentran en la naturaleza!"
+	quest.5994F82E4460AC72.quest_desc: [
+		"Colócalo en la ranura de objeto sostenido de Silvally para cambiar su tipo a &#FFC961Electric&r."
+		""
+		"Una vez removido, volverá a ser de tipo Normal."
+	]
+	quest.5994F82E4460Ac72.quest_subtitle: "¡Botín aleatorio de Bóvedas de Prueba Ominosas, obtén Llaves de Prueba Ominosa derrotando al jefe de la torre del Team Rocket!"
+	quest.599FEE353E8E4EC1.quest_desc: [
+		"1. Equipa la Banda Dinamax usando Click Derecho mientras la sostienes en tu mano derecha."
+		""
+		"2. Debes estar dentro de 20 bloques de un Punto de Poder."
+		""
+		"3. Para Dinamax en batalla: Haz clic en el botón Dynamax, luego elige cualquier movimiento."
+	]
+	quest.599FEE353E8E4EC1.quest_subtitle: "¡Dinamax a un Pokémon!"
+	quest.599FEE353E8E4EC1.title: "Dinamax"
+	quest.59A907D75C51F503.quest_subtitle: "¡Derrota al Campeón de Kanto Azul u otro entrenador fuerte para obtener la Poké Ball Origen Antiguo!"
+	quest.59C8B62D9F7BCB48.quest_subtitle: "¡Encuentra un Árbol Dyna en el bioma de Arboleda de Cerezos!"
+	quest.59C8B62D9F7BCB48.title: "Árbol Dyna"
+	quest.59D22899D889518E.quest_subtitle: "¡Obtén Baya Cornn mediante Mutación de Bayas!"
+	quest.59DB38DEE5C2338D.quest_desc: ["¡Puedes comprar un PokéNav en colores únicos del Mercader Ambulante!"]
+	quest.59DB38DEE5C2338D.quest_subtitle: "¡Consigue un PokéNav del Viajero!"
+	quest.59DB38DEE5C2338D.title: "PokéNav del Viajero"
+	quest.5A202A73EE743996.quest_subtitle: "¡Encuentra Nueces de Galarice en biomas de Playa!"
+	quest.5A57F949AF757A2E.title: "Craftea una Olla de Fogata"
+	quest.5A7D0F68E3232932.quest_desc: [""]
+	quest.5A7D0F68E3232932.quest_subtitle: "¡Encuentra Baya Tanga en biomas de Bosque, Jungla o Pantano!"
+	quest.5AC36993477AA2FA.quest_desc: [
+		"1. Equipa uno de los Z-Rings haciendo clic derecho mientras lo sostienes en tu mano."
+		""
+		"2. Tu Pokémon debe sostener un Cristal Z. Con él en tu mano derecha, mira a tu Pokémon, presiona Shift + Click Derecho y elige \"Cambiar Objeto Sostenido\"."
+		""
+		"3. En batalla: haz clic en el botón del movimiento Z, luego elige el nuevo movimiento resaltado."
+		""
+		"4. No podrás Dinamax o Mega Evolucionar a tu Pokémon si sostiene un Cristal Z, ya que es un gimmick de batalla diferente."
+	]
+	quest.5AC36993477AA2FA.quest_subtitle: "¡Usa un Movimiento Z en batalla!"
+	quest.5AC36993477AA2FA.title: "Poder Z"
+	quest.5ACBF606DD9F152F.quest_subtitle: "¡Invoca y captura a Jirachi Shiny!"
+	quest.5ACBF606DD9F152F.title: "&zShiny&r Jirachi"
+	quest.5ADFF3B45FD11618.quest_desc: [""]
+	quest.5ADFF3B45FD11618.quest_subtitle: "¡Obtén Fragmento Tera Eléctrico derrotando a un Pokémon de tipo Eléctrico!"
+	quest.5B706A3D5F4078A9.quest_subtitle: "¡Encuentra el Cristal de Meteorito escondido en el Meteorito para invocar a Deoxys!"
+	quest.5B959C31FB5D0983.quest_subtitle: "¡Obtén el Rocío Rubí derrotando al Campeón de Hoenn Rocco para invocar a Latias!"
+	quest.5BC2F48F8260306E.quest_subtitle: "¡Craftea un N Solarizador para fusionar a Necrozma con Solgaleo!"
+	quest.5BC2F48F8260306E.title: "N Solarizador"
+	quest.5BDC746EF37B78EB.quest_desc: [""]
+	quest.5BDC746EF37B78EB.quest_subtitle: "¡Encuentra Baya Razz en biomas de Bosque!"
+	quest.5C2B765D6061DE9B.quest_desc: [
+		"Colócalo en la ranura de objeto sostenido de Silvally para cambiar su tipo a &#8F316BPsychic&r."
+		""
+		"Una vez removido, volverá a ser de tipo Normal."
+	]
+	quest.5C2B765D6061DE9B.quest_subtitle: "¡Botín aleatorio de Bóvedas de Prueba Ominosas, obtén Llaves de Prueba Ominosa derrotando al jefe de la torre del Team Rocket!"
+	quest.5C38E663AF730969.quest_desc: ["Colócalo en la ranura de objeto sostenido de Genesect para cambiar su Destello Tecno a tipo &#FFC961Electric&r."]
+	quest.5C38E663AF730969.quest_subtitle: "¡Craftea el Shock Drive!"
+	quest.5C3A4DB41252390B.quest_desc: [
+		"¡Derrota a Valerio en batalla para obtener la Medalla &#7AADFFZephyr&r!"
+		""
+		"¡Valerio se eleva alto con orgullo en sus &#9AB6FFFlying-type&r Pokémon. ¡Corta sus alas con estrategia y demuestra que ninguna altura es demasiado grande para que tu determinación la alcance!"
+	]
+	quest.5C3A4DB41252390B.quest_subtitle: "¡Derrota a Valerio en batalla!"
+	quest.5C3A4DB41252390B.title: "Medalla &#7AADFFZephyr&r (Valerio)"
+	quest.5C5D6D9F056AC58C.quest_subtitle: "¡Invoca y captura a Deoxys!"
+	quest.5C5D6D9F056AC58C.title: "Deoxys"
+	quest.5CBE1AB363FD8F6F.quest_subtitle: "¡Aparición Ultra-Rara en todos los biomas de Río, biomas de Playa!"
+	quest.5CBE1AB363FD8F6F.title: "Tapu Fini"
+	quest.5CE9A579D4BB2E14.quest_desc: ["¡Se usa para curar completamente a tus Pokémon después de una batalla difícil!"]
+	quest.5CE9A579D4BB2E14.quest_subtitle: "¡Craftea una Máquina de Curación!"
+	quest.5CE9A579D4BB2E14.title: "Máquina de Curación"
+	quest.5D0D6A06E3527D59.quest_desc: [
+		"Colócalo en la ranura de objeto sostenido de Arceus para cambiar su tipo a &#4E9FFFWater&r."
+		""
+		"Una vez removido, volverá a ser de tipo Normal."
+	]
+	quest.5D0D6A06E3527D59.quest_subtitle: "¡Se encuentra en Minas, Ciudades Antiguas, Cofres Aleatorios o Torres/Estructuras!"
+	quest.5D105B8B1B613103.quest_subtitle: "¡Invoca y captura a Celebi!"
+	quest.5D105B8B1B613103.title: "Celebi"
+	quest.5D25CBBF0FC05003.quest_subtitle: "¡Encuentra la Cinta Melódica escondida cerca de la cima de la Cueva de los Deseos para invocar a Jirachi!"
+	quest.5D41B6DCA0F110E0.quest_subtitle: "¡Aparición Ultra-Rara en biomas de Sabana, Meseta de Sabana, Desierto, Badlands durante una tormenta eléctrica o lluvia!"
+	quest.5D41B6DCA0F110E0.title: "Raging Bolt"
+	quest.5DA3EBD97480D3C4.quest_subtitle: "¡Mapas de Johto!"
+	quest.5DC9554891253A1C.quest_subtitle: "¡Recolecta Semillas de Menta cosechando plantas de Menta!"
+	quest.5DE3626B0D30FCFF.quest_desc: [
+		"Colócalo en la ranura de objeto sostenido de Arceus para cambiar su tipo a &#3BA545Grass&r."
+		""
+		"Una vez removido, volverá a ser de tipo Normal."
+	]
+	quest.5DE3626B0D30FCFF.quest_subtitle: "¡Se encuentra en Minas, Ciudades Antiguas, Cofres Aleatorios o Torres/Estructuras!"
+	quest.5DEDAD3D42CD6F5E.quest_subtitle: "¡Recolecta Semillas de Menta cosechando plantas de Menta!"
+	quest.5E1D04CE58394AD7.quest_subtitle: "¡Planta Semillas de Frijol y cosecha Frijoles!"
+	quest.5E2DCF4788367C5B.quest_desc: [
+		"¡Derrota a Camilla en batalla para reclamar el título de \"&#FFA013La Gambito de la Reina&r\"!"
+		""
+		"¡Camilla comanda un equipo poderoso de &zMulti-type&r, adaptándose a cualquier estrategia que le lances. ¡Enfrenta su habilidad incomparable sin dudar y conviértete en la nueva leyenda de Sinnoh!"
+		""
+		"&#FF2EAAMapas de Gimnasios y Liga&r :"
+		"[ { \"text\": \"¡Haz Clic Aquí!\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"0D47E527E6F73D28\" } } ]"
+	]
+	quest.5E2DCF4788367C5B.quest_subtitle: "¡Derrota a Camilla en batalla!"
+	quest.5E2DCF4788367C5B.title: "&#FFA013Campeona Camilla&r"
+	quest.5E8AD454A0FD2A21.quest_desc: [
+		"¡Derrota a Angelo en batalla para obtener la Medalla &#31018FFog&r!"
+		""
+		"¡Angelo flota entre lo visto y lo no visto, guiado por espíritus &9Ghostly&r. ¡Ilumina las sombras de sus ilusiones y muestra que tu determinación arde más que cualquier espectro!"
+	]
+	quest.5E8AD454A0FD2A21.quest_subtitle: "¡Derrota a Angelo en batalla!"
+	quest.5E8AD454A0FD2A21.title: "Medalla &#31018FFog&r (Angelo)"
+	quest.5EF398EDD82D0094.quest_subtitle: "¡Encuentra el Templo de Registeel en el bioma de Tierras Altas Alpinas en Hoenn!"
+	quest.5EF398EDD82D0094.title: "Templo de Registeel"
+	quest.5F1F02E77E580267.quest_desc: [""]
+	quest.5F1F02E77E580267.quest_subtitle: "¡&#604D32Revive&r a todos los Pokémon Fósil para obtener una Master Ball!"
+	quest.5F1F02E77E580267.title: "¡Hay que Revivirlos a Todos!"
+	quest.5F4E6B8138053B92.quest_desc: [
+		"Colócalo en la ranura de objeto sostenido de Silvally para cambiar su tipo a &#0337FFDragon&r."
+		""
+		"Una vez removido, volverá a ser de tipo Normal."
+	]
+	quest.5F4E6B8138053B92.quest_subtitle: "¡Botín aleatorio de Bóvedas de Prueba Ominosas, obtén Llaves de Prueba Ominosa derrotando al jefe de la torre del Team Rocket!"
+	quest.5F6B6659DB90DDFF.quest_subtitle: "¡Busca un barril debajo de hongos o debajo de hielo compacto!"
+	quest.5F7F2EEB375C0C11.quest_desc: [
+		"Colócalo en la ranura de objeto sostenido de Dialga para cambiar a Dialga a su Forma Origen."
+		""
+		"Una vez removido, volverá a su forma normal."
+	]
+	quest.5F7F2EEB375C0C11.quest_subtitle: "¡Encuentra el Cristal Revelador en unas Ruinas Oceánicas Frías usando un cepillo en Arena o Grava Sospechosa!"
+	quest.5F811EED2AB27E23.quest_desc: [""]
+	quest.5F811EED2AB27E23.quest_subtitle: "¡Recolecta todos los &9Objetos Sostenidos&r para obtener dos Master Balls!"
+	quest.5F811EED2AB27E23.title: "¡Hay que Sostenerlos a Todos!"
+	quest.5F9F04B4DAFAD2EC.quest_desc: ["¡Craftea un Abanico de la Naturaleza, luego combínalo con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un Mapa de la Ubicación del Gimnasio de Erika!"]
+	quest.5F9F04B4DAFAD2EC.quest_subtitle: "¡Craftea un Abanico de la Naturaleza!"
+	quest.5FC16B575C97C26C.quest_desc: [
+		"¡Derrota a Blaine en batalla para obtener la medalla &#FF050FVolcano&r!"
+		""
+		"¡Las &#FF7749Flames&r de Blaine arden con sabiduría y caos. ¡Enfrenta el calor de sus pruebas y emerge forjado en fuego, listo para cualquier desafío por delante!"
+	]
+	quest.5FC16B575C97C26C.quest_subtitle: "¡Derrota a Blaine en batalla!"
+	quest.5FC16B575C97C26C.title: "Medalla &#FF050FVolcano&r (Blaine)"
+	quest.60218BB20C603FD5.quest_desc: [
+		"Colócalo en la ranura de objeto sostenido de Arceus para cambiar su tipo a &#719D4BBug&r."
+		""
+		"Una vez removido, volverá a ser de tipo Normal."
+	]
+	quest.60218BB20C603FD5.quest_subtitle: "¡Se encuentra en Minas, Ciudades Antiguas, Cofres Aleatorios o Torres/Estructuras!"
+	quest.607202BD97521172.quest_subtitle: "¡Encuentra el Bosque de los Deseos en el bioma de Bosque Oscuro!"
+	quest.607202BD97521172.title: "Bosque de los Deseos"
+	quest.60818FF865F50099.quest_desc: [
+		"¡Derrota a Koga en batalla para avanzar en el Alto Mando de Johto!"
+		""
+		"¡Las toxinas de Koga prueban no solo a tu Pokémon, sino también tu paciencia. ¡Respira con calma a través de la niebla y demuestra que la estrategia — no el &#622670Poison&r — determina la victoria!"
+	]
+	quest.60818FF865F50099.quest_subtitle: "¡Derrota a Koga en batalla!"
+	quest.60818FF865F50099.title: "Segundo Miembro del Alto Mando de Johto"
+	quest.60994214FA72A276.quest_subtitle: "¡Obtén Baya Rabuta mediante Mutación de Bayas!"
+	quest.60A0E7B3EE51147B.quest_subtitle: "¡Aparición Ultra-Rara en biomas de Prado, Picos Pedregosos, Laderas Pedregosas, Picos Escarpados, Arboleda, Picos Helados durante una Tormenta Eléctrica!"
+	quest.60A0E7B3EE51147B.title: "Zekrom"
+	quest.60A63A3BD6E9470E.quest_desc: [
+		"¡Derrota a Furio en batalla para obtener la Medalla &#854424Storm&r!"
+		""
+		"¡Los &#FF050Afists&r de Furio golpean como olas rompientes, probando tu resistencia y poder. ¡Mantente firme durante la tormenta y demuestra que tu voluntad es más fuerte que la marea!"
+	]
+	quest.60A63A3BD6E9470E.quest_subtitle: "¡Derrota a Furio en batalla!"
+	quest.60A63A3BD6E9470E.title: "Medalla &#854424Storm&r (Furio)"
+	quest.60E2711B769DBA32.quest_subtitle: "¡Encuentra la Isla Remolino en el bioma de Océano Frío Profundo!"
+	quest.60E2711B769DBA32.title: "Isla Remolino"
+	quest.611F696A263435B6.quest_desc: ["¡Usa ciertas Bayas, captúralo con una Friend Ball o simplemente camina con él para maximizar la amistad de Type: Null y evolucionarlo en Silvally!"]
+	quest.611F696A263435B6.quest_subtitle: "¡Evoluciona a Type: Null en Silvally!"
+	quest.611F696A263435B6.title: "Silvally"
+	quest.611FA09FBFF3A10D.quest_subtitle: "¡Craftea la Unidad de Lavado para transformar a Rotom en su forma Lavado!"
+	quest.611FA09FBFF3A10D.title: "Unidad de Lavado"
+	quest.612EFC3CF52F6DA2.quest_subtitle: "¡Aparición Ultra-Rara en bioma de Jungla!"
+	quest.612EFC3CF52F6DA2.title: "Munkidori"
+	quest.61384D60137F2882.quest_desc: ["¡Craftea un Aroma de Planta, luego combínalo con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un Mapa de la Ubicación del Gimnasio de Gardenia!"]
+	quest.61384D60137F2882.quest_subtitle: "¡Craftea un Aroma de Planta!"
+	quest.61528B25DD398C57.quest_desc: [""]
+	quest.61528B25DD398C57.quest_subtitle: "¡Encuentra Baya Cheri en biomas de Llanuras!"
+	quest.61578682D958D89B.quest_desc: [
+		"Colócalo en la ranura de objeto sostenido de Silvally para cambiar su tipo a &#4E9FFFWater&r."
+		""
+		"Una vez removido, volverá a ser de tipo Normal."
+	]
+	quest.61578682D958D89B.quest_subtitle: "¡Botín aleatorio de Bóvedas de Prueba Ominosas, obtén Llaves de Prueba Ominosa derrotando al jefe de la torre del Team Rocket!"
+	quest.6165FBAE1DB401CE.quest_desc: ["¡El Mineral de Acero se encuentra en el bioma de Oscuridad Profunda entre las alturas -60 y -1!"]
+	quest.6165FBAE1DB401CE.quest_subtitle: "¡Mineraliza Reliquia de Metal del Mineral de Acero!"
+	quest.61770E75C9709FCC.quest_desc: ["¡Craftea un Brazal Raptor, luego combínalo con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un Mapa de la Ubicación del Gimnasio de Valerio!"]
+	quest.61770E75C9709FCC.quest_subtitle: "¡Craftea un Brazal Raptor!"
+	quest.6184EA6319A35D71.quest_subtitle: "¡Aparición Ultra-Rara bajo el Árbol Dyna durante el día!"
+	quest.6184EA6319A35D71.title: "Moltres de Galar"
+	quest.61A49F4B74018F38.quest_subtitle: "¡Aparición Rara en biomas de Arboleda de Cerezos, Bosque de Flores, Prado, Llanuras de Girasoles!"
+	quest.61A49F4B74018F38.title: "Scream Tail"
+	quest.6224E8D42D331EFE.quest_desc: [""]
+	quest.6224E8D42D331EFE.quest_subtitle: "¡Encuentra Baya Bluk en biomas de Montaña o Taiga!"
+	quest.6229D6CFF331EEA2.quest_desc: [""]
+	quest.6229D6CFF331EEA2.quest_subtitle: "¡Encuentra Baya Kebia en biomas de Bosque, Champiñón, Espeluznantes o Pantano!"
+	quest.62427FBC65211340.quest_subtitle: "¡Evoluciona a Eevee usando una Piedra Agua!"
+	quest.62427FBC65211340.title: "Vaporeon"
+	quest.6252D1C2144154E0.quest_subtitle: "¡Encuentra la Orbe Azul escondida dentro del Templo para liberar a Kyogre Primigenio!"
+	quest.6263CF17A44DD5A5.quest_subtitle: "¡Invoca y captura al Legendario Moltres Shiny!"
+	quest.6263CF17A44DD5A5.title: "&zShiny&r Moltres"
+	quest.626448D57A0D02C5.quest_subtitle: "¡Craftea un Fósil de Origen para invocar a Mew!"
+	quest.626E9BB1B8A372FF.quest_desc: [""]
+	quest.626E9BB1B8A372FF.quest_subtitle: "¡Obtén Fragmento Tera Roca derrotando a un Pokémon de tipo Roca!"
+	quest.62DD247E716E73B1.quest_desc: [""]
+	quest.62DD247E716E73B1.quest_subtitle: "¡Invoca y captura a Mew Shiny!"
+	quest.62DD247E716E73B1.title: "&zShiny&r Mew"
+	quest.631DE1C9C0D688EB.quest_desc: [""]
+	quest.631DE1C9C0D688EB.quest_subtitle: "¡Obtén Fragmento Tera Tierra derrotando a un Pokémon de tipo Tierra!"
+	quest.63324A400A88BDC8.quest_desc: [
+		"¡Derrota a Erika en batalla para obtener la medalla &4R&r&#FF904Ca&r&#FFE04Ai&r&#256E2Fn&r&#5284FFb&r&#2B31FFo&r&#FF5E8Cw&r!"
+		""
+		"¡La actitud calmada de Erika oculta la fuerza salvaje de la naturaleza. ¡Enfrenta sus ilusiones &#386A48Grass-type&r y florales y muestra que el equilibrio, no la belleza, define la verdadera maestría!"
+	]
+	quest.63324A400A88BDC8.quest_subtitle: "¡Derrota a Erika en batalla!"
+	quest.63324A400A88BDC8.title: "Medalla &4R&r&#FF904Ca&r&#FFE04Ai&r&#256E2Fn&r&#5284FFb&r&#2B31FFo&r&#FF5E8Cw&r (Erika)"
+	quest.63A04956089298EC.quest_desc: [
+		"Colócalo en la ranura de objeto sostenido de Arceus para cambiar su tipo a &0Dark&r."
+		""
+		"Una vez removido, volverá a ser de tipo Normal."
+	]
+	quest.63A04956089298EC.quest_subtitle: "¡Se encuentra en Minas, Ciudades Antiguas, Cofres Aleatorios o Torres/Estructuras!"
+	quest.63E82094EE64A2DB.quest_desc: ["¡Craftea una Venda de Lucha, luego combínala con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un Mapa de la Ubicación del Gimnasio de Marzia!"]
+	quest.63E82094EE64A2DB.quest_subtitle: "¡Craftea una Venda de Lucha!"
+	quest.63F9D004F7CA2513.quest_desc: ["¡Craftea un Medallón Psíquico, luego combínalo con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un Mapa de la Ubicación del Gimnasio de Tell y Pat!"]
+	quest.63F9D004F7CA2513.quest_subtitle: "¡Craftea un Medallón Psíquico!"
+	quest.6434E069D0AAD322.quest_desc: [
+		"[ \"El Poké Snack hecho en \", { \"text\": \"Olla de Fogata\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"5A57F949AF757A2E\" } }, \" es un objeto que puede colocarse para atraer Pokémon salvajes.\" ]"
+		""
+		"El tipo de Pokémon que será atraído por el Poké Snack depende de los objetos Sazonadores usados para cocinarlo."
+	]
+	quest.6434E069D0AAD322.quest_subtitle: "¡Haz un Poké Snack!"
+	quest.6434E069D0AAD322.title: "Poké Snack"
+	quest.64D52F01D79A1516.quest_subtitle: "¡Planta Semillas de Frijol y cosecha Frijoles!"
+	quest.6550E727B9032883.quest_subtitle: "¡Obtén Baya Liechi mediante Mutación de Bayas!"
+	quest.65567009D401C3B2.quest_desc: [
+		"¡Derrota a Terrie en batalla para avanzar en el Alto Mando de Sinnoh!"
+		""
+		"¡Los Pokémon &#6A3629Ground&r de Terrie son resistentes e implacables. ¡Mantente firme contra su poder y rompe sus defensas inamovibles!"
+	]
+	quest.65567009D401C3B2.quest_subtitle: "¡Derrota a Terrie en batalla!"
+	quest.65567009D401C3B2.title: "Segundo Miembro del Alto Mando de Sinnoh"
+	quest.655BBC1A286D27F8.quest_desc: [
+		"¡Derrota a Karen en batalla para llegar al Campeón de Johto!"
+		""
+		"¡Los &#0F1218Dark-types&r de Karen prosperan en las sombras, alimentándose de la duda y el miedo. ¡Deja que tu confianza brille y recuérdale que la verdadera fuerza proviene del corazón!"
+	]
+	quest.655BBC1A286D27F8.quest_subtitle: "¡Derrota a Karen en batalla!"
+	quest.655BBC1A286D27F8.title: "Cuarto Miembro del Alto Mando de Johto"
+	quest.65650936ABCA8113.quest_desc: [
+		"¡Derrota al Campeón Azul en batalla para reclamar el título de \"&#FFC272Campeón de Kanto&r\"!"
+		""
+		"¡Seguro y agudo, Azul es el desafío definitivo &z Multi-type&r. ¡Cada movimiento suyo te empuja a demostrar tu habilidad y espíritu—elévate por encima de su orgullo y muestra el verdadero corazón de un Campeón!"
+		""
+		"&#FF0514Mapas de Gimnasios y Liga&r :"
+		"[ { \"text\": \"¡Haz Clic Aquí!\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"7C0DA6EC2DD8CD24\" } } ]"
+	]
+	quest.65650936ABCA8113.quest_subtitle: "¡Derrota a Azul en batalla!"
+	quest.65650936ABCA8113.title: "&#FFC272Campeón Azul&r"
+	quest.657A8C119E2CF089.quest_subtitle: "¡Excava Bloques de Meteorito Deoxys escondidos en el Meteorito para cambiar entre las Formas de Deoxys!"
+	quest.6585AE70F0D36234.quest_subtitle: "¡Invoca y captura al Legendario Regice!"
+	quest.6585AE70F0D36234.title: "Regice"
+	quest.658D290BF45D2BAC.quest_subtitle: "¡Aparición Ultra-Rara en bioma de Bosque de Flores durante el día!"
+	quest.658D290BF45D2BAC.title: "Xerneas"
+	quest.65939782BBD8D866.quest_subtitle: "¡Encuentra el Pilar Celestial en el bioma de Océano Profundo en Hoenn!"
+	quest.65939782BBD8D866.title: "Pilar Celestial"
+	quest.65D6EAC610F007B2.quest_desc: [
+		"Colócalo en la ranura de objeto sostenido de Silvally para cambiar su tipo a &#565D70Steel&r."
+		""
+		"Una vez removido, volverá a ser de tipo Normal."
+	]
+	quest.65D6EAC610F007B2.quest_subtitle: "¡Botín aleatorio de Bóvedas de Prueba Ominosas, obtén Llaves de Prueba Ominosa derrotando al jefe de la torre del Team Rocket!"
+	quest.65F5C22F94686446.quest_subtitle: "¡Aparición Ultra-Rara en bioma de Jungla!"
+	quest.65F5C22F94686446.title: "Zarude"
+	quest.662821677D70E1AB.quest_desc: [""]
+	quest.662821677D70E1AB.quest_subtitle: "¡Obtén Baya Roseli como botín de estos Pokémon: Absol, Sableye, Deino, Scraggy, Zorua, Pancham, Impidimp, Morpeko, Nickit!"
+	quest.66398F545180979F.quest_subtitle: "¡Cosecha Zanahoria Raízsombra plantada en el Cementerio de la Corona!"
+	quest.664F8E36AE0E335E.quest_subtitle: "¡Encuentra la Torre Quemada en el bioma de Bosque de Abedules en Johto!"
+	quest.664F8E36AE0E335E.title: "Torre Quemada"
+	quest.664FA788FF9C5670.title: "¡Intercambia 1 Diamante por 1 Moneda!"
+	quest.67159D699FF628FE.quest_subtitle: "¡Aparición Ultra-Rara en todos los biomas de Océano cuando está lloviendo!"
+	quest.67159D699FF628FE.title: "Tornadus"
+	quest.672B6AF5403F8B78.quest_subtitle: "¡Obtén Baya Iapapa mediante Mutación de Bayas!"
+	quest.677132478CC94AF8.quest_desc: ["¡Craftea un Collar de Perla, luego combínalo con un Mapa Vacío en una Mesa de Cartografía del &l&#952430Nether&r&r para obtener un Mapa de la Ubicación del Gimnasio de Sandra!"]
+	quest.677132478CC94AF8.quest_subtitle: "¡Craftea un Collar de Perla!"
+	quest.67CDB0E984FF17C6.quest_desc: [""]
+	quest.67CDB0E984FF17C6.quest_subtitle: "¡Usa 50 Fragmentos Tera Estelar para cambiar el Tipo Tera de tu Pokémon a &zStellar&r!"
+	quest.67CDB0E984FF17C6.title: "Tipo Tera Estelar"
+	quest.681B265CBF6E37A9.quest_subtitle: "¡Obtén el Viento Plateado derrotando al Jefe Giovanni en la Torre de Radio Rocket para invocar a Lugia!"
+	quest.681D892C724D7A8E.quest_desc: [
+		"Colócalo en la ranura de objeto sostenido de Giratina para cambiar a Giratina a su Forma Origen."
+		""
+		"Una vez removido, volverá a su forma normal."
+	]
+	quest.681D892C724D7A8E.quest_subtitle: "¡Obtenido después de derrotar a Camilla!"
+	quest.6843029E8684E923.quest_subtitle: "¡Invoca y captura al Legendario Moltres!"
+	quest.6843029E8684E923.title: "Moltres"
+	quest.6893FA8E1AB4E169.quest_desc: [""]
+	quest.6893FA8E1AB4E169.quest_subtitle: "¡Craftea un Megaring!"
+	quest.6893FA8E1AB4E169.title: "Megaring"
+	quest.68B15C9BBFED8C6D.title: "¡Compra 12 Portales del End!"
+	quest.68F1636948045034.quest_subtitle: "¡Obtén Baya Kelpsy mediante Mutación de Bayas!"
+	quest.69341AF36BC5352F.quest_desc: [""]
+	quest.69341AF36BC5352F.quest_subtitle: "¡Encuentra Baya Rawst en biomas Áridos!"
+	quest.6993B716D1DAF9FB.quest_desc: [
+		"Colócalo en la ranura de objeto sostenido de Arceus para cambiar su tipo a &9Ghost&r."
+		""
+		"Una vez removido, volverá a ser de tipo Normal."
+	]
+	quest.6993B716D1DAF9FB.quest_subtitle: "¡Se encuentra en Minas, Ciudades Antiguas, Cofres Aleatorios o Torres/Estructuras!"
+	quest.6994593D9EC154BE.quest_desc: ["¡Craftea un Radar de Moltres, luego combínalo con un Mapa Vacío en cualquier Mesa de Cartografía del &l&#952430Nether&r&r para obtener un mapa de la ubicación de la Torre de Moltres!"]
+	quest.6994593D9EC154BE.quest_subtitle: "¡Craftea un Radar de Moltres!"
+	quest.69B7480B652E9BB1.quest_desc: [""]
+	quest.69B7480B652E9BB1.quest_subtitle: "¡Obtén Fragmento Tera Agua derrotando a un Pokémon de tipo Agua!"
+	quest.69B8B6275C0AB51D.quest_desc: [
+		"Has recolectado las 8 Medallas de &#82FF05Hoenn&r — ¡es hora del Alto Mando!"
+		""
+		"Ve a la Liga de Hoenn (Estepa) para comenzar tu desafío. ¡Derrota a los 4 miembros para ganar el derecho de enfrentar al Campeón de Hoenn!"
+		""
+		"&#82FF05Mapas de Gimnasios y Liga&r :"
+		"[ { \"text\": \"¡Haz Clic Aquí!\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"0A8C3CC12E167F8B\" } } ]"
+	]
+	quest.69B8B6275C0AB51D.quest_subtitle: "¡Encuentra la Liga Pokémon de Hoenn!"
+	quest.69B8B6275C0AB51D.title: "Alto Mando de Hoenn"
+	quest.69C6D708010EB6AD.quest_subtitle: "¡Recolecta Bayas Apricorn y Brotes de Apricorn de los árboles Apricorn que se encuentran en la naturaleza!"
+	quest.69E754DB4A1119F0.quest_desc: ["¡Craftea un Radar de Groudon, luego combínalo con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un mapa de la ubicación del Volcán!"]
+	quest.69E754DB4A1119F0.quest_subtitle: "¡Craftea un Radar de Groudon!"
+	quest.69F14BA9B10AE31C.quest_desc: [
+		"¡Derrota a Raffaello en batalla para obtener la Medalla &#FF0B0BH&r&0iv&r&#FF0A05e&r!"
+		""
+		"¡La maestría de &#719D4BBug-types&r de Raffaello teje una red de tácticas inteligentes. ¡Corta su enjambre con concentración y muestra que la adaptabilidad es la verdadera marca de la evolución!"
+	]
+	quest.69F14BA9B10AE31C.quest_subtitle: "¡Derrota a Raffaello en batalla!"
+	quest.69F14BA9B10AE31C.title: "Medalla &#FF0B0BH&r&0iv&r&#FF0A05e&r (Raffaello)"
+	quest.6A170D72D6CDA3D0.quest_subtitle: "¡Evoluciona a Eevee usando una Piedra Hoja!"
+	quest.6A170D72D6CDA3D0.title: "Leafeon"
+	quest.6A2770243FDE9E56.quest_subtitle: "¡Obtén Baya Mago mediante Mutación de Bayas!"
+	quest.6AA5D3F4F0EE5833.quest_subtitle: "¡Evoluciona a Eevee usando una Piedra Trueno!"
+	quest.6AA5D3F4F0EE5833.title: "Jolteon"
+	quest.6AE160F476570C4A.quest_subtitle: "¡Craftea un Caramelo Dinamax para aumentar el Nivel Dinamax de tu Pokémon!"
+	quest.6AE160F476570C4A.title: "Caramelo Dinamax"
+	quest.6B5A90DA2AA73DEF.quest_desc: ["¡Se usa para albergar y exhibir Pokémon fuera de tu equipo, dejándolos deambular e interactuar contigo. ¡También pueden dejarte una sorpresa!"]
+	quest.6B5A90DA2AA73DEF.quest_subtitle: "¡Craftea un Bloque de Pasto!"
+	quest.6B5A90DA2AA73DEF.title: "Bloque de Pasto"
+	quest.6B98504D833D9B37.quest_desc: ["¡Craftea una Tablilla Normal, luego combínala con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un Mapa de la Ubicación del Gimnasio de Norman!"]
+	quest.6B98504D833D9B37.quest_subtitle: "¡Craftea una Tablilla Normal!"
+	quest.6C0C1243C016F915.quest_desc: ["¡Craftea un Radar de Lugia, luego combínalo con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un mapa de la ubicación de la Isla Remolino de Lugia!"]
+	quest.6C0C1243C016F915.quest_subtitle: "¡Craftea un Radar de Lugia!"
+	quest.6C1E3EF5D7B66CDE.quest_subtitle: "¡Aparición Ultra-Rara en bioma de Oscuridad Profunda en una Ciudad Antigua!"
+	quest.6C1E3EF5D7B66CDE.title: "Giratina"
+	quest.6C1F62B3F4D313FB.quest_desc: [""]
+	quest.6C1F62B3F4D313FB.quest_subtitle: "¡Obtén Fragmento Tera Fuego derrotando a un Pokémon de tipo Fuego!"
+	quest.6C6D5D42AD0C0A3B.quest_desc: ["¡Craftea una Capa Maestra, luego combínala con un Mapa Vacío en una Mesa de Cartografía del &l&#F7FFC6End&r&r para obtener un Mapa de la Ubicación de la Liga de Johto!"]
+	quest.6C6D5D42AD0C0A3B.quest_subtitle: "¡Craftea una Capa Maestra!"
+	quest.6C9D318BBBFB71CC.quest_desc: ["¡Se usa para encontrar Pokémon mientras exploras. ¡Puedes escribir el nombre de cualquier Pokémon para buscarlo y ver dónde aparece, cuándo aparece!"]
+	quest.6C9D318BBBFB71CC.quest_subtitle: "¡Craftea un PokéFinder!"
+	quest.6C9D318BBBFB71CC.title: "PokéFinder"
+	quest.6CFF41376AB37C01.quest_subtitle: "¡Invoca y captura al Legendario Latias!"
+	quest.6CFF41376AB37C01.title: "Latias"
+	quest.6DA1F6622EA8B2C9.quest_subtitle: "¡Obtén Baya Hopo mediante Mutación de Bayas!"
+	quest.6DDE648965DA85F3.quest_subtitle: "¡Busca un Cristal-Z en Blanco en el Observatorio!"
+	quest.6E4B9435A23DD309.quest_desc: [
+		"¡Derrota a Koga en batalla para obtener la medalla &#FF93CESoul&r!"
+		""
+		"¡Koga se mueve sin ser visto, atacando desde las sombras. ¡Resiste sus trampas &#622670Toxic&r y demuestra que tu concentración puede cortar incluso la niebla más espesa!"
+	]
+	quest.6E4B9435A23DD309.quest_subtitle: "¡Derrota a Koga en batalla!"
+	quest.6E4B9435A23DD309.title: "Medalla &#FF93CESoul&r (Koga)"
+	quest.6E68323B58AC1CEF.quest_desc: [""]
+	quest.6E68323B58AC1CEF.quest_subtitle: "¡Obtén Fragmento Tera Dragón derrotando a un Pokémon de tipo Dragón!"
+	quest.6EF78E8EADAECAD0.quest_subtitle: "¡Craftea cualquier Z-Power Ring para poder usar Movimientos Z!"
+	quest.6EFDBB6DBE212809.quest_desc: [""]
+	quest.6EFDBB6DBE212809.quest_subtitle: "¡Encuentra la Torre Gimmi del Desierto!"
+	quest.6EFDBB6DBE212809.title: "Torre Gimmi del Desierto"
+	quest.6F006887B5DD8E0B.quest_subtitle: "¡Aparición Rara en bioma de Jungla!"
+	quest.6F006887B5DD8E0B.title: "Brute Bonnet"
+	quest.6F5FDB290DFD0418.quest_subtitle: "¡Obtén Baya Belue mediante Mutación de Bayas!"
+	quest.6FF87B71101C853A.quest_desc: [
+		"¡Derrota a Alfredo en batalla para obtener la Medalla &#30A6FFGlacier&r!"
+		""
+		"¡La calma &bicy&r de Alfredo oculta décadas de sabiduría y disciplina. ¡Resiste sus tácticas gélidas y demuestra que tu fuego de juventud puede derretir incluso la experiencia más fría!"
+	]
+	quest.6FF87B71101C853A.quest_subtitle: "¡Derrota a Alfredo en batalla!"
+	quest.6FF87B71101C853A.title: "Medalla &#30A6FFGlacier&r (Alfredo)"
+	quest.6FF930DB71CC93F8.quest_subtitle: "¡Craftea la Unidad de Ventilador para transformar a Rotom en su forma Ventilador!"
+	quest.6FF930DB71CC93F8.title: "Unidad de Ventilador"
+	quest.700F5892EC342A3D.quest_subtitle: "¡Aparición Ultra-Rara en bioma de Playa!"
+	quest.700F5892EC342A3D.title: "Miraidon"
+	quest.7011C6E2DBBA7D76.quest_desc: [""]
+	quest.7011C6E2DBBA7D76.quest_subtitle: "¡Obtén Fragmento Tera Acero derrotando a un Pokémon de tipo Acero!"
+	quest.7031EDDEB769A2D4.quest_desc: [""]
+	quest.7031EDDEB769A2D4.quest_subtitle: "¡Obtén Fragmento Tera Fantasma derrotando a un Pokémon de tipo Fantasma!"
+	quest.7051DB3A302B7D2D.quest_desc: ["Romper cualquier tipo de raíz siempre soltará una única Raíz Energética."]
+	quest.7051DB3A302B7D2D.quest_subtitle: "¡Se encuentran colgando de los techos de las cuevas por encima de la capa de deepslate!"
+	quest.709D857B1D2AD7C1.quest_desc: [""]
+	quest.709D857B1D2AD7C1.quest_subtitle: "¡Captura tu primer Pokémon shiny!"
+	quest.709D857B1D2AD7C1.title: "Tu Primer Pokémon &zShiny&r"
+	quest.70A366DA87716259.quest_subtitle: "Romper la etapa final de una Hierba Revival suelta 1-2 Flores Pep-Up"
+	quest.70DD4A0DFD0984BE.quest_desc: [""]
+	quest.70DD4A0DFD0984BE.quest_subtitle: "¡Encuentra Baya Papaya en biomas de Desierto, Florales, Mágicos, Sabana o Espeluznantes!"
+	quest.70EDC63DC2496E0E.quest_desc: ["¡Craftea un Radar del Crepúsculo de Necrozma, luego combínalo con un Mapa Vacío en cualquier Mesa de Cartografía del &l&#F7FFC6End&r&r para obtener un mapa de la ubicación de la Torre del Crepúsculo!"]
+	quest.70EDC63DC2496E0E.quest_subtitle: "¡Craftea un Radar del Crepúsculo de Necrozma!"
+	quest.70F4748FDC3B9C61.quest_subtitle: "¡Invoca y captura al Legendario Regirock Shiny!"
+	quest.70F4748FDC3B9C61.title: "&zShiny&r Regirock"
+	quest.711B4BCD90278EA5.title: "Craftea una Fogata"
+	quest.71FB90B108B1D2E0.quest_desc: ["¡Craftea una Pluma Voladora, luego combínala con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un Mapa de la Ubicación del Gimnasio de Alice!"]
+	quest.71FB90B108B1D2E0.quest_subtitle: "¡Craftea una Pluma Voladora!"
+	quest.722085FB745C80FD.quest_subtitle: "¡Recolecta 50 Fragmentos Tera Estelar!"
+	quest.722085FB745C80FD.title: "50 Fragmentos Tera Estelar"
+	quest.7225563FDE10A7A4.quest_subtitle: "¡Aparición Ultra-Rara en The End!"
+	quest.7225563FDE10A7A4.title: "Eternatus"
+	quest.72DD1356F26C51BB.quest_desc: [""]
+	quest.72DD1356F26C51BB.quest_subtitle: "¡Obtén Fragmento Tera Volador derrotando a un Pokémon de tipo Volador!"
+	quest.7347687D138BC30C.quest_desc: [""]
+	quest.7347687D138BC30C.quest_subtitle: "¡Encuentra la Casa de Ash en el bioma de Llanuras!"
+	quest.7347687D138BC30C.title: "Casa de Ash"
+	quest.737EE014577C5F2D.quest_desc: [""]
+	quest.737EE014577C5F2D.quest_subtitle: "¡Revive a Anorith usando &#EBFF45Claw Fossil&r en la Máquina de Restauración!"
+	quest.737EE014577C5F2D.title: "Revive a Anorith"
+	quest.74621726B38004DD.quest_desc: ["¡x3 de probabilidad de aparecer durante el día!"]
+	quest.74621726B38004DD.quest_subtitle: "¡Captura a Entei Shiny cerca de la Torre Quemada!"
+	quest.74621726B38004DD.title: "&zShiny&r Entei"
+	quest.74A93472D684FA8F.quest_subtitle: "¡Invoca y captura al Legendario Registeel!"
+	quest.74A93472D684FA8F.title: "Registeel"
+	quest.74C4DAB9D2B0BBFC.quest_subtitle: "¡Invoca y captura a Celebi Shiny!"
+	quest.74C4DAB9D2B0BBFC.title: "&zShiny&r Celebi"
+	quest.74C8481122DEEA64.quest_subtitle: "¡Encuentra Hierba Revival en Cuevas Lush!"
+	quest.752B11EB6EA415B7.quest_desc: [
+		"Colócalo en la ranura de objeto sostenido de Silvally para cambiar su tipo a &#FF783AFire&r."
+		""
+		"Una vez removido, volverá a ser de tipo Normal."
+	]
+	quest.752B11EB6EA415B7.quest_subtitle: "¡Botín aleatorio de Bóvedas de Prueba Ominosas, obtén Llaves de Prueba Ominosa derrotando al jefe de la torre del Team Rocket!"
+	quest.7530755917865FBD.quest_desc: ["¡Se usa para exhibir objetos raros, PokéBalls o coleccionables para decoración o referencia!"]
+	quest.7530755917865FBD.quest_subtitle: "¡Craftea un Pedestal!"
+	quest.7530755917865FBD.title: "Pedestal"
+	quest.757C3429CBBDE124.quest_subtitle: "¡Craftea la Unidad de Horno para transformar a Rotom en su forma Horno!"
+	quest.757C3429CBBDE124.title: "Unidad de Horno"
+	quest.75969455148170AC.quest_desc: [""]
+	quest.75969455148170AC.quest_subtitle: "¡Cocina toda la &6Comida CobbleCuisine&r para obtener dos Master Balls!"
+	quest.75969455148170AC.title: "¡Hay que Comérselas a Todas!"
+	quest.75F978B1E39C1091.quest_subtitle: "¡Busca una tumba grande, luego lanza una Zanahoria Raízsombra para invocar a Spectrier!"
+	quest.75F978B1E39C1091.title: "Spectrier"
+	quest.761A63864834610F.quest_subtitle: "¡Usa un cepillo en Arena Sospechosa en un Sitio Arqueológico para obtener Piedra Centelleante Oscura!"
+	quest.764E9FD93FFE1C1A.quest_subtitle: "¡Captura más Pokémon y completa tu equipo de 6!"
+	quest.764E9FD93FFE1C1A.title: "Equipo Completo"
+	quest.765971F12F119CEB.quest_desc: [""]
+	quest.765971F12F119CEB.quest_subtitle: "¡Encuentra Baya Nanab en biomas de Jungla o Pantano!"
+	quest.765D5611DA57D109.quest_subtitle: "¡Maximiza todas las estadísticas de viaje de un Pokémon alimentándolo con Aprijugo hecho de diferentes sabores!"
+	quest.765D5611DA57D109.title: "Maximiza Todas las Estadísticas"
+	quest.768B1CFF89837E48.quest_desc: [
+		"Has recolectado las 8 Medallas de &#106CFFJohto&r — ¡es hora del Alto Mando!"
+		""
+		"Ve a la Torre del Alto Mando en &#772AB7The End&r para comenzar tu desafío. ¡Derrota a los 4 miembros para ganar el derecho de enfrentar al Campeón de Johto!"
+		""
+		"&#106CFFMapas de Gimnasios y Liga&r :"
+		"[ { \"text\": \"¡Haz Clic Aquí!\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"5DA3EBD97480D3C4\" } } ]"
+	]
+	quest.768B1CFF89837E48.quest_subtitle: "¡Encuentra la Liga Pokémon de Johto!"
+	quest.768B1CFF89837E48.title: "Alto Mando de Johto"
+	quest.76DAFAD122916CCC.quest_desc: [
+		"Colócalo en la ranura de objeto sostenido de Silvally para cambiar su tipo a &#719D4BBug&r."
+		""
+		"Una vez removido, volverá a ser de tipo Normal."
+	]
+	quest.76DAFAD122916CCC.quest_subtitle: "¡Botín aleatorio de Bóvedas de Prueba Ominosas, obtén Llaves de Prueba Ominosa derrotando al jefe de la torre del Team Rocket!"
+	quest.77931A451F72C283.quest_subtitle: "¡Recolecta Semillas de Frijol rompiendo hierba corta!"
+	quest.77931A451F72C283.title: "Semillas de Frijol"
+	quest.7797AB848553F05A.quest_subtitle: "¡Recolecta Hojas de Menta de plantas de Menta que se encuentran en la naturaleza!"
+	quest.77D9071D420969FE.quest_desc: ["¡Craftea una Máscara de Agua, luego combínala con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un Mapa de la Ubicación del Gimnasio de Omar!"]
+	quest.77D9071D420969FE.quest_subtitle: "¡Craftea una Máscara de Agua!"
+	quest.78020A754F4F01F4.quest_desc: [
+		"¡Derrota a Sabrina en batalla para obtener la medalla &#FFCD6FMarsh&r!"
+		""
+		"¡Sabrina dobla la realidad con sus poderes &#8F316BPsychic&r. ¡Mantente firme en tu voluntad — un momento de duda, y tus pensamientos se convertirán en tu jaula!"
+	]
+	quest.78020A754F4F01F4.quest_subtitle: "¡Derrota a Sabrina en batalla!"
+	quest.78020A754F4F01F4.title: "Medalla &#FFCD6FMarsh&r (Sabrina)"
+	quest.7824482E9ADF775B.quest_subtitle: "¡Encuentra el Templo de Regirock en el bioma de Desierto Lush en Hoenn!"
+	quest.7824482E9ADF775B.title: "Templo de Regirock"
+	quest.78292FA77022653F.quest_desc: ["¡Craftea un Bastón Invernal, luego combínalo con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un Mapa de la Ubicación del Gimnasio de Alfredo!"]
+	quest.78292FA77022653F.quest_subtitle: "¡Craftea un Bastón Invernal!"
+	quest.788498BFCE9DE33B.quest_desc: ["¡El Poké Bait es un objeto que puede adjuntarse a una Caña Poké como cebo, que puede tener varios efectos dependiendo del Sazonador usado!"]
+	quest.788498BFCE9DE33B.title: "Haz un Poké Bait"
+	quest.78B384641F20D91A.quest_desc: [""]
+	quest.78B384641F20D91A.quest_subtitle: "¡Encuentra Baya Passho en biomas de Costa, Agua Dulce, Isla u Océano!"
+	quest.794CF1D3743688FE.quest_desc: [""]
+	quest.794CF1D3743688FE.quest_subtitle: "¡Revive a Archen usando &#8385FFPlume Fossil&r en la Máquina de Restauración!"
+	quest.794CF1D3743688FE.title: "Revive a Archen"
+	quest.7A0B40134A198B80.quest_desc: [
+		"¡Felicidades por vencer al Campeón de Hoenn!"
+		""
+		"Tu próximo desafío son los Gimnasios de Sinnoh. Derrota a los 8 Líderes y recolecta sus Medallas."
+		""
+		"Por favor, reinicia tu mundo después de vencer al Campeón Rocco para que comiencen a generarse los Gimnasios de &#FF2EAASinnoh&r."
+		"(¡Lo siento, así funciona el modpack!)"
+		""
+		"&#FF2EAAMapas de Gimnasios y Liga&r :"
+		"[ { \"text\": \"¡Haz Clic Aquí!\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"0D47E527E6F73D28\" } } ]"
+	]
+	quest.7A0B40134A198B80.quest_subtitle: "¡Encuentra el primer Gimnasio de Sinnoh y comienza a recolectar Medallas!"
+	quest.7A0B40134A198B80.title: "Gimnasios de Sinnoh"
+	quest.7A5A532DF0F25D75.quest_subtitle: "¡Aparición Ultra-Rara en bioma de Llanuras de Girasoles!"
+	quest.7A9463500B98755C.quest_subtitle: "¡Obtén Baya Lansat mediante Mutación de Bayas!"
+	quest.7AE1C303AD95628D.quest_subtitle: "¡Craftea la Unidad de Refrigerador para transformar a Rotom en su forma Refrigerador!"
+	quest.7AE1C303AD95628D.title: "Unidad de Refrigerador"
+	quest.7AEA525DC0F5B697.quest_desc: ["Haz Click Derecho en Oricorio con Néctar Púrpura para cambiar su forma al Estilo Sensu."]
+	quest.7AEA525DC0F5B697.quest_subtitle: "¡Craftea un Néctar Púrpura!"
+	quest.7B1E0D44B64C1E36.quest_desc: [""]
+	quest.7B1E0D44B64C1E36.quest_subtitle: "¡Revive a Arctozolt usando &6Fosslized Bird&r y &#5E4FFFFosslized Dino&r en la Máquina de Restauración!"
+	quest.7B1E0D44B64C1E36.title: "Revive a Arctozolt"
+	quest.7B5263F8392BE6F0.quest_desc: [
+		"Colócalo en la ranura de objeto sostenido de Silvally para cambiar su tipo a &#6A3629Ground&r."
+		""
+		"Una vez removido, volverá a ser de tipo Normal."
+	]
+	quest.7B5263F8392BE6F0.quest_subtitle: "¡Botín aleatorio de Bóvedas de Prueba Ominosas, obtén Llaves de Prueba Ominosa derrotando al jefe de la torre del Team Rocket!"
+	quest.7BC6F724F1E393EE.quest_desc: [""]
+	quest.7BC6F724F1E393EE.quest_subtitle: "¡Encuentra Baya Pinap en biomas Áridos!"
+	quest.7BEB926070B840EF.quest_subtitle: "¡Derrota al Administrador Apolo dentro de la Torre de Radio para obtener el Corazón Sombrío!"
+	quest.7CB77BFBCF7C93A8.quest_subtitle: "¡Evoluciona a Meltan en Melmetal subiéndolo al nivel 70 mientras sostiene un Yunque!"
+	quest.7CB77BFBCF7C93A8.title: "Melmetal"
+	quest.7CF8D81142353BAD.quest_desc: [""]
+	quest.7CF8D81142353BAD.quest_subtitle: "¡Encuentra Baya Haban en biomas de Jungla, Mágicos, Montaña, Cielo o Volcánicos!"
+	quest.7D0DE721F3E31E34.quest_desc: [""]
+	quest.7D0DE721F3E31E34.quest_subtitle: "¡Revive a Arctovish usando &#A0FF4AFosslized Drake&r y &#5E4FFFFosslized Dino&r en la Máquina de Restauración!"
+	quest.7D0DE721F3E31E34.title: "Revive a Arctovish"
+	quest.7D287680D90D613C.quest_subtitle: "¡Obtén el Rocío Zafiro derrotando al Campeón de Hoenn Rocco para invocar a Latios!"
+	quest.7D3311A23B29FB40.quest_desc: [""]
+	quest.7D3311A23B29FB40.quest_subtitle: "¡Evoluciona a &#874C31Eevee&r en todas sus formas!"
+	quest.7D3311A23B29FB40.title: "¡Hay que Eeveeolucionarlas a Todas!"
+	quest.7D7201E2E6EBA14C.quest_subtitle: "¡Recolecta Semillas de Menta cosechando plantas de Menta!"
+	quest.7D758383E4774587.quest_subtitle: "¡Obtén Baya Maranga mediante Mutación de Bayas!"
+	quest.7D9F61E8956B2B6B.quest_desc: ["¡Craftea una Honda de Rival, luego combínala con un Mapa Vacío en una Mesa de Cartografía del &l&#F7FFC6End&r&r para obtener un Mapa de la Ubicación de la Liga de Kanto!"]
+	quest.7D9F61E8956B2B6B.quest_subtitle: "¡Craftea una Honda de Rival!"
+	quest.7E1480583CEBA4C6.quest_subtitle: "¡Obtén Baya Qualot mediante Mutación de Bayas!"
+	quest.7EA216363C997225.quest_desc: [
+		"1. Equipa uno de los Accesorios Mega haciendo clic derecho mientras lo sostienes en tu mano."
+		""
+		"2. Tu Pokémon debe sostener su respectiva Piedra Mega. Con la Piedra Mega en tu mano derecha, mira a tu Pokémon, presiona Shift + Click Derecho y elige \"Cambiar Objeto Sostenido\"."
+		""
+		"3. En batalla: haz clic en el botón de Mega Evolución, luego elige cualquier movimiento."
+		""
+		"4. Fuera de batalla: mira a tu Pokémon, presiona Shift + Click Derecho y elige \"Mega Evolución\"."
+	]
+	quest.7EA216363C997225.quest_subtitle: "¡Mega Evoluciona a un Pokémon!"
+	quest.7EA216363C997225.title: "Mega Evolución"
+	quest.7F3B6D439DACE855.quest_subtitle: "¡Recolecta Bayas Apricorn y Brotes de Apricorn de los árboles Apricorn que se encuentran en la naturaleza!"
+	quest.7F44752FAEDC9581.quest_desc: ["¡Se usa para exhibir objetos raros, PokéBalls o coleccionables para decoración o referencia!"]
+	quest.7F44752FAEDC9581.quest_subtitle: "¡Craftea una Vitrina de Exhibición!"
+	quest.7F44752FAEDC9581.title: "Vitrina de Exhibición"
+	quest.7FFA1234E5E6111C.quest_desc: ["¡Craftea una Llave Rocket, luego combínala con un Mapa Vacío en cualquier Mesa de Cartografía del &#8B4C33Overworld&r para obtener un Mapa de la Ubicación de la Torre del Team Rocket!"]
+	quest.7FFA1234E5E6111C.quest_subtitle: "¡Craftea una Llave Rocket!"
+	reward.2B703510B61EC385.title: "10 PokéDólares"
+	reward.35E5B438E2BA74DA.title: "1000 PokéDólares"
+	reward.6A28038E4E1FAC07.title: "100 PokéDólares"
+	reward.740122F35A10896F.title: "1000 PokéDólares"
+	reward_table.03691623482CA61F.title: "Pokénavs"
+	reward_table.0974FEEBF2892AD5.title: "Pokédex"
+	reward_table.229A212FD1958900.title: "Dulces"
+	reward_table.25A699FF246D3DFD.title: "Z-Rings"
+	reward_table.47C9C4284F205D61.title: "PokéFinders"
+	reward_table.4C78724E05769FA8.title: "Potenciadores"
+	reward_table.5E93FA892A1F238F.title: "Medicinas"
+	reward_table.640A47595391B71F.title: "Monedas"
+	task.02AD93416028096D.title: "¡Hay que Recolectarlas a Todas!"
+	task.06BB541F22BCCF86.title: "Captura a Raikou"
+	task.07CFB99DEC9B3E31.title: "¡Hay que Plantarlas a Todas!"
+	task.09A9181EF9437635.title: "Fusión"
+	task.0E7CEB252F5CCC9F.title: "¡Fusión!"
+	task.0F19BA27730971C2.title: "Captura a Eevee"
+	task.0FB26D3F9204043E.title: "¡Hay que Eeveeolucionarlas a Todas!"
+	task.11986DAC5345187D.title: "¡Hay que Comérselas a Todas!"
+	task.142E50A6E9FD2CCB.title: "Medalla Roca"
+	task.14D82A9FBE422C7F.title: "Umbreon"
+	task.17F9426F19366228.title: "¡Gimnasios de Kanto!"
+	task.1B10787679400D9A.title: "¡Mapas de Johto!"
+	task.1CAA310D4E8A5CDA.title: "¡Tienes Pelotas, Chico!"
+	task.206D46E2557CAF0C.title: "Captura a Celebi Shiny"
+	task.20915F3F70059AE0.title: "¡Hay que Plantarlas a Todas!"
+	task.271439E2FC25E344.title: "Glaceon"
+	task.2AE1D33F61786C31.title: "¡Cómo dinamax!"
+	task.2DDEB71994D8D1F4.title: "¡Ubicaciones de Cobbleverse!"
+	task.331F7FFB66CA3CF2.title: "Captura a Raikou Shiny"
+	task.35C1B040867AE34E.title: "¡Hay que Revivirlos a Todos!"
+	task.3920985533B3B53A.title: "¡Bienvenido al Cobbleverse!"
+	task.3B13B9FDD6B8BA54.title: "¡Mapas de Kanto!"
+	task.3D59DA5339EEB1D5.title: "Flareon"
+	task.41E494809F121B33.title: "¡Mapas de Hoenn!"
+	task.4813C2A1AB01480E.title: "¡Mega Evolución!"
+	task.489E3B0156EFDAC2.title: "Leafeon"
+	task.4C73C0B23FD793CA.title: "¡Hay que Engancharlos a Todos!"
+	task.4D4B5968BDC17C9D.title: "Captura a Suicune Shiny"
+	task.4F9D1C178A11ADBC.title: "¡Cómo Gigantamax a Urshifu!"
+	task.501344F40B022A6E.title: "¡Uno de ellos!"
+	task.50533185418B0CD9.title: "Vaporeon"
+	task.54E806F12C5C5432.title: "¡Hay que Evolucionarlos a Todos!"
+	task.55E9406641CF64DD.title: "Gimnasio de Brock"
+	task.5978CC780EEE32A7.title: "¡Hay que Curarlos a Todos!"
+	task.59958CF1F951AFA6.title: "Captura a Entei Shiny"
+	task.611045E2B57FD7CE.title: "Captura a Rayquaza Shiny"
+	task.67FB424D3A8B9149.title: "Captura un Pokémon"
+	task.6F7A491AA5FD4248.title: "Sylveon"
+	task.703C02E08C0B3DAA.title: "Captura a Suicune"
+	task.7148BE5EA879941C.title: "¿Cómo usar Movimientos Z?"
+	task.724C162CCAF3B7E6.title: "Captura a Entei"
+	task.7675D102177EDE26.title: "Captura un Pokémon Shiny"
+	task.771333CC48B19678.title: "¡Hay que Capturarlos a Todos!"
+	task.7A56191B63B44F31.title: "Espeon"
+	task.7AAA74F84D81BE29.title: "¡Hay que Sostenerlos a Todos!"
+	task.7B3E23254ACCC979.title: "¡Mapas de Sinnoh!"
+	task.7C847ACCAEAB5E39.title: "¡Cómo Gigantamax!"
+	task.7D044A4844DFF261.title: "¡Encuentra un Megasitio!"
+	task.7F3F5555EE829D1F.title: "Jolteon"
+	task.7F496645F7F7EE8A.title: "¡Hay que Potenciarlos a Todos!"
+}
